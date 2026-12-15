@@ -1,0 +1,118 @@
+{
+  "episode_id": "tzs-ep214",
+  "podcast": "投资实战派",
+  "host": "永庆",
+  "metadata": {
+    "episode_number": 214,
+    "title": "E214 AI大跌：革命换挡还是泡沫逃生｜永庆对话海哥",
+    "guest": "海哥",
+    "guest_role": "业余投资者，芯片与通信行业二十余年",
+    "date": "2026-12-06",
+    "duration_minutes": 94,
+    "youtube_url": "",
+    "links": {
+      "apple_podcasts": "https://podcasts.apple.com/cn/podcast/id1718660227",
+      "xiaoyuzhou": "https://www.xiaoyuzhoufm.com/episode/6b1598208b841ef58e578442"
+    }
+  },
+  "episode_rating": {
+    "overall": 3
+  },
+  "keywords": [
+    "NVDA",
+    "MU",
+    "CRWV"
+  ],
+  "conclusion": "海哥在6月提示之后回来说，产业还热，2027年他仍然觉得没问题。破的是2028，从存储开始。这轮利润主要是价格，产能两年内扩不出来。英伟达上一季财报很好，股价还是跌了。他听到明年指引大约75%，而且上调了。上市的国产算力芯片，是华为、平头哥、昆仑以外的那三成，市值在6月已经超出他最狂野利润的好几倍。他不替甲骨文和CoreWeave辩护。CoreWeave发债成本已经到13.5%。晚一到两年，会断的是这一环。英伟达和大云，他仍然觉得付得起。",
+  "background": "E214，12月6日发布，11月27日录，大约94分钟，当天是一个反转日。永庆对话海哥，也就是E189的嘉宾。E189在6月24日录、6月29日播，标题是芯片二十年狂欢进入下半场。那期之后股票就跌。6月底到这期，一批A股AI名字跌了60%到70%，很多50%，最猛的存储跌得更狠。Whisper。海哥是业余投资者，在芯片和通信行业待了二十多年。",
+  "important_facts": [
+    "当季不是问题。缺货，包括光芯片，没有大变化。硬件财报没有miss，都超预期，有的超得少，有的大超。英伟达上一季财报非常好，股价还是暴跌，他归到黄仁勋，不归到数字。他听到明年指引大约75%，而且上调了。海力士加大了股东回报。美光在同一叠里。亚马逊和谷歌在AI云这一段仍然增长很猛。他认为至少今年再加一个季度，产业没有问题。变的是市场盯什么。先是资本开支会不会投很多，然后是会不会投得少，现在是钱从哪来，因为自由现金流不够，发债行不行。普通的超预期已经喂不饱，每个角度都得超。2027他仍然说没问题。怀疑从2028开始。",
+    "存储是2028第一条裂缝。国产算力在6月的账上已经是泡沫。TrendForce等人开始看空2028年存储的供需，尤其是价格。他相信量还在，因为这两年产能扩不出来，所以业绩跃升主要来自价格。2028价格如果明显下跌，利润会伤得很重，然后传到链上其他环节。他看到消费电子DRAM、不是服务器DRAM，在渠道松动。出厂价没有变。国产算力这边，华为没上市，海思、平头哥、昆仑不在屏幕上。这三家大约占国产算力芯片的七成。上市的是另外三成。他说这些市值已经是最乐观份额、最乐观利润率、再乘一个很大的总市场之后的好几倍。跌破以后，有人跟他算明年只有70多倍。他要的是上涨时就算这本账，而不是涨的时候说算账就是老了。",
+    "撑得住和撑不住的是两张资产负债表。他算一个数据中心净利率大约50%。如果机房用的是英伟达，大约35%是英伟达的收入。毛利率75%，下一份财报人们担心会到72%或74%。按50%净利率，这35里面他能赚大约18，客户崩了补贴5块仍然是他的现金，而且客户先付钱。英伟达加上谷歌、微软、亚马逊，他觉得没问题，自己赚钱，资产负债表健康。超大规模云的自由现金流不健康，因为已经花掉了。四家的表内负债他放到2700亿美元，字幕里第四家听不清；表外大约2万亿，采购承诺又大约2万亿。私人信贷、债券、增发，以及因为只占20%权益就不并表的租赁，都已经在用。危险的是甲骨文和CoreWeave。它们高度依赖单一客户，OpenAI或Anthropic，融资利率很高。CoreWeave发债成本已经到13.5%。如果比预想晚一到两年，这一环可能撑不住，而且断裂会传开，因为博通、AMD、云厂和新云借款人彼此又是投资人、借款人和供应商。他还说，Token价格过去一年通缩了大约200倍，用得更多不等于收入更多。"
+  ],
+  "mental_model": {
+    "name": "2027还在 × 2028的价格 × 谁等得起两年",
+    "components": "不要把一个热的季度当成2028年的价格。超预期还是超预期。英伟达指引接近75%还上调了，股价照样跌。存储的量他觉得还在。存储的利润是价格，产能两年内不在。消费DRAM的渠道松动是提示，不是出厂价下修。上市的国产算力是国内的三成。另外七成没上市，上市的市值已经超出他最狂野利润的好几倍。然后分开谁可以晚两年。自己赚钱的云，以及毛利率75%、先收现金的英伟达，可以补贴。13.5%借债、绑在一个客户上的人等不起。表内2700亿美元、表外大约2万亿，是已经堆起来的那一堆。Token价格跌了大约200倍，用得更多不是收入更多。",
+    "application": "NVDA是他仍然辩护的一环，包括可能的补贴。MU是决定2028的存储价格，不是当前的超预期。CRWV是13.5%的债和单一客户。ORCL在这期被放进同一组危险名字。GOOGL、MSFT、AMZN是他说付得起的云。"
+  },
+  "key_insights": [
+    {
+      "view": "当季是热的。后年才是争论。",
+      "question": "6月之后变了什么？",
+      "answer": "财报仍在超预期。他听到英伟达明年指引接近75%，而且上调。2027他仍然说没问题。2028的存储价格，是包括TrendForce在内的分析师开始看空的地方。利润来自价格，晶圆厂还没准备好。"
+    },
+    {
+      "view": "三成芯片扛着上市的市值。",
+      "question": "为什么6月的国产算力看起来荒唐？",
+      "answer": "海思、平头哥、昆仑大约七成，而且没上市。上市的三成已经超出他最乐观利润的好几倍。跌破之后，人们想给他看的数字是明年70倍。"
+    },
+    {
+      "view": "晚两年只会压死贵的那一环。",
+      "question": "谁等不起？",
+      "answer": "在他看来，英伟达、谷歌、微软、亚马逊等得起。甲骨文和CoreWeave靠一个客户和高利率。CoreWeave的债是13.5%。晚一两年，这一环可能产生不了估值所折现的现金。"
+    }
+  ],
+  "top_investment_implications": [
+    {
+      "ticker": "NVDA",
+      "company": "Nvidia",
+      "direction": "Long",
+      "confidence": "Medium",
+      "thesis": "Good print, raised guidance, and enough margin to rebate a late customer — medium",
+      "rationale": "Gross margin 75 percent, maybe 72 to 74 next. He still groups it with the clouds that earn, not with the borrowers."
+    },
+    {
+      "ticker": "MU",
+      "company": "Micron",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "Current beats are real, and 2028 price is the risk he is newly unsure about — low",
+      "rationale": "Hynix and Micron prints are strong. The profit jump was price. A 2028 decline would hit earnings hard. He does not know if the new bearish notes are right."
+    },
+    {
+      "ticker": "CRWV",
+      "company": "CoreWeave",
+      "direction": "Short",
+      "confidence": "Low",
+      "thesis": "13.5 percent debt and a single customer, if the build slips one or two years — low",
+      "rationale": "He names CoreWeave with Oracle as the dangerous link. A delay raises the discount and the coupon at the same time."
+    }
+  ],
+  "golden_quotes": [
+    "给出了明年75%就上调了指引",
+    "占到国产的算力芯片的七成",
+    "发债成本已经到13.5"
+  ],
+  "chronology": {
+    "subject": "Haige · June warning · November reversal",
+    "events": [
+      {
+        "date": "2026-06-24",
+        "event": "E189 taped; Haige warns the chip carnival is entering the second half"
+      },
+      {
+        "date": "2026-06-29",
+        "event": "E189 airs; the AI chain then falls"
+      },
+      {
+        "date": "2026-06",
+        "event": "From late June, many A-share AI names fall 50 to 70 percent"
+      },
+      {
+        "date": "2026-11-27",
+        "event": "This episode is taped, on a reversal day"
+      },
+      {
+        "date": "2026-12-06",
+        "event": "E214 publishes"
+      }
+    ]
+  },
+  "review_notes": "| v4.10 window 投资实战派 E214",
+  "extraction_meta": {
+    "model": "manual-gpt-agent-v4.10",
+    "transcript_source": "whisper-small",
+    "status": "approved",
+    "template_version": "4.10"
+  }
+}

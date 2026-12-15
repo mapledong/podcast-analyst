@@ -1,0 +1,118 @@
+{
+  "episode_id": "tzs-ep216",
+  "podcast": "Practical Investments",
+  "host": "David",
+  "metadata": {
+    "episode_number": 216,
+    "title": "AI as a New Civilization — Tang Feihu",
+    "guest": "Tang Feihu",
+    "guest_role": "Former Google; the episode names him 小岛美奈子",
+    "date": "2026-12-13",
+    "duration_minutes": 58,
+    "youtube_url": "",
+    "links": {
+      "apple_podcasts": "https://podcasts.apple.com/cn/podcast/id1718660227",
+      "xiaoyuzhou": "https://www.xiaoyuzhoufm.com/episode/6b1ebeb01cf81347ed905b77"
+    }
+  },
+  "episode_rating": {
+    "overall": 3
+  },
+  "keywords": [
+    "Private:Anthropic",
+    "GOOGL",
+    "Private:MiniMax"
+  ],
+  "conclusion": "Tang Feihu, taped in Hangzhou on December 9, says a model is a cognitive environment. A good one makes a person smarter. People arguing past each other about a cipher, a proof, or P versus NP are often not using the same model, including internal models the public never sees. The model compresses intelligence, and shortening a proof is how a person extracts the knowledge. He credits Levent with real agency on the Riemann work, and notes a formalization pass that found about 5 percent errors, with counterexamples. MiniMax, in his telling, came back to training the base model.",
+  "background": "E216, published Dec 13, taped the evening of Dec 9 in Hangzhou, about 58 minutes. The episode title names Tang Feihu, also 小岛美奈子. Whisper hears the name as Feihuo and a chief-architect seat after Google. David and a regular, Lu Song, are in the room. Not a product pitch.",
+  "important_facts": [
+    "The confusion is a model mismatch. On December 9 the feed says AI broke cryptography, then that it proved something, then that it settled P versus NP. He says people are talking about large models while using different ones. Some are on internal models at frontier labs. Others are on a public chatbot. The scenes are not the same, so the conclusions are not the same. His rule is to use the most frontier model you can actually reach, because that is how you see the direction the world is taking. A model, in this line, is an environment for cognition. A good one makes the person smarter. A bad fit makes the argument look like noise.",
+    "Compression is the human half of the math story. The first display is brute force: thousands of papers at once. People then start pulling out patterns, the way Go players pulled joseki out of AlphaGo. Mathematicians shortening the Riemann proof are doing the same extraction. He says the model compresses intelligence, and so does the person who compresses the proof. A problem associated with Zhang Yitang was recently solved by a model, and the proof is short enough for a graduate student. Levent, on the Riemann work, had large agency in his view. Clay still wants more verification. The work did not stop at one conjecture. He points at the ABC conjecture as the next thing already visible. A formalization release he describes, tens of thousands of historical papers, found about 5 percent errors and supplied formal counterexamples.",
+    "A base-model company is a spend, not a slogan. Algorithm, training, and data teams have to move together. A large firm often tangles that and loses the race measured in seconds. The mission has to be training the base model, not every adjacent product. MiniMax, he says, recognized that and came back to it. Compute is the other non-negotiable. He sketches a team of strong people who drop to a 6 when piled together, against a team built so that 8s and 9s raise the people around them. Saying you are a foundation lab while the budget goes elsewhere is the failure mode. The domestic and overseas labs he is watching only count if the money is actually on the training run."
+  ],
+  "mental_model": {
+    "name": "Same model or no argument × compress the proof × spend on the base",
+    "components": "If two people are not on the same model, they are not in the same argument. Internal lab models and a public chatbot produce different worlds, which is why a cipher scare and a proof can land in the same week and not meet. Use the frontier system you can reach. Then do the human job: shorten the proof until a pattern appears. Thousands of papers are the brute display. A short proof a graduate student can read is the compression. About 5 percent errors found in a formalization pass are the audit. A lab that will not spend on the base-model run is advertising. MiniMax coming back to that run is the counterexample he likes.",
+    "application": "Private:Anthropic is the lab behind the Riemann work he gives Levent credit for. GOOGL is his old employer and the DeepMind formalization he describes. Private:MiniMax is the lab that returned to training the base model. No round size is on the tape. The action is to match the model to the claim, and to check whether a lab is spending on the training run it advertises."
+  },
+  "key_insights": [
+    {
+      "view": "A different model is a different world.",
+      "question": "Why do the headlines not agree?",
+      "answer": "A cipher break, a proof, and P versus NP can all be in the feed while people are on different models, some internal. He wants the frontier model you can actually reach, because that is the environment the next year will be argued in."
+    },
+    {
+      "view": "Shortening the proof is the human work.",
+      "question": "What is compression here?",
+      "answer": "Thousands of papers are the brute arrival. Pulling joseki out of Go, or cutting the Riemann proof down, is the person extracting a pattern. A Zhang Yitang problem fell to a short proof. A formalization pass found about 5 percent errors."
+    },
+    {
+      "view": "The slogan is not the training run.",
+      "question": "What makes a base-model company?",
+      "answer": "Algorithm, data, and training have to move together, the mission has to be the base model, and the compute has to be real. MiniMax came back to that. Saying it while spending elsewhere does not count."
+    }
+  ],
+  "top_investment_implications": [
+    {
+      "ticker": "Private:Anthropic",
+      "company": "Anthropic",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "The lab whose Riemann work he says still depended on a person — low",
+      "rationale": "Levent had large agency. Clay still wants more checks. Not a new price."
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "Former employer, and the formalization pass that found about 5 percent errors — low",
+      "rationale": "DeepMind-style release of many formalized papers, with counterexamples. He also worked at Google."
+    },
+    {
+      "ticker": "Private:MiniMax",
+      "company": "MiniMax",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "The lab he says returned to training the base model — low",
+      "rationale": "The contrast with firms that advertise a foundation mission and spend elsewhere."
+    }
+  ],
+  "golden_quotes": [
+    "好的模型能让人变得更聪明",
+    "模型才是压缩机智能",
+    "好像5%左右的错误的反例"
+  ],
+  "chronology": {
+    "subject": "Tang Feihu · models as an environment · Hangzhou",
+    "events": [
+      {
+        "date": "2020s",
+        "event": "Works at Google, in the episode account"
+      },
+      {
+        "date": "2026-11",
+        "event": "Riemann and P versus NP claims are the confusion he is answering"
+      },
+      {
+        "date": "2026-12-09",
+        "event": "Taped in Hangzhou in the evening"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "E216 publishes"
+      },
+      {
+        "date": "2026-12-13",
+        "event": "He names MiniMax as having returned to base-model training"
+      }
+    ]
+  },
+  "review_notes": "| v4.10 window TZS E216",
+  "extraction_meta": {
+    "model": "manual-gpt-agent-v4.10",
+    "transcript_source": "whisper-small",
+    "status": "approved",
+    "template_version": "4.10"
+  }
+}

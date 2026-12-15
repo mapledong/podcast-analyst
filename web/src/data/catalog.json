@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T14:11:29.161Z",
+  "generatedAt": "2026-12-15T14:26:58.418Z",
   "podcasts": [
     {
       "id": "invest-like-the-best",
@@ -59,7 +59,7 @@
       "accent_color": "#1A5F4A",
       "youtube_url": "https://www.youtube.com/results?search_query=投资实战派",
       "cover_url": "/covers/touzi-shizhanpai.jpg",
-      "episodeCount": 54
+      "episodeCount": 57
     },
     {
       "id": "silicon-valley-101",
@@ -166,53 +166,6 @@
         }
       ],
       "chronologySubject": "Spector · Flapping Airplanes · data efficiency"
-    },
-    {
-      "id": "acq-lego",
-      "podcastId": "acquired",
-      "episodeNumber": 216,
-      "title": "LEGO",
-      "guest": "Ben Gilbert and David Rosenthal",
-      "displayTitle": "LEGO",
-      "displaySubtitle": "Hosts, Acquired",
-      "guestRole": "Hosts, Acquired",
-      "date": "2026-12-07",
-      "durationMinutes": 241,
-      "readMinutes": 8,
-      "rating": 3,
-      "conclusion": "Acquired tells LEGO as a modular system, not a toy SKU. A brick made today fits every brick since 1958, and the company has made on the order of a trillion of them. Minifigures outnumber living humans, more than 10 billion. The family still owns it, and they mold every plastic brick themselves. From 1993 to 2003 invested capital returned less than zero. In 2003 sales fell 30 percent, the loss was about $160 million, and debt was about $800 million. Adults are now about half of revenue.",
-      "youtubeUrl": "https://www.youtube.com/watch?v=1F9aMrQKhA0",
-      "summaryFile": "acq-lego.md",
-      "availableLocales": [
-        "en"
-      ],
-      "defaultLocale": "en",
-      "keywords": [
-        "Private:LEGO",
-        "MAT",
-        "HAS"
-      ],
-      "investmentIdeas": [
-        {
-          "ticker": "Private:LEGO",
-          "direction": "Long",
-          "confidence": "Medium",
-          "thesis": "Family-owned brick system, adults about half of revenue, after a decade that returned less than zero — medium"
-        },
-        {
-          "ticker": "MAT",
-          "direction": "Long",
-          "confidence": "Low",
-          "thesis": "The toy giant LEGO was chasing at about $2 billion of revenue in the late 1980s — low"
-        },
-        {
-          "ticker": "HAS",
-          "direction": "Long",
-          "confidence": "Low",
-          "thesis": "The other late-1980s comparison, also about $2 billion while LEGO hit $1 billion — low"
-        }
-      ],
-      "chronologySubject": "LEGO · 1958 brick · 2003 rescue · adult sets"
     },
     {
       "id": "ep503",
@@ -7719,6 +7672,200 @@
       "chronologySubject": "Token Maxing · OpenClaw · Hermes"
     },
     {
+      "id": "tzs-ep216",
+      "podcastId": "touzi-shizhanpai",
+      "episodeNumber": 216,
+      "title": "AI as a New Civilization — Tang Feihu",
+      "guest": "Tang Feihu",
+      "displayTitle": "Tang Feihu",
+      "displaySubtitle": "Former Google; the episode names him 小岛美奈子",
+      "guestRole": "Former Google; the episode names him 小岛美奈子",
+      "date": "2026-12-13",
+      "durationMinutes": 58,
+      "readMinutes": 5,
+      "rating": 3,
+      "conclusion": "Tang Feihu, taped in Hangzhou on December 9, says a model is a cognitive environment. A good one makes a person smarter. People arguing past each other about a cipher, a proof, or P versus NP are often not using the same model, including internal models the public never sees. The model compresses intelligence, and shortening a proof is how a person extracts the knowledge. He credits Levent with real agency on the Riemann work, and notes a formalization pass that found about 5 percent errors, with counterexamples. MiniMax, in his telling, came back to training the base model.",
+      "youtubeUrl": "",
+      "summaryFile": "tzs-ep216.md",
+      "summaryFileZh": "tzs-ep216.md",
+      "availableLocales": [
+        "en",
+        "zh"
+      ],
+      "defaultLocale": "en",
+      "keywords": [
+        "Private:Anthropic",
+        "GOOGL",
+        "Private:MiniMax"
+      ],
+      "investmentIdeas": [
+        {
+          "ticker": "Private:Anthropic",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "The lab whose Riemann work he says still depended on a person — low"
+        },
+        {
+          "ticker": "GOOGL",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "Former employer, and the formalization pass that found about 5 percent errors — low"
+        },
+        {
+          "ticker": "Private:MiniMax",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "The lab he says returned to training the base model — low"
+        }
+      ],
+      "chronologySubject": "Tang Feihu · models as an environment · Hangzhou"
+    },
+    {
+      "id": "tzs-ep215",
+      "podcastId": "touzi-shizhanpai",
+      "episodeNumber": 215,
+      "title": "Remembering Buffett — Yongqing and David",
+      "guest": "David",
+      "displayTitle": "David",
+      "displaySubtitle": "Co-host, on Buffett after December 1",
+      "guestRole": "Co-host, on Buffett after December 1",
+      "date": "2026-12-09",
+      "durationMinutes": 100,
+      "readMinutes": 5,
+      "rating": 3,
+      "conclusion": "Yongqing and David taped this on December 4, after Warren Buffett died on December 1 at 96. The fact they keep returning to is that about 99 percent of the money arrived after 65. A fortune of $100 million or $500 million would have been enough to stop, buy Treasuries, and leave. He did not. In 2008 he bought into the panic, including Goldman preferred. The late Apple purchase, started in 2016, is the one they call his most successful, with a floating profit of about $140 billion. The talent was the work, not a tool for cashing out.",
+      "youtubeUrl": "",
+      "summaryFile": "tzs-ep215.md",
+      "summaryFileZh": "tzs-ep215.md",
+      "availableLocales": [
+        "en",
+        "zh"
+      ],
+      "defaultLocale": "en",
+      "keywords": [
+        "BRK.B",
+        "AAPL",
+        "GS"
+      ],
+      "investmentIdeas": [
+        {
+          "ticker": "BRK.B",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "The vehicle that kept compounding after a fortune was already enough to stop — low"
+        },
+        {
+          "ticker": "AAPL",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "The 2016 purchase they call his most successful, about $140 billion of floating profit — low"
+        },
+        {
+          "ticker": "GS",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "The 2008 preferred taken in the panic — low"
+        }
+      ],
+      "chronologySubject": "Buffett · partnership · Apple · December 2026"
+    },
+    {
+      "id": "acq-lego",
+      "podcastId": "acquired",
+      "episodeNumber": 216,
+      "title": "LEGO",
+      "guest": "Ben Gilbert and David Rosenthal",
+      "displayTitle": "LEGO",
+      "displaySubtitle": "Hosts, Acquired",
+      "guestRole": "Hosts, Acquired",
+      "date": "2026-12-07",
+      "durationMinutes": 241,
+      "readMinutes": 8,
+      "rating": 3,
+      "conclusion": "Acquired tells LEGO as a modular system, not a toy SKU. A brick made today fits every brick since 1958, and the company has made on the order of a trillion of them. Minifigures outnumber living humans, more than 10 billion. The family still owns it, and they mold every plastic brick themselves. From 1993 to 2003 invested capital returned less than zero. In 2003 sales fell 30 percent, the loss was about $160 million, and debt was about $800 million. Adults are now about half of revenue.",
+      "youtubeUrl": "https://www.youtube.com/watch?v=1F9aMrQKhA0",
+      "summaryFile": "acq-lego.md",
+      "availableLocales": [
+        "en"
+      ],
+      "defaultLocale": "en",
+      "keywords": [
+        "Private:LEGO",
+        "MAT",
+        "HAS"
+      ],
+      "investmentIdeas": [
+        {
+          "ticker": "Private:LEGO",
+          "direction": "Long",
+          "confidence": "Medium",
+          "thesis": "Family-owned brick system, adults about half of revenue, after a decade that returned less than zero — medium"
+        },
+        {
+          "ticker": "MAT",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "The toy giant LEGO was chasing at about $2 billion of revenue in the late 1980s — low"
+        },
+        {
+          "ticker": "HAS",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "The other late-1980s comparison, also about $2 billion while LEGO hit $1 billion — low"
+        }
+      ],
+      "chronologySubject": "LEGO · 1958 brick · 2003 rescue · adult sets"
+    },
+    {
+      "id": "tzs-ep214",
+      "podcastId": "touzi-shizhanpai",
+      "episodeNumber": 214,
+      "title": "AI Drawdown: Gear Change or Bubble Exit — Yongqing with Haige",
+      "guest": "Haige",
+      "displayTitle": "Haige",
+      "displaySubtitle": "Amateur investor, 20-plus years in chips and communications",
+      "guestRole": "Amateur investor, 20-plus years in chips and communications",
+      "date": "2026-12-06",
+      "durationMinutes": 94,
+      "readMinutes": 6,
+      "rating": 3,
+      "conclusion": "Haige, back after the June warning, says the industry is still hot and 2027 still looks fine. What broke is the 2028 story, starting with memory, where the profit surge was price and the volume cannot be built for two years. Nvidia last quarter was a good print that still fell, with next-year guidance near 75 percent and raised. The names he will not defend are Oracle and CoreWeave. CoreWeave is issuing debt at 13.5 percent. A one- or two-year delay is what breaks that link. Nvidia and the big clouds, he still thinks, can pay.",
+      "youtubeUrl": "",
+      "summaryFile": "tzs-ep214.md",
+      "summaryFileZh": "tzs-ep214.md",
+      "availableLocales": [
+        "en",
+        "zh"
+      ],
+      "defaultLocale": "en",
+      "keywords": [
+        "NVDA",
+        "MU",
+        "CRWV"
+      ],
+      "investmentIdeas": [
+        {
+          "ticker": "NVDA",
+          "direction": "Long",
+          "confidence": "Medium",
+          "thesis": "Good print, raised guidance, and enough margin to rebate a late customer — medium"
+        },
+        {
+          "ticker": "MU",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "Current beats are real, and 2028 price is the risk he is newly unsure about — low"
+        },
+        {
+          "ticker": "CRWV",
+          "direction": "Short",
+          "confidence": "Low",
+          "thesis": "13.5 percent debt and a single customer, if the build slips one or two years — low"
+        }
+      ],
+      "chronologySubject": "Haige · June warning · November reversal"
+    },
+    {
       "id": "tzs-ep213",
       "podcastId": "touzi-shizhanpai",
       "episodeNumber": 213,
@@ -9713,6 +9860,41 @@
       "chronologySubject": "Semiconductor cycles & AI stack"
     },
     {
+      "id": "acq-the-walt-disney-company",
+      "podcastId": "acquired",
+      "episodeNumber": 212,
+      "title": "The Walt Disney Company",
+      "guest": "The Walt Disney Company",
+      "displayTitle": "The Walt Disney Company",
+      "displaySubtitle": "Season 19 · Episode 4 · Part 1: Walt's Era",
+      "guestRole": "Season 19 · Episode 4 · Part 1: Walt's Era",
+      "date": "2026-06-21",
+      "durationMinutes": 271,
+      "readMinutes": 5,
+      "rating": 5,
+      "conclusion": "Disney is less a Hollywood studio than a flywheel company born when Walt fused art and commerce in Marceline — betting the farm on synchronized sound, Snow White, and eventually Disneyland while competitors treated animation as a fad. Ben and David trace Kansas City failures to the 1923 Alice Comedies contract, Mickey-driven consumer products, the 1937 Snow White cathedral ($1.5M cost, $8M rentals, first soundtrack album, 2,183 SKUs), ABC-financed Disneyland (1955), and today's parks segment (~$36B revenue, ~$10B profit — double studio profit). Part 1 ends on Walt's era; the Renaissance awaits Part 2.",
+      "youtubeUrl": "",
+      "summaryFile": "acq-the-walt-disney-company.md",
+      "availableLocales": [
+        "en"
+      ],
+      "defaultLocale": "en",
+      "keywords": [
+        "Flywheel",
+        "Theme Parks",
+        "Media IP"
+      ],
+      "investmentIdeas": [
+        {
+          "ticker": "DIS",
+          "direction": "Long",
+          "confidence": "High",
+          "thesis": "Parks (~$10B profit) anchor the flywheel Part 1 explains — IP refreshes (Marvel, Star Wars) feed physical monetization; Seven Powers on heritage IP and counterpositioning explain why Paramount cannot replicate a century of affection"
+        }
+      ],
+      "chronologySubject": "The Walt Disney Company · Walt's Era"
+    },
+    {
       "id": "tzs-ep188",
       "podcastId": "touzi-shizhanpai",
       "episodeNumber": 188,
@@ -9896,41 +10078,6 @@
         }
       ],
       "chronologySubject": "Tanyue School · Innovative Education · Super High Schoolers"
-    },
-    {
-      "id": "acq-the-walt-disney-company",
-      "podcastId": "acquired",
-      "episodeNumber": 212,
-      "title": "The Walt Disney Company",
-      "guest": "The Walt Disney Company",
-      "displayTitle": "The Walt Disney Company",
-      "displaySubtitle": "Season 19 · Episode 4 · Part 1: Walt's Era",
-      "guestRole": "Season 19 · Episode 4 · Part 1: Walt's Era",
-      "date": "2026-06-21",
-      "durationMinutes": 271,
-      "readMinutes": 5,
-      "rating": 5,
-      "conclusion": "Disney is less a Hollywood studio than a flywheel company born when Walt fused art and commerce in Marceline — betting the farm on synchronized sound, Snow White, and eventually Disneyland while competitors treated animation as a fad. Ben and David trace Kansas City failures to the 1923 Alice Comedies contract, Mickey-driven consumer products, the 1937 Snow White cathedral ($1.5M cost, $8M rentals, first soundtrack album, 2,183 SKUs), ABC-financed Disneyland (1955), and today's parks segment (~$36B revenue, ~$10B profit — double studio profit). Part 1 ends on Walt's era; the Renaissance awaits Part 2.",
-      "youtubeUrl": "",
-      "summaryFile": "acq-the-walt-disney-company.md",
-      "availableLocales": [
-        "en"
-      ],
-      "defaultLocale": "en",
-      "keywords": [
-        "Flywheel",
-        "Theme Parks",
-        "Media IP"
-      ],
-      "investmentIdeas": [
-        {
-          "ticker": "DIS",
-          "direction": "Long",
-          "confidence": "High",
-          "thesis": "Parks (~$10B profit) anchor the flywheel Part 1 explains — IP refreshes (Marvel, Star Wars) feed physical monetization; Seven Powers on heritage IP and counterpositioning explain why Paramount cannot replicate a century of affection"
-        }
-      ],
-      "chronologySubject": "The Walt Disney Company · Walt's Era"
     },
     {
       "id": "tzs-ep186",
@@ -11236,82 +11383,6 @@
       "chronologySubject": "Hu Wei · Apple Culture"
     },
     {
-      "id": "bb-games-workshop-the-world-of-warhammer",
-      "podcastId": "business-breakdowns",
-      "episodeNumber": 239,
-      "title": "Games Workshop: The World of Warhammer",
-      "guest": "Games Workshop",
-      "displayTitle": "Games Workshop",
-      "displaySubtitle": "The World of Warhammer · Public · GMWKF",
-      "guestRole": "Public · GMWKF",
-      "date": "2026-01-30",
-      "durationMinutes": 39,
-      "readMinutes": 3,
-      "rating": 4,
-      "conclusion": "Games Workshop is a rare hobby IP compounder: roughly 575 stores, 70% gross margins, >40% EBIT margins, and a customer loop that pulls teenagers back in their 30s and 40s. The Warhammer universe provides pricing power, direct distribution, and high-margin licensing optionality. The public-equity question is whether Amazon/2027 media expansion grows the funnel without diluting the hobby's scarcity and community.",
-      "youtubeUrl": "https://www.youtube.com/watch?v=_wUIQkNi6Ag",
-      "summaryFile": "bb-games-workshop-the-world-of-warhammer.md",
-      "availableLocales": [
-        "en"
-      ],
-      "defaultLocale": "en",
-      "keywords": [
-        "GMWKF",
-        "Warhammer",
-        "Licensing"
-      ],
-      "investmentIdeas": [
-        {
-          "ticker": "GMWKF",
-          "direction": "Long",
-          "confidence": "Medium",
-          "thesis": "Games Workshop combines owned IP, direct channels, 70% gross margins, >40% EBIT margins, and licensing optionality; the risk is that media expansion or pricing overreach weakens the community-driven hobby core."
-        }
-      ],
-      "chronologySubject": "Games Workshop · Warhammer"
-    },
-    {
-      "id": "acq-the-nfl",
-      "podcastId": "acquired",
-      "episodeNumber": 208,
-      "title": "The NFL",
-      "guest": "The NFL",
-      "displayTitle": "The NFL",
-      "displaySubtitle": "Season 19",
-      "guestRole": "Season 19",
-      "date": "2026-01-26",
-      "durationMinutes": 257,
-      "readMinutes": 7,
-      "rating": 5,
-      "conclusion": "The NFL is less a sports league than a century-long exercise in cooperative capitalism. Owners share national media revenue equally, cap player costs as a fixed percentage of that pool, and engineer competitive balance through reverse-order drafts and strength-of-schedule — producing a product where any team can win on any given Sunday. Television transformed ticket-dependent barnstormers into America's dominant media property; the 2023–2033 rights package alone exceeds $112 billion. Ben and David frame the league as communist capitalism among billionaires — rivals who chose to grow the pie together. The 2026 remaster adds private equity minority stakes with league-level carry, Taylor Swift-driven demographic expansion, and Forbes franchise valuations averaging $7.1 billion. The bear case remains revenue inequality across markets, but structurally the NFL remains the most perfectly designed American sports media business.",
-      "youtubeUrl": "",
-      "summaryFile": "acq-the-nfl.md",
-      "availableLocales": [
-        "en"
-      ],
-      "defaultLocale": "en",
-      "keywords": [
-        "Revenue Sharing",
-        "Media Rights",
-        "Competitive Balance"
-      ],
-      "investmentIdeas": [
-        {
-          "ticker": "DIS",
-          "direction": "Watch",
-          "confidence": "Medium",
-          "thesis": "Disney's pending acquisition of NFL Network and fantasy app in exchange for ~10% of ESPN equity ties the largest sports cable brand to the NFL for a generation — a bet on NFL content as streaming anchor tenant."
-        },
-        {
-          "ticker": "AMZN",
-          "direction": "Watch",
-          "confidence": "Medium",
-          "thesis": "Amazon's Thursday Night Football and reported $100M+ New Heights podcast deal validate tech platforms as incremental NFL distribution beyond traditional networks."
-        }
-      ],
-      "chronologySubject": "National Football League"
-    },
-    {
       "id": "tzs-ep167",
       "podcastId": "touzi-shizhanpai",
       "episodeNumber": 167,
@@ -12135,6 +12206,82 @@
         }
       ],
       "chronologySubject": "Shen Yujun · Ant Lingbo"
+    },
+    {
+      "id": "bb-games-workshop-the-world-of-warhammer",
+      "podcastId": "business-breakdowns",
+      "episodeNumber": 239,
+      "title": "Games Workshop: The World of Warhammer",
+      "guest": "Games Workshop",
+      "displayTitle": "Games Workshop",
+      "displaySubtitle": "The World of Warhammer · Public · GMWKF",
+      "guestRole": "Public · GMWKF",
+      "date": "2026-01-30",
+      "durationMinutes": 39,
+      "readMinutes": 3,
+      "rating": 4,
+      "conclusion": "Games Workshop is a rare hobby IP compounder: roughly 575 stores, 70% gross margins, >40% EBIT margins, and a customer loop that pulls teenagers back in their 30s and 40s. The Warhammer universe provides pricing power, direct distribution, and high-margin licensing optionality. The public-equity question is whether Amazon/2027 media expansion grows the funnel without diluting the hobby's scarcity and community.",
+      "youtubeUrl": "https://www.youtube.com/watch?v=_wUIQkNi6Ag",
+      "summaryFile": "bb-games-workshop-the-world-of-warhammer.md",
+      "availableLocales": [
+        "en"
+      ],
+      "defaultLocale": "en",
+      "keywords": [
+        "GMWKF",
+        "Warhammer",
+        "Licensing"
+      ],
+      "investmentIdeas": [
+        {
+          "ticker": "GMWKF",
+          "direction": "Long",
+          "confidence": "Medium",
+          "thesis": "Games Workshop combines owned IP, direct channels, 70% gross margins, >40% EBIT margins, and licensing optionality; the risk is that media expansion or pricing overreach weakens the community-driven hobby core."
+        }
+      ],
+      "chronologySubject": "Games Workshop · Warhammer"
+    },
+    {
+      "id": "acq-the-nfl",
+      "podcastId": "acquired",
+      "episodeNumber": 208,
+      "title": "The NFL",
+      "guest": "The NFL",
+      "displayTitle": "The NFL",
+      "displaySubtitle": "Season 19",
+      "guestRole": "Season 19",
+      "date": "2026-01-26",
+      "durationMinutes": 257,
+      "readMinutes": 7,
+      "rating": 5,
+      "conclusion": "The NFL is less a sports league than a century-long exercise in cooperative capitalism. Owners share national media revenue equally, cap player costs as a fixed percentage of that pool, and engineer competitive balance through reverse-order drafts and strength-of-schedule — producing a product where any team can win on any given Sunday. Television transformed ticket-dependent barnstormers into America's dominant media property; the 2023–2033 rights package alone exceeds $112 billion. Ben and David frame the league as communist capitalism among billionaires — rivals who chose to grow the pie together. The 2026 remaster adds private equity minority stakes with league-level carry, Taylor Swift-driven demographic expansion, and Forbes franchise valuations averaging $7.1 billion. The bear case remains revenue inequality across markets, but structurally the NFL remains the most perfectly designed American sports media business.",
+      "youtubeUrl": "",
+      "summaryFile": "acq-the-nfl.md",
+      "availableLocales": [
+        "en"
+      ],
+      "defaultLocale": "en",
+      "keywords": [
+        "Revenue Sharing",
+        "Media Rights",
+        "Competitive Balance"
+      ],
+      "investmentIdeas": [
+        {
+          "ticker": "DIS",
+          "direction": "Watch",
+          "confidence": "Medium",
+          "thesis": "Disney's pending acquisition of NFL Network and fantasy app in exchange for ~10% of ESPN equity ties the largest sports cable brand to the NFL for a generation — a bet on NFL content as streaming anchor tenant."
+        },
+        {
+          "ticker": "AMZN",
+          "direction": "Watch",
+          "confidence": "Medium",
+          "thesis": "Amazon's Thursday Night Football and reported $100M+ New Heights podcast deal validate tech platforms as incremental NFL distribution beyond traditional networks."
+        }
+      ],
+      "chronologySubject": "National Football League"
     },
     {
       "id": "bb-databricks-from-data-to-decisions",
@@ -14258,50 +14405,6 @@
         }
       ],
       "chronologySubject": "Yao Shunyu · OpenAI Agent Research"
-    },
-    {
-      "id": "zj-ep109",
-      "podcastId": "zhang-xiaojun",
-      "episodeNumber": 109,
-      "title": "Robot Data Famine? Xie Chen on Simulation, Synthetic Data, Meta's Scale AI Deal, and Alexandr Wang",
-      "guest": "Xie Chen",
-      "displayTitle": "Xie Chen",
-      "displaySubtitle": "Lightwheel Intelligence Founder & CEO",
-      "guestRole": "Lightwheel Intelligence Founder & CEO",
-      "date": "2025-06-20",
-      "durationMinutes": 101,
-      "readMinutes": 3,
-      "rating": 3,
-      "conclusion": "Galbot co-founder Xie Chen argues embodied AI sits at GPT-1 stage — real robot data is ~1% of training mix; synthetic data and simulation dominate. Meta's ~$30B Scale AI bet validates labeling infrastructure, but Galbot sees real-world capture as the scarce 1%. He calls Nvidia a simulation company at core — Omniverse and Isaac compound before fleet scale. Investors should Watch Meta (META) on data-platform ROI and Nvidia (NVDA) on sim-to-real tooling monetization, not assume hardware alone wins embodied AI.",
-      "youtubeUrl": "https://www.youtube.com/watch?v=pWY0HVUH8GA",
-      "summaryFile": "zj-ep109.md",
-      "summaryFileZh": "zj-ep109.md",
-      "availableLocales": [
-        "en",
-        "zh"
-      ],
-      "defaultLocale": "en",
-      "keywords": [
-        "META",
-        "NVDA",
-        "Synthetic Data",
-        "Embodied AI"
-      ],
-      "investmentIdeas": [
-        {
-          "ticker": "META",
-          "direction": "Watch",
-          "confidence": "Medium",
-          "thesis": "Meta (META): ~$30B Scale AI bet validates data-factory economics for embodied era — Watch labeled throughput and robotics pipeline integration"
-        },
-        {
-          "ticker": "NVDA",
-          "direction": "Watch",
-          "confidence": "Medium",
-          "thesis": "Nvidia (NVDA): Xie frames NV as simulation company — Omniverse/Isaac sim-to-real tooling may compound before embodied unit volumes; Watch developer lock-in"
-        }
-      ],
-      "chronologySubject": "Xie Chen · Galbot Embodied Data"
     },
     {
       "id": "bb-goosehead-insuring-coverage",
@@ -18149,82 +18252,6 @@
       "chronologySubject": "Slack / Salesforce acquisition"
     },
     {
-      "id": "acq-virgin-galactic",
-      "podcastId": "acquired",
-      "episodeNumber": 110,
-      "title": "Virgin Galactic",
-      "guest": "Virgin Galactic",
-      "displayTitle": "Virgin Galactic",
-      "displaySubtitle": "Season 7 · Episode 6",
-      "guestRole": "Season 7 · Episode 6",
-      "date": "2020-11-22",
-      "durationMinutes": 108,
-      "readMinutes": 5,
-      "rating": 3,
-      "conclusion": "Virgin Galactic's story spans Peter Diamandis's 1996 $10M XPRIZE (won 2004 by Burt Rutan's SpaceShipOne after Paul Allen's ~$20M secret funding) to Richard Branson's 2004 \"screw it, let's do it\" acquisition the night before the prize flight. Tickets started at $200,000; ~600 paid full price plus deposits on \"One Small Step.\" Sixteen years and $1B+ R&D later, suborbital tourism still awaits routine passenger flights — Branson SPAC'd the company in 2019 with Chamath (VG Acquisition Corp). Bull case: 1.8M humans with $10M+ net worth × 10% uptake × $250K ≈ $50B lifetime revenue potential; bear case: SpaceX reached orbit routinely while Virgin delayed through 2020 COVID and 15th postponement culture. Feather reentry and White Knight mothership design remain ingenious; capitalization and market-existence risk do not — ASCEND 2020 live episode compares SpaceX orbital cadence to 16 years of Virgin schedule slips and November 2020 COVID test delay.",
-      "youtubeUrl": "",
-      "summaryFile": "acq-virgin-galactic.md",
-      "availableLocales": [
-        "en"
-      ],
-      "defaultLocale": "en",
-      "keywords": [
-        "Space Tourism",
-        "XPRIZE",
-        "SPAC Financing"
-      ],
-      "investmentIdeas": [
-        {
-          "ticker": "SPCE",
-          "direction": "Watch",
-          "confidence": "Low",
-          "thesis": "High-beta call on suborbital tourism execution; November 2020 test delay and 16-year slip history keep bear case alive despite preorder backlog."
-        },
-        {
-          "ticker": "SPACE",
-          "direction": "Watch",
-          "confidence": "Low",
-          "thesis": "Private SpaceX not investable here — episode uses as execution benchmark; orbital launch revenue vs. Virgin tourism TAM contrast."
-        }
-      ],
-      "chronologySubject": "Virgin Galactic"
-    },
-    {
-      "id": "acq-superhuman",
-      "podcastId": "acquired",
-      "episodeNumber": 109,
-      "title": "Superhuman Part II - Designing Software to Feel like a Game",
-      "guest": "Rahul Vohra",
-      "displayTitle": "Rahul Vohra",
-      "displaySubtitle": "Superhuman Part II - Designing Software to Feel like a Game · Season 7",
-      "guestRole": "Season 7",
-      "date": "2020-11-12",
-      "durationMinutes": 56,
-      "readMinutes": 4,
-      "rating": 3,
-      "conclusion": "This Acquired LP episode visits Superhuman HQ with CEO Rahul Vohra (Rapportive sold to LinkedIn 2012) on PMF science, not game design. Superhuman spent ~2½ years pre-launch (Feb 2015–summer 2017): a year sketching, a year designing, 14-person team before ship — heresy versus MVP dogma but rational when competing with Gmail and Outlook in an established market. Pricing locked at $30/month from Crossing the Chasm early-adopter framing; waitlist grew to 180,000 with weekly admission throttles. Rahul's Sean Ellis-inspired survey: users who'd be \"very disappointed\" without the product define PMF; four-step loop segments lovers, builds for them, surveys ~40% disappointment threshold, then grows. Second-time-founder discipline let the team ignore premature-launch pressure — relevant as Airbnb, DoorDash, and Slack IPO season framed the conversation.",
-      "youtubeUrl": "",
-      "summaryFile": "acq-superhuman.md",
-      "availableLocales": [
-        "en"
-      ],
-      "defaultLocale": "en",
-      "keywords": [
-        "Product-Market Fit",
-        "Premium SaaS",
-        "Sean Ellis Survey"
-      ],
-      "investmentIdeas": [
-        {
-          "ticker": "GOOGL",
-          "direction": "Watch",
-          "confidence": "Low",
-          "thesis": "Gmail incumbent Superhuman displaces among power users; Google's UX bar and workspace bundling determine whether premium email niche sustains."
-        }
-      ],
-      "chronologySubject": "Rahul Vohra / Superhuman"
-    },
-    {
       "id": "fnd-132-edwin-land-steve-jobs-s-hero",
       "podcastId": "founders",
       "episodeNumber": 132,
@@ -18258,6 +18285,50 @@
         }
       ],
       "chronologySubject": "Edwin Land · Polaroid · SX-70"
+    },
+    {
+      "id": "zj-ep109",
+      "podcastId": "zhang-xiaojun",
+      "episodeNumber": 109,
+      "title": "Robot Data Famine? Xie Chen on Simulation, Synthetic Data, Meta's Scale AI Deal, and Alexandr Wang",
+      "guest": "Xie Chen",
+      "displayTitle": "Xie Chen",
+      "displaySubtitle": "Lightwheel Intelligence Founder & CEO",
+      "guestRole": "Lightwheel Intelligence Founder & CEO",
+      "date": "2025-06-20",
+      "durationMinutes": 101,
+      "readMinutes": 3,
+      "rating": 3,
+      "conclusion": "Galbot co-founder Xie Chen argues embodied AI sits at GPT-1 stage — real robot data is ~1% of training mix; synthetic data and simulation dominate. Meta's ~$30B Scale AI bet validates labeling infrastructure, but Galbot sees real-world capture as the scarce 1%. He calls Nvidia a simulation company at core — Omniverse and Isaac compound before fleet scale. Investors should Watch Meta (META) on data-platform ROI and Nvidia (NVDA) on sim-to-real tooling monetization, not assume hardware alone wins embodied AI.",
+      "youtubeUrl": "https://www.youtube.com/watch?v=pWY0HVUH8GA",
+      "summaryFile": "zj-ep109.md",
+      "summaryFileZh": "zj-ep109.md",
+      "availableLocales": [
+        "en",
+        "zh"
+      ],
+      "defaultLocale": "en",
+      "keywords": [
+        "META",
+        "NVDA",
+        "Synthetic Data",
+        "Embodied AI"
+      ],
+      "investmentIdeas": [
+        {
+          "ticker": "META",
+          "direction": "Watch",
+          "confidence": "Medium",
+          "thesis": "Meta (META): ~$30B Scale AI bet validates data-factory economics for embodied era — Watch labeled throughput and robotics pipeline integration"
+        },
+        {
+          "ticker": "NVDA",
+          "direction": "Watch",
+          "confidence": "Medium",
+          "thesis": "Nvidia (NVDA): Xie frames NV as simulation company — Omniverse/Isaac sim-to-real tooling may compound before embodied unit volumes; Watch developer lock-in"
+        }
+      ],
+      "chronologySubject": "Xie Chen · Galbot Embodied Data"
     },
     {
       "id": "tzs-ep109",
@@ -19493,6 +19564,82 @@
         }
       ],
       "chronologySubject": "Andy Grove · Swimming Across · Intel"
+    },
+    {
+      "id": "acq-virgin-galactic",
+      "podcastId": "acquired",
+      "episodeNumber": 110,
+      "title": "Virgin Galactic",
+      "guest": "Virgin Galactic",
+      "displayTitle": "Virgin Galactic",
+      "displaySubtitle": "Season 7 · Episode 6",
+      "guestRole": "Season 7 · Episode 6",
+      "date": "2020-11-22",
+      "durationMinutes": 108,
+      "readMinutes": 5,
+      "rating": 3,
+      "conclusion": "Virgin Galactic's story spans Peter Diamandis's 1996 $10M XPRIZE (won 2004 by Burt Rutan's SpaceShipOne after Paul Allen's ~$20M secret funding) to Richard Branson's 2004 \"screw it, let's do it\" acquisition the night before the prize flight. Tickets started at $200,000; ~600 paid full price plus deposits on \"One Small Step.\" Sixteen years and $1B+ R&D later, suborbital tourism still awaits routine passenger flights — Branson SPAC'd the company in 2019 with Chamath (VG Acquisition Corp). Bull case: 1.8M humans with $10M+ net worth × 10% uptake × $250K ≈ $50B lifetime revenue potential; bear case: SpaceX reached orbit routinely while Virgin delayed through 2020 COVID and 15th postponement culture. Feather reentry and White Knight mothership design remain ingenious; capitalization and market-existence risk do not — ASCEND 2020 live episode compares SpaceX orbital cadence to 16 years of Virgin schedule slips and November 2020 COVID test delay.",
+      "youtubeUrl": "",
+      "summaryFile": "acq-virgin-galactic.md",
+      "availableLocales": [
+        "en"
+      ],
+      "defaultLocale": "en",
+      "keywords": [
+        "Space Tourism",
+        "XPRIZE",
+        "SPAC Financing"
+      ],
+      "investmentIdeas": [
+        {
+          "ticker": "SPCE",
+          "direction": "Watch",
+          "confidence": "Low",
+          "thesis": "High-beta call on suborbital tourism execution; November 2020 test delay and 16-year slip history keep bear case alive despite preorder backlog."
+        },
+        {
+          "ticker": "SPACE",
+          "direction": "Watch",
+          "confidence": "Low",
+          "thesis": "Private SpaceX not investable here — episode uses as execution benchmark; orbital launch revenue vs. Virgin tourism TAM contrast."
+        }
+      ],
+      "chronologySubject": "Virgin Galactic"
+    },
+    {
+      "id": "acq-superhuman",
+      "podcastId": "acquired",
+      "episodeNumber": 109,
+      "title": "Superhuman Part II - Designing Software to Feel like a Game",
+      "guest": "Rahul Vohra",
+      "displayTitle": "Rahul Vohra",
+      "displaySubtitle": "Superhuman Part II - Designing Software to Feel like a Game · Season 7",
+      "guestRole": "Season 7",
+      "date": "2020-11-12",
+      "durationMinutes": 56,
+      "readMinutes": 4,
+      "rating": 3,
+      "conclusion": "This Acquired LP episode visits Superhuman HQ with CEO Rahul Vohra (Rapportive sold to LinkedIn 2012) on PMF science, not game design. Superhuman spent ~2½ years pre-launch (Feb 2015–summer 2017): a year sketching, a year designing, 14-person team before ship — heresy versus MVP dogma but rational when competing with Gmail and Outlook in an established market. Pricing locked at $30/month from Crossing the Chasm early-adopter framing; waitlist grew to 180,000 with weekly admission throttles. Rahul's Sean Ellis-inspired survey: users who'd be \"very disappointed\" without the product define PMF; four-step loop segments lovers, builds for them, surveys ~40% disappointment threshold, then grows. Second-time-founder discipline let the team ignore premature-launch pressure — relevant as Airbnb, DoorDash, and Slack IPO season framed the conversation.",
+      "youtubeUrl": "",
+      "summaryFile": "acq-superhuman.md",
+      "availableLocales": [
+        "en"
+      ],
+      "defaultLocale": "en",
+      "keywords": [
+        "Product-Market Fit",
+        "Premium SaaS",
+        "Sean Ellis Survey"
+      ],
+      "investmentIdeas": [
+        {
+          "ticker": "GOOGL",
+          "direction": "Watch",
+          "confidence": "Low",
+          "thesis": "Gmail incumbent Superhuman displaces among power users; Google's UX bar and workspace bundling determine whether premium email niche sustains."
+        }
+      ],
+      "chronologySubject": "Rahul Vohra / Superhuman"
     },
     {
       "id": "acq-special-superhuman-part-ii-designing-software-to-feel-like-a-game-with-rahul-vohra",

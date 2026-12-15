@@ -1870,6 +1870,16 @@ episodes:
   duration_minutes: 241
   youtube_url: https://www.youtube.com/watch?v=1F9aMrQKhA0
   podcast: Acquired
+- id: tzs-ep216
+  episode_number: 216
+  title: AI as a New Civilization — Tang Feihu
+  guest: Tang Feihu
+  guest_role: Former Google; the episode names him 小岛美奈子
+  date: '2026-12-13'
+  duration_minutes: 58
+  youtube_url: ''
+  podcast: Practical Investments
+  xiaoyuzhou_url: https://www.xiaoyuzhoufm.com/episode/6b1ebeb01cf81347ed905b77
 - id: bb-chemed-empire-of-care
   episode_number: 215
   title: 'Chemed: Empire of Care'
@@ -1888,6 +1898,16 @@ episodes:
   duration_minutes: 230
   youtube_url: https://www.youtube.com/watch?v=Wm53dMsn5dk
   podcast: Acquired
+- id: tzs-ep215
+  episode_number: 215
+  title: Remembering Buffett — Yongqing and David
+  guest: David
+  guest_role: Co-host, on Buffett after December 1
+  date: '2026-12-09'
+  duration_minutes: 100
+  youtube_url: ''
+  podcast: Practical Investments
+  xiaoyuzhou_url: https://www.xiaoyuzhoufm.com/episode/6b1904c11cf81347ed898c0d
 - id: acq-the-home-depot
   episode_number: 214
   title: The Home Depot
@@ -1897,6 +1917,16 @@ episodes:
   duration_minutes: 215
   youtube_url: https://www.youtube.com/watch?v=6Kq5e49MD6U
   podcast: Acquired
+- id: tzs-ep214
+  episode_number: 214
+  title: 'AI Drawdown: Gear Change or Bubble Exit — Yongqing with Haige'
+  guest: Haige
+  guest_role: Amateur investor, 20-plus years in chips and communications
+  date: '2026-12-06'
+  duration_minutes: 94
+  youtube_url: ''
+  podcast: Practical Investments
+  xiaoyuzhou_url: https://www.xiaoyuzhoufm.com/episode/6b1598208b841ef58e578442
 - id: acq-disney-the-renaissance-and-the-empire
   episode_number: 213
   title: 'Disney: The Renaissance and the Empire'
