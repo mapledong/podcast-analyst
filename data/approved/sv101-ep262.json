@@ -1,0 +1,126 @@
+{
+  "episode_id": "sv101-ep262",
+  "podcast": "Silicon Valley 101",
+  "host": "Yiwen",
+  "metadata": {
+    "episode_number": 262,
+    "title": "After Claude's Riemann Proof — AI Math, Lean, and What a Proof Is For",
+    "guest": "Liu Shurui, Li Yuanshan, and Lin Tian",
+    "guest_role": "Stanford PhD student; Notre Dame PhD student; Google DeepMind researcher",
+    "date": "2026-11-29",
+    "duration_minutes": 109,
+    "youtube_url": "https://www.youtube.com/watch?v=q8RMcxsaMeY",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=q8RMcxsaMeY",
+      "apple_podcasts": "https://podcasts.apple.com/cn/podcast/id1498541229"
+    }
+  },
+  "episode_rating": {
+    "overall": 3
+  },
+  "keywords": [
+    "Private:Anthropic",
+    "Private:OpenAI",
+    "GOOGL"
+  ],
+  "conclusion": "On November 20 an Anthropic mathematician, Levent Alpoge, posted a Riemann-hypothesis proof written with Claude. The conjecture is 167 years old. The public object is about 17 million lines of Lean, later cut to about 76,000, and six proof checkers passed an independent MIT check. The same season brought an OpenAI Navier-Stokes claim in September, 722 generated manuscripts in October, and algebraic P versus NP claims from both labs days later. PutnamBench had about 600 problems. In December 2025 the best one-shot score was 91. Ten months later the guests say models can clear the set.",
+  "background": "E262, Nov 29, about 109 minutes. Yiwen with three guests: Liu Shurui, a Stanford PhD student in math and computer science, advised by Zhu Xinwen; Li Yuanshan, a Notre Dame PhD student in philosophy of math and logic; and Lin Tian, a Google DeepMind researcher who spent a weekend running the Lean. Manual Chinese captions. The fight on the tape is whether a machine-checked proof teaches anything if mathematicians cannot read it. A guest splits the argument into about 5 or 6 steps and says 99.99 percent of mathematicians would not have expected this shape after 150 years. Days later both labs also claimed an algebraic P versus NP result.",
+  "important_facts": [
+    "The Riemann drop is a file, not a journal article. Alpoge posted it on November 20. The hypothesis, from 1859, is about how primes sit, and it is one of the millennium problems. The writeup is about 17 million lines of Lean. The Lean community has checked the formal proof. A shorter file is about 76,000 lines. An independent MIT check ran six proof checkers and all of them passed, which is why the host treats the conjecture as proved. Another human manuscript in the same argument runs past 1,000 pages. The claim itself is the critical line: the zeta function is zero on the line whose real part is 1/2, inside the strip from 0 to 1, and it is already known to vanish at the negative even integers. The guests split the argument into about 5 or 6 steps. One of them says 99.99 percent of working mathematicians would not have expected this shape of proof after 150 years of the classical attack.",
+    "The season is a stack of claims, and Lean is not the same thing as English. In September OpenAI posted a Navier-Stokes proof aimed at a millennium problem. In October it posted 722 generated research manuscripts at once. Days after Riemann, Anthropic and OpenAI both posted AI proofs they said settle an algebraic version of P versus NP. Lin Tian, who ran the Lean over a weekend, separates the kernel from the prose. If you trust the Lean kernel, that chain is correct. The natural-language line was not checked by a person, and translation errors mean the two texts do not fully match. On Navier-Stokes he says the version with an external force was already settled at an earlier moment, which is a narrower claim than the headline. A proof that checks and a proof a mathematician can learn from are not the same object.",
+    "The benchmark clock is months, not a decade of papers. PutnamBench is contest problems that must be answered in Lean. It holds more than 600 problems. In December 2025 the best one-shot system solved 91 of them. The guests say that ten months later several models can answer the whole set correctly. They date the formal-math tooling to a 2017 paper and about ten years of work, then a sudden agent step this year. One model they discuss, which the captions render as Opus 4.6, is part of that jump. The open question Yiwen keeps returning to is what happens to the time mathematicians spend once a proof can be written faster than it can be read."
+  ],
+  "mental_model": {
+    "name": "Lean kernel × unread English × a ten-month benchmark",
+    "components": "Trust the checker, then ask who learned. Seventeen million lines, cut to about 76,000, with six checkers passing, is a different standard from a paper a person reads. A 1,000-page human manuscript can sit beside it and still not be the thing that got checked. Translation can be wrong while the kernel is right, so a headline that says the English conjecture fell can be wider than the formal statement. PutnamBench going from 91 of 600 in December 2025 to a cleared set in about ten months is the speed. The split in the field is excitement that century-old problems moved, versus the fear that nothing was understood.",
+    "application": "Private:Anthropic is the lab that posted the Riemann Lean. Private:OpenAI is the September Navier-Stokes claim and the October pile of 722 manuscripts. GOOGL is on the tape because Lin Tian works at DeepMind and re-ran the file. None of the three is a price target. The underwriting question is whether a checked proof that mathematicians cannot read changes the value of the lab or only the headline."
+  },
+  "key_insights": [
+    {
+      "view": "A checked file is not yet a paper you can learn from.",
+      "question": "What exactly was posted on November 20?",
+      "answer": "About 17 million lines of Lean, later about 76,000, on a 167-year-old conjecture. Six checkers passed an MIT review. A separate human manuscript is past 1,000 pages. The guests do not treat those as the same text."
+    },
+    {
+      "view": "The English can be wrong while the kernel is right.",
+      "question": "Why are mathematicians split?",
+      "answer": "If the Lean kernel is trusted, that chain holds. Nobody fully checked the natural-language translation. Some are excited that problems stuck for a century moved. Others ask what was learned if the proof cannot be read."
+    },
+    {
+      "view": "Contest formalization flipped in ten months.",
+      "question": "What did PutnamBench do?",
+      "answer": "More than 600 Lean contest problems. Best one-shot score in December 2025 was 91. The guests say several models can now clear the set. That is the speed they want next to the millennium headlines."
+    }
+  ],
+  "top_investment_implications": [
+    {
+      "ticker": "Private:Anthropic",
+      "company": "Anthropic",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "The lab behind the 17-million-line Riemann Lean — low",
+      "rationale": "Posted November 20 by Levent Alpoge with Claude. The formal check is the fact. Whether mathematicians learned from it is the open fight."
+    },
+    {
+      "ticker": "Private:OpenAI",
+      "company": "OpenAI",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "September Navier-Stokes claim and 722 October manuscripts — low",
+      "rationale": "Part of the same season, including an algebraic P versus NP claim days after Riemann. The tape separates a checked kernel from a press claim."
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "DeepMind researcher who re-ran the Lean over a weekend — low",
+      "rationale": "Lin Tian is the model-and-agent seat on the panel. Not a new Alphabet multiple."
+    }
+  ],
+  "golden_quotes": [
+    "已经过去了167年",
+    "大约1700万行的",
+    "六种证明检查器都通过了"
+  ],
+  "chronology": {
+    "subject": "Riemann Lean · PutnamBench · three guests",
+    "events": [
+      {
+        "date": "1859",
+        "event": "Riemann states the hypothesis"
+      },
+      {
+        "date": "2017",
+        "event": "Guests date the formal-math paper trail to about this year"
+      },
+      {
+        "date": "2025-09",
+        "event": "OpenAI posts a Navier-Stokes proof aimed at a millennium problem"
+      },
+      {
+        "date": "2025-10",
+        "event": "OpenAI posts 722 generated manuscripts"
+      },
+      {
+        "date": "2025-12",
+        "event": "PutnamBench best one-shot score is 91 of about 600"
+      },
+      {
+        "date": "2026-11-20",
+        "event": "Alpoge posts the Claude Riemann Lean, about 17 million lines"
+      },
+      {
+        "date": "2026-11-29",
+        "event": "E262 publishes"
+      }
+    ]
+  },
+  "review_notes": "| v4.10 window SV E262",
+  "extraction_meta": {
+    "model": "manual-gpt-agent-v4.10",
+    "transcript_source": "youtube-zh",
+    "status": "approved",
+    "template_version": "4.10"
+  }
+}

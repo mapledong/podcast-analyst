@@ -1,0 +1,126 @@
+{
+  "episode_id": "ep505",
+  "podcast": "Invest Like the Best",
+  "host": "Patrick O'Shaughnessy",
+  "metadata": {
+    "episode_number": 505,
+    "title": "Todd Combs — Buffett, Anthropic, and JPMorgan Strategic Capital",
+    "guest": "Todd Combs",
+    "guest_role": "Strategic investment group, JPMorgan",
+    "date": "2026-12-15",
+    "duration_minutes": 121,
+    "youtube_url": "https://www.youtube.com/watch?v=YYp8i_GjTSA",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=YYp8i_GjTSA",
+      "apple_podcasts": "https://podcasts.apple.com/podcast/invest-like-the-best-with-patrick-o-shaughnessy/id1154105909"
+    }
+  },
+  "episode_rating": {
+    "overall": 3
+  },
+  "keywords": [
+    "Private:Anthropic",
+    "JPM",
+    "AAPL"
+  ],
+  "conclusion": "Todd Combs says the Berkshire review was at least 95 percent qualitative. In 2012 he could underwrite about seven in ten five-year pictures. Later it was about one in ten. A lunch screen near 15 times earnings produced Apple. At JPMorgan an initial $10 billion sits inside a $1.5 trillion, 10-year plan. About $5 to $6 billion is already in 10 or 12 late private names. His first check was Anthropic at a $350 billion round, more certain to him than the $30 or $60 billion rounds.",
+  "background": "EP505, Dec 15, about 121 minutes. Patrick with Todd Combs, long Buffett deputy and now at JPMorgan. The booking sat on the calendar for about a year, so the timing next to Buffett news is accidental. Auto English captions. Vanta and Ridgeline reads are sponsors. Five areas he names: frontier technology, defense, reindustrialization, energy, and the biopharma supply chain.",
+  "important_facts": [
+    "The Berkshire method was a conversation, not a model. After two deals in 2012 surprised the office, Buffett sent him to Jamie, Lloyd, and Morgan Stanley so Berkshire would see every deal, about 200 to 250 a year. Very few closed. Review was at least 95 percent qualitative. A shorthand scored business quality, management, and valuation from one to ten. The question was what the business looks like in five years, because a mature moat is usually eroding. In 2012 he could underwrite maybe seven in ten of those pictures. Later in the decade, still before COVID, he would be fortunate to underwrite one in ten. Before lunch, Buffett would take the S&P 500, look for about 15 times earnings or less, a better than 50 percent chance of compounding earnings at least 7 percent for five years, and about a 95 percent chance of higher earnings in five years. Apple, General Dynamics, and Walmart fell out of that list. Buffett filed Apple as a brand, not as a tech company. Change is the enemy of the incumbent.",
+    "Size ended the public-equity job. He told Warren and Charlie he would stay while they were there. Size is the enemy of alpha. A $25 to $30 billion portfolio in the most competitive public market could not keep producing it. He took over Lou Simpson book at Geico, about $2.5 billion, and Warren doubled it within six months and doubled it again within another six or nine. The investable set went from 500 to 1,000 names to about 50 that could move Berkshire. Around 2018 Buffett asked what edge anyone had on large household names. Inside Geico he ran four or five startups with teams of no more than 19 people, each from zero to more than $1 billion of revenue in 6 to 12 months. A billion-dollar private stake still would not have moved Berkshire. He has owned Visa and Mastercard since the IPOs. Most firms lack pricing power. Most CEOs think they have it.",
+    "The JPMorgan book is late, private, and on the balance sheet. Jamie announced a one-and-a-half-trillion-dollar, 10-year strategic resiliency initiative. Combs has an initial $10 billion of JPMorgan capital, no fund, no LPs, and a veto from Jamie. He can hold forever. Impact is required and so is an economic return. A bit less return is acceptable. Everything so far is private. About $5 to $6 billion is in 10 or 12 investments, late stage, not 300 seed names. His first investment in the seat was Anthropic at the $350 billion round. The earlier $30 billion and $60 billion rounds were still a coin flip, with OpenAI ahead. At 350 he put the odds those few things happen at 95 percent or better, the way Apple or Amazon at a $200 or $250 billion market cap could be underwritten to a trillion. Time could be three, five, or seven years. Anchoring on the old price is the error. A higher price was not a more expensive bet."
+  ],
+  "mental_model": {
+    "name": "Five-year moat × size kills alpha × price is not the probability",
+    "components": "Score the business, the manager, and the price, then ask what is left in five years. A screen near 15 times earnings, with a coin-flip-or-better chance of 7 percent growth and a 95 percent chance earnings are higher, is how Apple showed up. That underwriting got harder: seven in ten pictures in 2012, one in ten later. A $25 to $30 billion public book shrinks the set to about 50 names. Small teams inside Geico could still go from zero to more than $1 billion of revenue in a year. On the new book, a $350 billion Anthropic round can be the higher-probability bet versus $30 or $60 billion, if the remaining hurdles are the ones you already believe. Do not anchor on the earlier mark.",
+    "application": "Private:Anthropic is the first JPMorgan check he describes, at the $350 billion round. JPM is the balance sheet: $10 billion initial, $5 to $6 billion already out across 10 or 12 names. BRK.B is the method, not a new position. AAPL is the brand that cleared the lunch screen, not a fresh buy case on this tape."
+  },
+  "key_insights": [
+    {
+      "view": "The five-year picture got much harder.",
+      "question": "What changed in the Berkshire screen?",
+      "answer": "In 2012 he could sketch about seven in ten businesses five years out. Before COVID that was closer to one in ten. The lunch list was about 15 times earnings, 7 percent growth with a 50 percent chance, and a 95 percent chance of higher earnings. Apple, General Dynamics, and Walmart were on it."
+    },
+    {
+      "view": "A bigger book sees fewer names.",
+      "question": "Why leave the Berkshire equity seat?",
+      "answer": "Size is the enemy of alpha. $25 to $30 billion, down from a universe of 500 to 1,000 names to about 50. A billion-dollar private stake still would not move Berkshire."
+    },
+    {
+      "view": "A higher round can be the safer one.",
+      "question": "Why was Anthropic at $350 billion his first check?",
+      "answer": "The $30 and $60 billion rounds were closer to a coin flip. At $350 billion he put the odds near 95 percent, the same shape as underwriting Apple or Amazon from about $200 billion toward a trillion. Anchoring on the old price is the mistake."
+    }
+  ],
+  "top_investment_implications": [
+    {
+      "ticker": "Private:Anthropic",
+      "company": "Anthropic",
+      "direction": "Long",
+      "confidence": "Medium",
+      "thesis": "First JPMorgan check, at the $350 billion round, higher odds than at $30 or $60 billion — medium",
+      "rationale": "He may be slightly off on the earlier round sizes. The point he stands on is probability times asymmetry, not the sticker."
+    },
+    {
+      "ticker": "JPM",
+      "company": "JPMorgan",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "$10 billion of balance-sheet capital inside a $1.5 trillion, 10-year plan — low",
+      "rationale": "About $5 to $6 billion is already in 10 or 12 late private companies. No LPs. Jamie holds a veto. Returns can be a bit lower if the project is real."
+    },
+    {
+      "ticker": "AAPL",
+      "company": "Apple",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "The brand that cleared a 15-times lunch screen, not a 2026 price target — low",
+      "rationale": "Buffett did not underwrite it as a technology company. It sat with General Dynamics and Walmart on a list that, he says, mostly worked."
+    }
+  ],
+  "golden_quotes": [
+    "It was 95 plus percent qualitative",
+    "size is the enemy of alpha",
+    "a higher price doesn't mean more expensive"
+  ],
+  "chronology": {
+    "subject": "Todd Combs · Berkshire method · JPMorgan book",
+    "events": [
+      {
+        "date": "2012",
+        "event": "Buffett asks him to see every deal after two surprises"
+      },
+      {
+        "date": "2012",
+        "event": "Can underwrite about seven in ten five-year pictures"
+      },
+      {
+        "date": "2018",
+        "event": "Investable public set for Berkshire is down to about 50 names"
+      },
+      {
+        "date": "2019",
+        "event": "Five-year underwriting closer to one in ten, still pre-COVID"
+      },
+      {
+        "date": "2025",
+        "event": "JPMorgan resiliency plan: $1.5 trillion over 10 years, $10 billion initial"
+      },
+      {
+        "date": "2026",
+        "event": "About $5 to $6 billion in 10 or 12 late private investments"
+      },
+      {
+        "date": "2026-12-15",
+        "event": "EP505 publishes"
+      }
+    ]
+  },
+  "review_notes": "| v4.10 window ep505",
+  "extraction_meta": {
+    "model": "manual-gpt-agent-v4.10",
+    "transcript_source": "youtube-auto",
+    "status": "approved",
+    "template_version": "4.10"
+  }
+}

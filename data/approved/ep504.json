@@ -1,0 +1,122 @@
+{
+  "episode_id": "ep504",
+  "podcast": "Invest Like the Best",
+  "host": "Patrick O'Shaughnessy",
+  "metadata": {
+    "episode_number": 504,
+    "title": "Ben and Asher Spector — Flapping Airplanes and Data Efficiency",
+    "guest": "Ben Spector and Asher Spector",
+    "guest_role": "Flapping Airplanes",
+    "date": "2026-12-10",
+    "duration_minutes": 94,
+    "youtube_url": "https://www.youtube.com/watch?v=IMz8Y8AfAt8",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=IMz8Y8AfAt8",
+      "apple_podcasts": "https://podcasts.apple.com/podcast/invest-like-the-best-with-patrick-o-shaughnessy/id1154105909"
+    }
+  },
+  "episode_rating": {
+    "overall": 3
+  },
+  "keywords": [
+    "Private:Flapping Airplanes",
+    "NVDA",
+    "Private:Anthropic"
+  ],
+  "conclusion": "Flapping Airplanes is a 23-person lab that owns the stack aside from the chips. The bet is data efficiency, not a race to assemble the most GPUs. A modern pre-train already uses about as many flops as a human lifetime at 10 petaflops, so they do not expect a thousand-fold compute win. Labs train on something like 100 trillion to a quadrillion tokens. A person sees about 1 to 10 billion tokens of language, and a model trained on that much of the best text is, in their test, about as useful as a rock.",
+  "background": "EP504, Dec 10, about 94 minutes. Patrick with Ben and Asher Spector of Flapping Airplanes. Auto English captions. The YouTube title is about wasted GPU cycles. The lab name is easy to mishear as Flappy. They also describe Prod, a student accelerator where they watched cohorts form, hire, and raise, and say their own fundraise went well. No round size is stated.",
+  "important_facts": [
+    "The industry path they reject is sameness. On the order of 10 frontier labs, about six or seven American and three or four Chinese, train the same architectures at similar scale, often on the same data, for the same customers. Asher says Kimi appeared to buy Anthropic data outright. The public story then becomes who owns the most GPUs. They still want GPUs. Compute, data, and scale matter. The opening they want is that this is not the end of research history, the way Google once made a new search engine look pointless. Many people at the company have never trained a large model, so they treat lab mythology as false and start from first principles. He calls that the atheist approach. Evals are getting better and models do generalize, but a frontier-math score moving from 50 percent to 80 to 99 does not describe human usefulness. The median human score on that test is 0 percent.",
+    "The flop budget of a brain is why compute is not their wedge. About 100 billion neurons, and the number he uses is about 300 trillion synapses in an adult. A three-year-old peaks near a quadrillion synapses, then prunes. An average synapse fires about four times a second, so about one quadrillion fires a second. He prices a fire at about 10 flops, a multiply-add, not millions of flops of chemistry and not less than one. That is about 10 petaflops. Times about a billion seconds of adulthood, about 30 years, you get about 10 to the 25th flops, which he says matches a solid modern pre-train. He does not see evidence for being a thousand times, or a hundred thousand times, more flop-efficient than that brain. Data is the stark gap.",
+    "Language, not vision or evolution, is the comparison he defends. Labs are internally around 100 trillion to a quadrillion tokens, and post-training adds another factor of a few. A person at 1 to 10 tokens a second, and most people read slower than 10, lands around 1 to 10 billion tokens from childhood to adulthood. Train on 1 to 10 billion tokens of the best text available and the model is roughly as dumb as a rock. People born blind are not less intelligent, so he does not treat vision as the missing data. Evolution-as-pretrain fails an information bottleneck: the genome is about 3.2 billion base pairs, about 800 megabytes, maybe 400 compressed. Humans and cats share about 92 percent, so the delta is tens of megabytes, much of it body plan. DNA looks like tens of megabytes of source code, not a full pre-train. The efficiency gap he will chase is thousands of times, and he thinks tens of thousands."
+  ],
+  "mental_model": {
+    "name": "Same data × brain flops × a language budget",
+    "components": "If ten labs share architectures, data, and customers, the residual contest is who buys the most GPUs. That contest is the one Flapping Airplanes refuses to treat as the whole game. A lifetime of brain activity at about 10 petaflops already looks like a modern pre-train, so a huge compute-efficiency claim needs new evidence. The data claim does not. A quadrillion tokens versus 1 to 10 billion tokens of language, and a rock-dumb model at the human dose, is the gap. Blindness and the cat genome are the controls: intelligence tracks language, and DNA cannot store a pre-train. First principles beat inherited training folklore when the team has not already trained a giant model.",
+    "application": "Private:Flapping Airplanes is the data-efficiency bet, 23 people, stack owned except the chips. NVDA is still the chip they want more of, not the thing they think decides the winner. Private:Anthropic is the data set he says a Chinese lab bought, which is his evidence that everyone is training on the same text."
+  },
+  "key_insights": [
+    {
+      "view": "Ten labs on one data set is not a research program.",
+      "question": "Why are frontier models so alike?",
+      "answer": "About six or seven US labs and three or four Chinese labs train similar architectures at similar scale on overlapping data for the same customers. He thinks Kimi bought Anthropic data. The leftover story is who has the most GPUs."
+    },
+    {
+      "view": "Compute is already in the human ballpark. Data is not.",
+      "question": "Where is the thousand-fold gap?",
+      "answer": "About 10 petaflops times a billion seconds is about 10 to the 25th flops, near a modern pre-train. Labs use 100 trillion to a quadrillion tokens. A person sees about 1 to 10 billion tokens of language."
+    },
+    {
+      "view": "A human dose of the best text still fails.",
+      "question": "What happens if you train small on purpose?",
+      "answer": "One to 10 billion tokens of the highest-quality text produces a model he calls roughly as dumb as a rock. That is why he wants a different algorithm, not only more GPUs."
+    }
+  ],
+  "top_investment_implications": [
+    {
+      "ticker": "Private:Flapping Airplanes",
+      "company": "Flapping Airplanes",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "A 23-person lab betting the gap is data efficiency, not more GPUs — low",
+      "rationale": "They own land, the data center, and the software stack aside from chips. No round size is on the tape. The fundraise is described as having gone well."
+    },
+    {
+      "ticker": "NVDA",
+      "company": "Nvidia",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "Still the chips they want, while refusing the most-GPUs-wins story — low",
+      "rationale": "Compute still matters. It is not, on their numbers, where a thousand-fold improvement over a brain is available."
+    },
+    {
+      "ticker": "Private:Anthropic",
+      "company": "Anthropic",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "The data set he says a peer lab simply bought — low",
+      "rationale": "Used as evidence that frontier training sets have converged, not as a new price target."
+    }
+  ],
+  "golden_quotes": [
+    "we are the most vertically integrated company in the world for capital",
+    "median human score at frontier math is 0%",
+    "the model is roughly as dumb as a rock"
+  ],
+  "chronology": {
+    "subject": "Spector · Flapping Airplanes · data efficiency",
+    "events": [
+      {
+        "date": "2010s",
+        "event": "Student accelerator Prod gives them repeated looks at founding, hiring, and raising"
+      },
+      {
+        "date": "2020s",
+        "event": "Ben and Asher work together; Asher had started Modal"
+      },
+      {
+        "date": "2025",
+        "event": "First-principles training work they say has gone well for about a year"
+      },
+      {
+        "date": "2026",
+        "event": "Lab is about 23 people and has raised, size undisclosed"
+      },
+      {
+        "date": "2026-12-10",
+        "event": "EP504 publishes"
+      },
+      {
+        "date": "2026-12-10",
+        "event": "Patrick records the brain-flop and token comparison"
+      }
+    ]
+  },
+  "review_notes": "| v4.10 window ep504",
+  "extraction_meta": {
+    "model": "manual-gpt-agent-v4.10",
+    "transcript_source": "youtube-auto",
+    "status": "approved",
+    "template_version": "4.10"
+  }
+}

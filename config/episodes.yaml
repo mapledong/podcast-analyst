@@ -1,6 +1,33 @@
 podcast: Invest Like the Best
 host: Patrick O'Shaughnessy
 episodes:
+- id: ep505
+  episode_number: 505
+  title: Todd Combs — Buffett, Anthropic, and JPMorgan Strategic Capital
+  guest: Todd Combs
+  guest_role: Strategic investment group, JPMorgan
+  date: '2026-12-15'
+  duration_minutes: 121
+  youtube_url: https://www.youtube.com/watch?v=YYp8i_GjTSA
+  podcast: Invest Like the Best
+- id: ep504
+  episode_number: 504
+  title: Ben and Asher Spector — Flapping Airplanes and Data Efficiency
+  guest: Ben Spector and Asher Spector
+  guest_role: Flapping Airplanes
+  date: '2026-12-10'
+  duration_minutes: 94
+  youtube_url: https://www.youtube.com/watch?v=IMz8Y8AfAt8
+  podcast: Invest Like the Best
+- id: ep503
+  episode_number: 503
+  title: Michael Dell — Tailwinds, the EMC Deal, and an Early AI S-Curve
+  guest: Michael Dell
+  guest_role: Founder and CEO, Dell Technologies
+  date: '2026-12-03'
+  duration_minutes: 106
+  youtube_url: https://www.youtube.com/watch?v=eRiXHKfFoM8
+  podcast: Invest Like the Best
 - id: ep502
   episode_number: 502
   title: Scott Wu — Cybersecurity, Compute, and the Future of Engineering
@@ -537,6 +564,15 @@ episodes:
   duration_minutes: 68
   youtube_url: https://www.youtube.com/watch?v=dAKINNEVs-M
   podcast: Invest Like the Best
+- id: fnd-441-the-mind-of-warren-buffett
+  episode_number: 441
+  title: The Mind of Warren Buffett
+  guest: Warren Buffett, in his own words via David Senra
+  guest_role: Compilation from letters and prior episodes
+  date: '2026-12-10'
+  duration_minutes: 46
+  youtube_url: https://www.youtube.com/watch?v=DgozY2GqWGo
+  podcast: Founders
 - id: ep440
   episode_number: 440
   title: Building Insight Partners
@@ -1434,6 +1470,36 @@ episodes:
   youtube_url: https://www.youtube.com/watch?v=2oIrZM6e8Ro
   podcast: Silicon Valley 101
   xiaoyuzhou_url: https://www.xiaoyuzhoufm.com/podcast/5e5c52c9418a84a04625e6cc
+- id: sv101-ep264
+  episode_number: 264
+  title: AI Safety, Crypto Panic, and a One-to-Two-Year Eval Window
+  guest: Luke and Zhang Lu
+  guest_role: AI safety researchers; Zhang Lu is managing partner at Fusion Fund
+  date: '2026-12-07'
+  duration_minutes: 100
+  youtube_url: https://www.youtube.com/watch?v=0JDvKMRKRaM
+  podcast: Silicon Valley 101
+  xiaoyuzhou_url: ''
+- id: sv101-ep263
+  episode_number: 263
+  title: OceanBase CTO Yang Chuanhui on Databases After Agents
+  guest: Yang Chuanhui
+  guest_role: CTO, OceanBase
+  date: '2026-12-01'
+  duration_minutes: 56
+  youtube_url: https://www.youtube.com/watch?v=-sd5uRJ3Gv4
+  podcast: Silicon Valley 101
+  xiaoyuzhou_url: ''
+- id: sv101-ep262
+  episode_number: 262
+  title: After Claude's Riemann Proof — AI Math, Lean, and What a Proof Is For
+  guest: Liu Shurui, Li Yuanshan, and Lin Tian
+  guest_role: Stanford PhD student; Notre Dame PhD student; Google DeepMind researcher
+  date: '2026-11-29'
+  duration_minutes: 109
+  youtube_url: https://www.youtube.com/watch?v=q8RMcxsaMeY
+  podcast: Silicon Valley 101
+  xiaoyuzhou_url: ''
 - id: sv101-ep261
   episode_number: 261
   title: How Korean Beauty Took the US Shelf
@@ -1795,6 +1861,15 @@ episodes:
   duration_minutes: 45
   youtube_url: https://www.youtube.com/watch?v=xNHPgKQCiBI
   podcast: Business Breakdowns
+- id: acq-lego
+  episode_number: 216
+  title: LEGO
+  guest: Ben Gilbert and David Rosenthal
+  guest_role: Hosts, Acquired
+  date: '2026-12-07'
+  duration_minutes: 241
+  youtube_url: https://www.youtube.com/watch?v=1F9aMrQKhA0
+  podcast: Acquired
 - id: bb-chemed-empire-of-care
   episode_number: 215
   title: 'Chemed: Empire of Care'
@@ -1831,6 +1906,16 @@ episodes:
   duration_minutes: 273
   youtube_url: https://www.youtube.com/watch?v=01QR2tmxSD4
   podcast: Acquired
+- id: tzs-ep213
+  episode_number: 213
+  title: A Good Company Can Still Be a Bad Purchase — David on Free Progress
+  guest: David
+  guest_role: Host of Practical Investments, guest on Free Progress
+  date: '2026-11-29'
+  duration_minutes: 48
+  youtube_url: ''
+  podcast: Practical Investments
+  xiaoyuzhou_url: https://www.xiaoyuzhoufm.com/episode/6b0bf2404f8498e1dc58fa4e
 - id: bb-goosehead-insuring-coverage
   episode_number: 212
   title: 'Goosehead: Insuring Coverage'
@@ -3075,6 +3160,16 @@ episodes:
   duration_minutes: 224
   youtube_url: ''
   podcast: Acquired
+- id: zj-ep160
+  episode_number: 160
+  title: Qi Junyuan on Today AI, a Second Company, and Personal AI
+  guest: Qi Junyuan
+  guest_role: Founder, Today AI; previously Teambition, Alibaba, ByteDance
+  date: '2026-12-11'
+  duration_minutes: 272
+  youtube_url: https://www.youtube.com/watch?v=97336cNvnwQ
+  podcast: Zhang Xiaojun Podcast
+  xiaoyuzhou_url: https://www.xiaoyuzhoufm.com/episode/6b1ac8891cf81347ed8c0e05
 - id: acq-amazon-web-services
   episode_number: 159
   title: Amazon Web Services
@@ -3093,6 +3188,16 @@ episodes:
   duration_minutes: 70
   youtube_url: ''
   podcast: Founders
+- id: zj-ep159
+  episode_number: 159
+  title: Fields Medalist Deng Yu on the Last Purely Human Prize
+  guest: Deng Yu
+  guest_role: Mathematician, 2026 Fields Medalist
+  date: '2026-11-30'
+  duration_minutes: 197
+  youtube_url: https://www.youtube.com/watch?v=WYq7e40YvRQ
+  podcast: Zhang Xiaojun Podcast
+  xiaoyuzhou_url: https://www.xiaoyuzhoufm.com/episode/6b0b07524f8498e1dc57b4d1
 - id: acq-howard-marks-andrew-marks-something-of-value
   episode_number: 158
   title: 'Howard Marks & Andrew Marks: Something of Value'

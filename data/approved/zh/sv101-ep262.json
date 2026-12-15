@@ -1,0 +1,126 @@
+{
+  "episode_id": "sv101-ep262",
+  "podcast": "硅谷101",
+  "host": "Yiwen",
+  "metadata": {
+    "episode_number": 262,
+    "title": "E262 Claude证明黎曼猜想背后：AI数学、Lean验证与数学研究",
+    "guest": "刘抒睿、李远山、Lin Tian",
+    "guest_role": "斯坦福博士生；圣母大学博士生；Google DeepMind研究员",
+    "date": "2026-11-29",
+    "duration_minutes": 109,
+    "youtube_url": "https://www.youtube.com/watch?v=q8RMcxsaMeY",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=q8RMcxsaMeY",
+      "apple_podcasts": "https://podcasts.apple.com/cn/podcast/id1498541229"
+    }
+  },
+  "episode_rating": {
+    "overall": 3
+  },
+  "keywords": [
+    "Private:Anthropic",
+    "Private:OpenAI",
+    "GOOGL"
+  ],
+  "conclusion": "11月20日，Anthropic的数学家Levent Alpöge公开了一份和Claude一起完成的黎曼猜想证明。这道题从1859年算起已经167年。公开的是大约1700万行Lean，后来有约7.6万行的精简版，MIT的独立核验里六种证明检查器都通过了。同一季还有9月OpenAI的Navier-Stokes、10月722份手稿，以及几天后两边都声称解决了P=NP的代数版。PutnamBench大约600题，2025年12月最好的一次作答是91题，十个月后嘉宾说已经能做完。",
+  "background": "E262，11月29日，大约109分钟。Yiwen请了三位：斯坦福数学与计算机博士生刘抒睿，导师朱歆文；圣母大学数学哲学与逻辑博士生李远山；Google DeepMind研究员Lin Tian，他用一个周末跑了这份Lean。中文人工字幕。争论是：证明能被机器核完，数学家却读不懂的时候，我们学到了什么。",
+  "important_facts": [
+    "黎曼这次交出来的是文件，不是期刊论文。11月20日公开。猜想从1859年起，关于素数分布，是千禧年问题之一。大约1700万行Lean，社区核过形式化证明，另有约7.6万行精简版。MIT独立核验，六种检查器都通过，所以主持人认为猜想可以被当成已经证明。同一场讨论里还有一份将近1000多页的人类手稿。命题是临界线：zeta函数在实部1/2的那条线上为零，实部0到1的带子里，负偶数上取零是已经知道的。嘉宾把论证拆成大约5到6步。有人说，经过150年的经典打法，99.99%做数学的人不会预料到这种形状的证明。",
+    "这一季是一叠声明，Lean和英文不是同一份文本。9月OpenAI公布一份针对千禧年问题的Navier-Stokes证明。10月一次性公开722份生成的研究手稿。黎曼之后几天，Anthropic和OpenAI都公开了声称解决P=NP代数版的证明。Lin Tian把内核和散文分开。如果你相信Lean内核，这条链就是对的。自然语言那条线没有人核完，翻译会出错，两份文本并不完全匹配。他说带外力项的Navier-Stokes在更早的时刻就已经被解决，这比标题窄。能核过的证明，和数学家能从中学到东西的证明，不是同一个对象。",
+    "基准的时钟是月，不是十年一篇论文。PutnamBench是必须用Lean作答的竞赛题，600多个问题。2025年12月，最好的一次作答自动解决了91个。嘉宾说十个月后，好几个模型已经能把整套题做对。他们把形式化工具追溯到2017年的论文和将近十年的发展，然后是今年突然出现的agent步骤。字幕里的Opus 4.6是这次跳跃的一部分。Yiwen反复问的是：证明写得比人读得更快以后，数学家的时间会怎么变。"
+  ],
+  "mental_model": {
+    "name": "Lean内核 × 读不懂的英文 × 十个月的基准",
+    "components": "先相信检查器，再问谁学会了。1700万行，收成大约7.6万行，六种检查器通过，这和人能读的论文不是一个标准。旁边可以放一份1000页的人类手稿，它仍然不是被核过的那一份。翻译可以错，内核可以对，所以英文标题可以比形式化命题更宽。PutnamBench从2025年12月的91/600，到大约十个月后整套做完，这是速度。领域里的分裂是：上百年的问题动了，令人兴奋；如果什么都没读懂，又令人担心。",
+    "application": "Private:Anthropic是发出黎曼Lean的实验室。Private:OpenAI是9月的Navier-Stokes和10月的722份手稿。GOOGL在带子上是因为Lin Tian在DeepMind，并用一个周末重跑了文件。三家都不是目标价。要判断的是，一份数学家读不懂的已核证明，改变的是实验室的价值，还是只改变标题。"
+  },
+  "key_insights": [
+    {
+      "view": "核过的文件还不是一篇能学的论文。",
+      "question": "11月20日到底公开了什么？",
+      "answer": "大约1700万行Lean，后来约7.6万行，针对167年的猜想。六种检查器在MIT核验里通过。另一份人类手稿超过1000页。嘉宾不把它们当成同一份文本。"
+    },
+    {
+      "view": "内核可以对，英文可以错。",
+      "question": "数学家为什么分裂？",
+      "answer": "相信Lean内核，这条链就成立。自然语言的翻译没有人完全核过。有人兴奋，因为卡了一个世纪的问题动了。也有人问，读不懂的时候到底学到了什么。"
+    },
+    {
+      "view": "竞赛形式化在十个月里翻了过去。",
+      "question": "PutnamBench说明了什么？",
+      "answer": "600多道必须用Lean作答的竞赛题。2025年12月最好的一次是91题。嘉宾说现在有的模型能做完全部。这是他们想放在千禧年标题旁边的速度。"
+    }
+  ],
+  "top_investment_implications": [
+    {
+      "ticker": "Private:Anthropic",
+      "company": "Anthropic",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "The lab behind the 17-million-line Riemann Lean — low",
+      "rationale": "Posted November 20 by Levent Alpoge with Claude. The formal check is the fact. Whether mathematicians learned from it is the open fight."
+    },
+    {
+      "ticker": "Private:OpenAI",
+      "company": "OpenAI",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "September Navier-Stokes claim and 722 October manuscripts — low",
+      "rationale": "Part of the same season, including an algebraic P versus NP claim days after Riemann. The tape separates a checked kernel from a press claim."
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "DeepMind researcher who re-ran the Lean over a weekend — low",
+      "rationale": "Lin Tian is the model-and-agent seat on the panel. Not a new Alphabet multiple."
+    }
+  ],
+  "golden_quotes": [
+    "已经过去了167年",
+    "大约1700万行的",
+    "六种证明检查器都通过了"
+  ],
+  "chronology": {
+    "subject": "Riemann Lean · PutnamBench · three guests",
+    "events": [
+      {
+        "date": "1859",
+        "event": "Riemann states the hypothesis"
+      },
+      {
+        "date": "2017",
+        "event": "Guests date the formal-math paper trail to about this year"
+      },
+      {
+        "date": "2025-09",
+        "event": "OpenAI posts a Navier-Stokes proof aimed at a millennium problem"
+      },
+      {
+        "date": "2025-10",
+        "event": "OpenAI posts 722 generated manuscripts"
+      },
+      {
+        "date": "2025-12",
+        "event": "PutnamBench best one-shot score is 91 of about 600"
+      },
+      {
+        "date": "2026-11-20",
+        "event": "Alpoge posts the Claude Riemann Lean, about 17 million lines"
+      },
+      {
+        "date": "2026-11-29",
+        "event": "E262 publishes"
+      }
+    ]
+  },
+  "review_notes": "| v4.10 window 硅谷101 E262",
+  "extraction_meta": {
+    "model": "manual-gpt-agent-v4.10",
+    "transcript_source": "youtube-zh",
+    "status": "approved",
+    "template_version": "4.10"
+  }
+}

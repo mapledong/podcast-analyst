@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T13:42:27.772Z",
+  "generatedAt": "2026-12-15T14:11:29.161Z",
   "podcasts": [
     {
       "id": "invest-like-the-best",
@@ -9,7 +9,7 @@
       "accent_color": "#C45D3E",
       "youtube_url": "https://www.youtube.com/@ILTB_Podcast",
       "cover_url": "/covers/invest-like-the-best.jpg",
-      "episodeCount": 81
+      "episodeCount": 84
     },
     {
       "id": "acquired",
@@ -19,7 +19,7 @@
       "accent_color": "#1B3A4B",
       "youtube_url": "https://www.youtube.com/@AcquiredFM",
       "cover_url": "/covers/acquired.jpg",
-      "episodeCount": 215
+      "episodeCount": 216
     },
     {
       "id": "founders",
@@ -29,7 +29,7 @@
       "accent_color": "#2D5016",
       "youtube_url": "https://www.youtube.com/@founderspodcast1",
       "cover_url": "/covers/founders.jpg",
-      "episodeCount": 88
+      "episodeCount": 89
     },
     {
       "id": "business-breakdowns",
@@ -49,7 +49,7 @@
       "accent_color": "#8B2942",
       "youtube_url": "https://www.youtube.com/@xiaojunpodcast",
       "cover_url": "/covers/zhang-xiaojun.jpg",
-      "episodeCount": 39
+      "episodeCount": 41
     },
     {
       "id": "touzi-shizhanpai",
@@ -59,7 +59,7 @@
       "accent_color": "#1A5F4A",
       "youtube_url": "https://www.youtube.com/results?search_query=投资实战派",
       "cover_url": "/covers/touzi-shizhanpai.jpg",
-      "episodeCount": 53
+      "episodeCount": 54
     },
     {
       "id": "silicon-valley-101",
@@ -69,10 +69,198 @@
       "accent_color": "#0B4F6C",
       "youtube_url": "https://www.youtube.com/@TheValley101",
       "cover_url": "/covers/silicon-valley-101.jpg",
-      "episodeCount": 39
+      "episodeCount": 42
     }
   ],
   "episodes": [
+    {
+      "id": "ep505",
+      "podcastId": "invest-like-the-best",
+      "episodeNumber": 505,
+      "title": "Todd Combs — Buffett, Anthropic, and JPMorgan Strategic Capital",
+      "guest": "Todd Combs",
+      "displayTitle": "Todd Combs",
+      "displaySubtitle": "Strategic investment group, JPMorgan",
+      "guestRole": "Strategic investment group, JPMorgan",
+      "date": "2026-12-15",
+      "durationMinutes": 121,
+      "readMinutes": 5,
+      "rating": 3,
+      "conclusion": "Todd Combs says the Berkshire review was at least 95 percent qualitative. In 2012 he could underwrite about seven in ten five-year pictures. Later it was about one in ten. A lunch screen near 15 times earnings produced Apple. At JPMorgan an initial $10 billion sits inside a $1.5 trillion, 10-year plan. About $5 to $6 billion is already in 10 or 12 late private names. His first check was Anthropic at a $350 billion round, more certain to him than the $30 or $60 billion rounds.",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YYp8i_GjTSA",
+      "summaryFile": "ep505.md",
+      "availableLocales": [
+        "en"
+      ],
+      "defaultLocale": "en",
+      "keywords": [
+        "Private:Anthropic",
+        "JPM",
+        "AAPL"
+      ],
+      "investmentIdeas": [
+        {
+          "ticker": "Private:Anthropic",
+          "direction": "Long",
+          "confidence": "Medium",
+          "thesis": "First JPMorgan check, at the $350 billion round, higher odds than at $30 or $60 billion — medium"
+        },
+        {
+          "ticker": "JPM",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "$10 billion of balance-sheet capital inside a $1.5 trillion, 10-year plan — low"
+        },
+        {
+          "ticker": "AAPL",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "The brand that cleared a 15-times lunch screen, not a 2026 price target — low"
+        }
+      ],
+      "chronologySubject": "Todd Combs · Berkshire method · JPMorgan book"
+    },
+    {
+      "id": "ep504",
+      "podcastId": "invest-like-the-best",
+      "episodeNumber": 504,
+      "title": "Ben and Asher Spector — Flapping Airplanes and Data Efficiency",
+      "guest": "Ben Spector and Asher Spector",
+      "displayTitle": "Ben Spector and Asher Spector",
+      "displaySubtitle": "Ben and Asher Spector — Flapping Airplanes and Data Efficiency",
+      "guestRole": "Flapping Airplanes",
+      "date": "2026-12-10",
+      "durationMinutes": 94,
+      "readMinutes": 5,
+      "rating": 3,
+      "conclusion": "Flapping Airplanes is a 23-person lab that owns the stack aside from the chips. The bet is data efficiency, not a race to assemble the most GPUs. A modern pre-train already uses about as many flops as a human lifetime at 10 petaflops, so they do not expect a thousand-fold compute win. Labs train on something like 100 trillion to a quadrillion tokens. A person sees about 1 to 10 billion tokens of language, and a model trained on that much of the best text is, in their test, about as useful as a rock.",
+      "youtubeUrl": "https://www.youtube.com/watch?v=IMz8Y8AfAt8",
+      "summaryFile": "ep504.md",
+      "availableLocales": [
+        "en"
+      ],
+      "defaultLocale": "en",
+      "keywords": [
+        "Private:Flapping Airplanes",
+        "NVDA",
+        "Private:Anthropic"
+      ],
+      "investmentIdeas": [
+        {
+          "ticker": "Private:Flapping Airplanes",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "A 23-person lab betting the gap is data efficiency, not more GPUs — low"
+        },
+        {
+          "ticker": "NVDA",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "Still the chips they want, while refusing the most-GPUs-wins story — low"
+        },
+        {
+          "ticker": "Private:Anthropic",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "The data set he says a peer lab simply bought — low"
+        }
+      ],
+      "chronologySubject": "Spector · Flapping Airplanes · data efficiency"
+    },
+    {
+      "id": "acq-lego",
+      "podcastId": "acquired",
+      "episodeNumber": 216,
+      "title": "LEGO",
+      "guest": "Ben Gilbert and David Rosenthal",
+      "displayTitle": "LEGO",
+      "displaySubtitle": "Hosts, Acquired",
+      "guestRole": "Hosts, Acquired",
+      "date": "2026-12-07",
+      "durationMinutes": 241,
+      "readMinutes": 8,
+      "rating": 3,
+      "conclusion": "Acquired tells LEGO as a modular system, not a toy SKU. A brick made today fits every brick since 1958, and the company has made on the order of a trillion of them. Minifigures outnumber living humans, more than 10 billion. The family still owns it, and they mold every plastic brick themselves. From 1993 to 2003 invested capital returned less than zero. In 2003 sales fell 30 percent, the loss was about $160 million, and debt was about $800 million. Adults are now about half of revenue.",
+      "youtubeUrl": "https://www.youtube.com/watch?v=1F9aMrQKhA0",
+      "summaryFile": "acq-lego.md",
+      "availableLocales": [
+        "en"
+      ],
+      "defaultLocale": "en",
+      "keywords": [
+        "Private:LEGO",
+        "MAT",
+        "HAS"
+      ],
+      "investmentIdeas": [
+        {
+          "ticker": "Private:LEGO",
+          "direction": "Long",
+          "confidence": "Medium",
+          "thesis": "Family-owned brick system, adults about half of revenue, after a decade that returned less than zero — medium"
+        },
+        {
+          "ticker": "MAT",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "The toy giant LEGO was chasing at about $2 billion of revenue in the late 1980s — low"
+        },
+        {
+          "ticker": "HAS",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "The other late-1980s comparison, also about $2 billion while LEGO hit $1 billion — low"
+        }
+      ],
+      "chronologySubject": "LEGO · 1958 brick · 2003 rescue · adult sets"
+    },
+    {
+      "id": "ep503",
+      "podcastId": "invest-like-the-best",
+      "episodeNumber": 503,
+      "title": "Michael Dell — Tailwinds, the EMC Deal, and an Early AI S-Curve",
+      "guest": "Michael Dell",
+      "displayTitle": "Michael Dell",
+      "displaySubtitle": "Founder and CEO, Dell Technologies",
+      "guestRole": "Founder and CEO, Dell Technologies",
+      "date": "2026-12-03",
+      "durationMinutes": 106,
+      "readMinutes": 5,
+      "rating": 3,
+      "conclusion": "Michael Dell treats this AI wave as larger than the internet, because computing is turning into intelligence. The firm he started with $1,000 is heading for about $200 billion of sales this year. Server and networking revenue has grown more than 100 percent for three or four quarters, and the backlog is still rising. Going private in 2013 let the company invest through volatile quarters and pay most of the debt down within 18 months. The 2014 EMC purchase, about $75 billion, needed only $4 billion of equity because EMC held 80 percent of VMware.",
+      "youtubeUrl": "https://www.youtube.com/watch?v=eRiXHKfFoM8",
+      "summaryFile": "ep503.md",
+      "availableLocales": [
+        "en"
+      ],
+      "defaultLocale": "en",
+      "keywords": [
+        "DELL",
+        "Private:EMC",
+        "Private:VMware"
+      ],
+      "investmentIdeas": [
+        {
+          "ticker": "DELL",
+          "direction": "Long",
+          "confidence": "Medium",
+          "thesis": "About $200 billion of sales and servers up more than 100 percent, still early in enterprises — medium"
+        },
+        {
+          "ticker": "Private:EMC",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "The 2014 deal that needed $4 billion of equity against a $75 billion price — low"
+        },
+        {
+          "ticker": "Private:VMware",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "The public stake that made the EMC debt possible — low"
+        }
+      ],
+      "chronologySubject": "Michael Dell · servers · EMC · Invest America"
+    },
     {
       "id": "ep502",
       "podcastId": "invest-like-the-best",
@@ -2803,6 +2991,53 @@
         }
       ],
       "chronologySubject": "Barry Diller career"
+    },
+    {
+      "id": "fnd-441-the-mind-of-warren-buffett",
+      "podcastId": "founders",
+      "episodeNumber": 441,
+      "title": "The Mind of Warren Buffett",
+      "guest": "Warren Buffett, in his own words via David Senra",
+      "displayTitle": "Warren Buffett, in his own words via David Senra",
+      "displaySubtitle": "The Mind of Warren Buffett",
+      "guestRole": "Compilation from letters and prior episodes",
+      "date": "2026-12-10",
+      "durationMinutes": 46,
+      "readMinutes": 5,
+      "rating": 3,
+      "conclusion": "David Senra stopped a different episode when he heard Warren Buffett had died, and cut this one from about 13 earlier shows plus the letters. A moat is a verb. Geico wins on a cost structure rivals cannot match. See's wins on meaning. Neither maintains itself. There is no master plan. When it rains gold, use a bucket. In the 25 days after Lehman, that stance put $15.6 billion to work.",
+      "youtubeUrl": "https://www.youtube.com/watch?v=DgozY2GqWGo",
+      "summaryFile": "fnd-441-the-mind-of-warren-buffett.md",
+      "availableLocales": [
+        "en"
+      ],
+      "defaultLocale": "en",
+      "keywords": [
+        "BRK.B",
+        "Private:GEICO",
+        "Private:See's Candies"
+      ],
+      "investmentIdeas": [
+        {
+          "ticker": "BRK.B",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "The unlevered balance sheet that invested $15.6 billion in 25 days of 2008 — low"
+        },
+        {
+          "ticker": "Private:GEICO",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "A cost moat rivals cannot match, and one that does not maintain itself — low"
+        },
+        {
+          "ticker": "Private:See's Candies",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "A meaning moat that supports a higher price, also not self-maintaining — low"
+        }
+      ],
+      "chronologySubject": "Buffett letters · moat · 2008 liquidity"
     },
     {
       "id": "ep440",
@@ -6775,6 +7010,153 @@
       "chronologySubject": "Agent checkout · KYA · Waitan"
     },
     {
+      "id": "sv101-ep264",
+      "podcastId": "silicon-valley-101",
+      "episodeNumber": 264,
+      "title": "AI Safety, Crypto Panic, and a One-to-Two-Year Eval Window",
+      "guest": "Luke and Zhang Lu",
+      "displayTitle": "Luke and Zhang Lu",
+      "displaySubtitle": "AI Safety, Crypto Panic, and a One-to-Two-Year Eval Window",
+      "guestRole": "AI safety researchers; Zhang Lu is managing partner at Fusion Fund",
+      "date": "2026-12-07",
+      "durationMinutes": 100,
+      "readMinutes": 5,
+      "rating": 3,
+      "conclusion": "A rumor that AI had partly broken RSA sent bitcoin under $50,000 before anyone could show the break. What Anthropic actually released at the end of November was four lattice-cryptography theory papers, still far from a bank cipher. The fear was the unpublished rest. NSA told national-security systems to speed the move off old crypto. OpenAI and Anthropic said unreleased models had found weaknesses, and the host says the three labs have paused that research while NSA weighs a limit. Dario Amodei has put catastrophic odds at 10 to 25 percent.",
+      "youtubeUrl": "https://www.youtube.com/watch?v=0JDvKMRKRaM",
+      "summaryFile": "sv101-ep264.md",
+      "summaryFileZh": "sv101-ep264.md",
+      "availableLocales": [
+        "en",
+        "zh"
+      ],
+      "defaultLocale": "en",
+      "keywords": [
+        "Private:Anthropic",
+        "Private:OpenAI",
+        "Private:Fusion Fund"
+      ],
+      "investmentIdeas": [
+        {
+          "ticker": "Private:Anthropic",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "Four lattice papers, a pause, and an S-1 that names catastrophic risk — low"
+        },
+        {
+          "ticker": "Private:OpenAI",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "Named with Anthropic on unpublished models that found crypto weaknesses — low"
+        },
+        {
+          "ticker": "Private:Fusion Fund",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "Zhang Lu is the safety investor in the chair — low"
+        }
+      ],
+      "chronologySubject": "Hongjun · RSA rumor · Fusion Fund"
+    },
+    {
+      "id": "sv101-ep263",
+      "podcastId": "silicon-valley-101",
+      "episodeNumber": 263,
+      "title": "OceanBase CTO Yang Chuanhui on Databases After Agents",
+      "guest": "Yang Chuanhui",
+      "displayTitle": "Yang Chuanhui",
+      "displaySubtitle": "CTO, OceanBase",
+      "guestRole": "CTO, OceanBase",
+      "date": "2026-12-01",
+      "durationMinutes": 56,
+      "readMinutes": 4,
+      "rating": 3,
+      "conclusion": "Yang Chuanhui has built OceanBase inside Ant since about 2010. The database market already clears more than $100 billion a year. Oracle is still the transaction winner, at a market value he puts in the hundreds of billions. The AI change is that applications sit on data plus a model. OceanBase is closing a first outside round since it started selling in 2020, more than 4 billion yuan from more than 20 institutions, and a post-money value above 24 billion yuan. In August, Databricks raised at a $190 billion valuation.",
+      "youtubeUrl": "https://www.youtube.com/watch?v=-sd5uRJ3Gv4",
+      "summaryFile": "sv101-ep263.md",
+      "summaryFileZh": "sv101-ep263.md",
+      "availableLocales": [
+        "en",
+        "zh"
+      ],
+      "defaultLocale": "en",
+      "keywords": [
+        "Private:OceanBase",
+        "ORCL",
+        "SNOW"
+      ],
+      "investmentIdeas": [
+        {
+          "ticker": "Private:OceanBase",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "First outside round above 4 billion yuan, post-money above 24 billion — low"
+        },
+        {
+          "ticker": "ORCL",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "The transaction database he still treats as the commercial winner — low"
+        },
+        {
+          "ticker": "SNOW",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "The US analytics name in the same collision as Databricks — low"
+        }
+      ],
+      "chronologySubject": "OceanBase · OLTP and OLAP · first outside round"
+    },
+    {
+      "id": "sv101-ep262",
+      "podcastId": "silicon-valley-101",
+      "episodeNumber": 262,
+      "title": "After Claude's Riemann Proof — AI Math, Lean, and What a Proof Is For",
+      "guest": "Liu Shurui, Li Yuanshan, and Lin Tian",
+      "displayTitle": "Liu Shurui, Li Yuanshan, and Lin Tian",
+      "displaySubtitle": "After Claude's Riemann Proof — AI Math, Lean, and What a Proof Is For",
+      "guestRole": "Stanford PhD student; Notre Dame PhD student; Google DeepMind researcher",
+      "date": "2026-11-29",
+      "durationMinutes": 109,
+      "readMinutes": 5,
+      "rating": 3,
+      "conclusion": "On November 20 an Anthropic mathematician, Levent Alpoge, posted a Riemann-hypothesis proof written with Claude. The conjecture is 167 years old. The public object is about 17 million lines of Lean, later cut to about 76,000, and six proof checkers passed an independent MIT check. The same season brought an OpenAI Navier-Stokes claim in September, 722 generated manuscripts in October, and algebraic P versus NP claims from both labs days later. PutnamBench had about 600 problems. In December 2025 the best one-shot score was 91. Ten months later the guests say models can clear the set.",
+      "youtubeUrl": "https://www.youtube.com/watch?v=q8RMcxsaMeY",
+      "summaryFile": "sv101-ep262.md",
+      "summaryFileZh": "sv101-ep262.md",
+      "availableLocales": [
+        "en",
+        "zh"
+      ],
+      "defaultLocale": "en",
+      "keywords": [
+        "Private:Anthropic",
+        "Private:OpenAI",
+        "GOOGL"
+      ],
+      "investmentIdeas": [
+        {
+          "ticker": "Private:Anthropic",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "The lab behind the 17-million-line Riemann Lean — low"
+        },
+        {
+          "ticker": "Private:OpenAI",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "September Navier-Stokes claim and 722 October manuscripts — low"
+        },
+        {
+          "ticker": "GOOGL",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "DeepMind researcher who re-ran the Lean over a weekend — low"
+        }
+      ],
+      "chronologySubject": "Riemann Lean · PutnamBench · three guests"
+    },
+    {
       "id": "sv101-ep261",
       "podcastId": "silicon-valley-101",
       "episodeNumber": 261,
@@ -7337,6 +7719,55 @@
       "chronologySubject": "Token Maxing · OpenClaw · Hermes"
     },
     {
+      "id": "tzs-ep213",
+      "podcastId": "touzi-shizhanpai",
+      "episodeNumber": 213,
+      "title": "A Good Company Can Still Be a Bad Purchase — David on Free Progress",
+      "guest": "David",
+      "displayTitle": "David",
+      "displaySubtitle": "Host of Practical Investments, guest on Free Progress",
+      "guestRole": "Host of Practical Investments, guest on Free Progress",
+      "date": "2026-11-29",
+      "durationMinutes": 48,
+      "readMinutes": 5,
+      "rating": 3,
+      "conclusion": "David says a good company can still be a bad buy. His filter is a north-star price that many buyers and sellers set freely. For Moutai that price is the secondary wholesale quote. The official shelf is 1,499 yuan. When the secondary quote was 2,500, the multiple should have sat well above the 15 to 20 times he allows a no-growth firm. When the quote falls from 3,000 toward 2,000 and will not hold, he steps aside. The same price is a used phone, a GPU rental, or a toy box that breaks before the shares do.",
+      "youtubeUrl": "",
+      "summaryFile": "tzs-ep213.md",
+      "summaryFileZh": "tzs-ep213.md",
+      "availableLocales": [
+        "en",
+        "zh"
+      ],
+      "defaultLocale": "en",
+      "keywords": [
+        "600519.SZ",
+        "AAPL",
+        "9992.HK"
+      ],
+      "investmentIdeas": [
+        {
+          "ticker": "600519.SZ",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "Hold while the secondary quote prepays hikes above an official 1,499 — low"
+        },
+        {
+          "ticker": "AAPL",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "The used phone that holds its price is the moat he will still underwrite — low"
+        },
+        {
+          "ticker": "9992.HK",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "Sell if the box secondary price breaks before the shares do — low"
+        }
+      ],
+      "chronologySubject": "David · north-star price · October 2026"
+    },
+    {
       "id": "tzs-ep212",
       "podcastId": "touzi-shizhanpai",
       "episodeNumber": 212,
@@ -7378,6 +7809,55 @@
         }
       ],
       "chronologySubject": "Liang Yufeng · Steady Is Fast · six steadies"
+    },
+    {
+      "id": "tzs-ep211",
+      "podcastId": "touzi-shizhanpai",
+      "episodeNumber": 211,
+      "title": "A Bad Tape Is for Reading — Yongqing's Value-Investing Shelf, with Sam",
+      "guest": "Yongqing",
+      "displayTitle": "Yongqing",
+      "displaySubtitle": "Host, on the books, with Sam as stand-in",
+      "guestRole": "Host, on the books, with Sam as stand-in",
+      "date": "2026-11-18",
+      "durationMinutes": 78,
+      "readMinutes": 5,
+      "rating": 3,
+      "conclusion": "Sam hosts after a Shanghai podcast-festival book panel. Yongqing's shared shelf, if he may name only three, is three Columbia value courses. Greenwald's Competition Demystified is the business test: without an advantage you cannot forecast, because the company cannot forecast itself. Value Investing from Graham to Buffett is the valuation test: assets, earnings, and growth. The analyst's advanced guide is how you write the case for a boss, a client, or yourself. Value meant quality in 2019, PDD and Li Auto in 2021, and dividends now. Courage to Be Disliked covers wanting 12 times and printing 10.",
+      "youtubeUrl": "",
+      "summaryFile": "tzs-ep211.md",
+      "summaryFileZh": "tzs-ep211.md",
+      "availableLocales": [
+        "en",
+        "zh"
+      ],
+      "defaultLocale": "en",
+      "keywords": [
+        "PDD",
+        "LI",
+        "OXY"
+      ],
+      "investmentIdeas": [
+        {
+          "ticker": "PDD",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "The 2021 meaning of value on this tape, hyper-growth, not the dividend definition he hears now — low"
+        },
+        {
+          "ticker": "LI",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "Named with Pinduoduo as the EV growth the market called value in 2021 — low"
+        },
+        {
+          "ticker": "OXY",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "The Occidental file he would reread, next to PetroChina, before buying an oil stock — low"
+        }
+      ],
+      "chronologySubject": "Yongqing · three books · what value meant"
     },
     {
       "id": "tzs-ep209",
@@ -7832,55 +8312,6 @@
         }
       ],
       "chronologySubject": "Lingyang · FDE · enterprise agents"
-    },
-    {
-      "id": "tzs-ep211",
-      "podcastId": "touzi-shizhanpai",
-      "episodeNumber": 211,
-      "title": "A Bad Tape Is for Reading — Yongqing's Value-Investing Shelf, with Sam",
-      "guest": "Yongqing",
-      "displayTitle": "Yongqing",
-      "displaySubtitle": "Host, on the books, with Sam as stand-in",
-      "guestRole": "Host, on the books, with Sam as stand-in",
-      "date": "2026-11-18",
-      "durationMinutes": 78,
-      "readMinutes": 5,
-      "rating": 3,
-      "conclusion": "Sam hosts after a Shanghai podcast-festival book panel. Yongqing's shared shelf, if he may name only three, is three Columbia value courses. Greenwald's Competition Demystified is the business test: without an advantage you cannot forecast, because the company cannot forecast itself. Value Investing from Graham to Buffett is the valuation test: assets, earnings, and growth. The analyst's advanced guide is how you write the case for a boss, a client, or yourself. Value meant quality in 2019, PDD and Li Auto in 2021, and dividends now. Courage to Be Disliked covers wanting 12 times and printing 10.",
-      "youtubeUrl": "",
-      "summaryFile": "tzs-ep211.md",
-      "summaryFileZh": "tzs-ep211.md",
-      "availableLocales": [
-        "en",
-        "zh"
-      ],
-      "defaultLocale": "en",
-      "keywords": [
-        "PDD",
-        "LI",
-        "OXY"
-      ],
-      "investmentIdeas": [
-        {
-          "ticker": "PDD",
-          "direction": "Long",
-          "confidence": "Low",
-          "thesis": "The 2021 meaning of value on this tape, hyper-growth, not the dividend definition he hears now — low"
-        },
-        {
-          "ticker": "LI",
-          "direction": "Long",
-          "confidence": "Low",
-          "thesis": "Named with Pinduoduo as the EV growth the market called value in 2021 — low"
-        },
-        {
-          "ticker": "OXY",
-          "direction": "Long",
-          "confidence": "Low",
-          "thesis": "The Occidental file he would reread, next to PetroChina, before buying an oil stock — low"
-        }
-      ],
-      "chronologySubject": "Yongqing · three books · what value meant"
     },
     {
       "id": "sv101-ep203",
@@ -11007,6 +11438,92 @@
       "chronologySubject": "Ma Zheng · Consumer User Value"
     },
     {
+      "id": "zj-ep160",
+      "podcastId": "zhang-xiaojun",
+      "episodeNumber": 160,
+      "title": "Qi Junyuan on Today AI, a Second Company, and Personal AI",
+      "guest": "Qi Junyuan",
+      "displayTitle": "Qi Junyuan",
+      "displaySubtitle": "Founder, Today AI; previously Teambition, Alibaba, ByteDance",
+      "guestRole": "Founder, Today AI; previously Teambition, Alibaba, ByteDance",
+      "date": "2026-12-11",
+      "durationMinutes": 272,
+      "readMinutes": 8,
+      "rating": 3,
+      "conclusion": "Qi Junyuan is on his second company, Today AI, after Teambition, Alibaba, and ByteDance. He left quietly, because ByteDance cares about press, and started Today around the Spring Festival on $20 million from IDG. A second round around March or April was Source Code at $15 million, with Sequoia and IDG at $10 million each. The model round aims at about $100 million. The product is a personal AI tied to the phone, the computer, and what a person wears. His cofounder calls it a recommender at semantic scale, not a few hundred thousand tags.",
+      "youtubeUrl": "https://www.youtube.com/watch?v=97336cNvnwQ",
+      "summaryFile": "zj-ep160.md",
+      "summaryFileZh": "zj-ep160.md",
+      "availableLocales": [
+        "en",
+        "zh"
+      ],
+      "defaultLocale": "en",
+      "keywords": [
+        "Private:Today AI",
+        "Private:ByteDance",
+        "BABA"
+      ],
+      "investmentIdeas": [
+        {
+          "ticker": "Private:Today AI",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "$20 million, then $35 million, then a model round near $100 million — low"
+        },
+        {
+          "ticker": "Private:ByteDance",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "The employer he left quietly because a loud round would have been a press problem — low"
+        },
+        {
+          "ticker": "BABA",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "About four years of a three-to-four-year lock, earlier than Today — low"
+        }
+      ],
+      "chronologySubject": "Qi Junyuan · Teambition · Today AI"
+    },
+    {
+      "id": "zj-ep159",
+      "podcastId": "zhang-xiaojun",
+      "episodeNumber": 159,
+      "title": "Fields Medalist Deng Yu on the Last Purely Human Prize",
+      "guest": "Deng Yu",
+      "displayTitle": "Deng Yu",
+      "displaySubtitle": "Mathematician, 2026 Fields Medalist",
+      "guestRole": "Mathematician, 2026 Fields Medalist",
+      "date": "2026-11-30",
+      "durationMinutes": 197,
+      "readMinutes": 8,
+      "rating": 3,
+      "conclusion": "Deng Yu received the Fields Medal on July 23, 2026, and sat for this interview in Chicago. In January, when people called this class the last purely human medal, he did not believe it. By the taping he is afraid they are right. The turn was May, a short number-theory proof against a unit-distance conjecture. Five months later, models were on problems he thought might stay closed for decades. He still calls AI a tool. On September 11, 25 Fields medalists signed a statement on how AI companies release math. On October 6 OpenAI released more than 700 generated manuscripts.",
+      "youtubeUrl": "https://www.youtube.com/watch?v=WYq7e40YvRQ",
+      "summaryFile": "zj-ep159.md",
+      "summaryFileZh": "zj-ep159.md",
+      "availableLocales": [
+        "en",
+        "zh"
+      ],
+      "defaultLocale": "en",
+      "keywords": [
+        "Private:OpenAI",
+        "Fields Medal",
+        "Lean"
+      ],
+      "investmentIdeas": [
+        {
+          "ticker": "Private:OpenAI",
+          "direction": "Long",
+          "confidence": "Low",
+          "thesis": "Named on the October 6 drop of more than 700 math manuscripts — low"
+        }
+      ],
+      "chronologySubject": "Deng Yu · Fields 2026 · September letter"
+    },
+    {
       "id": "tzs-ep158",
       "podcastId": "touzi-shizhanpai",
       "episodeNumber": 158,
@@ -13741,6 +14258,50 @@
         }
       ],
       "chronologySubject": "Yao Shunyu · OpenAI Agent Research"
+    },
+    {
+      "id": "zj-ep109",
+      "podcastId": "zhang-xiaojun",
+      "episodeNumber": 109,
+      "title": "Robot Data Famine? Xie Chen on Simulation, Synthetic Data, Meta's Scale AI Deal, and Alexandr Wang",
+      "guest": "Xie Chen",
+      "displayTitle": "Xie Chen",
+      "displaySubtitle": "Lightwheel Intelligence Founder & CEO",
+      "guestRole": "Lightwheel Intelligence Founder & CEO",
+      "date": "2025-06-20",
+      "durationMinutes": 101,
+      "readMinutes": 3,
+      "rating": 3,
+      "conclusion": "Galbot co-founder Xie Chen argues embodied AI sits at GPT-1 stage — real robot data is ~1% of training mix; synthetic data and simulation dominate. Meta's ~$30B Scale AI bet validates labeling infrastructure, but Galbot sees real-world capture as the scarce 1%. He calls Nvidia a simulation company at core — Omniverse and Isaac compound before fleet scale. Investors should Watch Meta (META) on data-platform ROI and Nvidia (NVDA) on sim-to-real tooling monetization, not assume hardware alone wins embodied AI.",
+      "youtubeUrl": "https://www.youtube.com/watch?v=pWY0HVUH8GA",
+      "summaryFile": "zj-ep109.md",
+      "summaryFileZh": "zj-ep109.md",
+      "availableLocales": [
+        "en",
+        "zh"
+      ],
+      "defaultLocale": "en",
+      "keywords": [
+        "META",
+        "NVDA",
+        "Synthetic Data",
+        "Embodied AI"
+      ],
+      "investmentIdeas": [
+        {
+          "ticker": "META",
+          "direction": "Watch",
+          "confidence": "Medium",
+          "thesis": "Meta (META): ~$30B Scale AI bet validates data-factory economics for embodied era — Watch labeled throughput and robotics pipeline integration"
+        },
+        {
+          "ticker": "NVDA",
+          "direction": "Watch",
+          "confidence": "Medium",
+          "thesis": "Nvidia (NVDA): Xie frames NV as simulation company — Omniverse/Isaac sim-to-real tooling may compound before embodied unit volumes; Watch developer lock-in"
+        }
+      ],
+      "chronologySubject": "Xie Chen · Galbot Embodied Data"
     },
     {
       "id": "bb-goosehead-insuring-coverage",
@@ -17588,6 +18149,82 @@
       "chronologySubject": "Slack / Salesforce acquisition"
     },
     {
+      "id": "acq-virgin-galactic",
+      "podcastId": "acquired",
+      "episodeNumber": 110,
+      "title": "Virgin Galactic",
+      "guest": "Virgin Galactic",
+      "displayTitle": "Virgin Galactic",
+      "displaySubtitle": "Season 7 · Episode 6",
+      "guestRole": "Season 7 · Episode 6",
+      "date": "2020-11-22",
+      "durationMinutes": 108,
+      "readMinutes": 5,
+      "rating": 3,
+      "conclusion": "Virgin Galactic's story spans Peter Diamandis's 1996 $10M XPRIZE (won 2004 by Burt Rutan's SpaceShipOne after Paul Allen's ~$20M secret funding) to Richard Branson's 2004 \"screw it, let's do it\" acquisition the night before the prize flight. Tickets started at $200,000; ~600 paid full price plus deposits on \"One Small Step.\" Sixteen years and $1B+ R&D later, suborbital tourism still awaits routine passenger flights — Branson SPAC'd the company in 2019 with Chamath (VG Acquisition Corp). Bull case: 1.8M humans with $10M+ net worth × 10% uptake × $250K ≈ $50B lifetime revenue potential; bear case: SpaceX reached orbit routinely while Virgin delayed through 2020 COVID and 15th postponement culture. Feather reentry and White Knight mothership design remain ingenious; capitalization and market-existence risk do not — ASCEND 2020 live episode compares SpaceX orbital cadence to 16 years of Virgin schedule slips and November 2020 COVID test delay.",
+      "youtubeUrl": "",
+      "summaryFile": "acq-virgin-galactic.md",
+      "availableLocales": [
+        "en"
+      ],
+      "defaultLocale": "en",
+      "keywords": [
+        "Space Tourism",
+        "XPRIZE",
+        "SPAC Financing"
+      ],
+      "investmentIdeas": [
+        {
+          "ticker": "SPCE",
+          "direction": "Watch",
+          "confidence": "Low",
+          "thesis": "High-beta call on suborbital tourism execution; November 2020 test delay and 16-year slip history keep bear case alive despite preorder backlog."
+        },
+        {
+          "ticker": "SPACE",
+          "direction": "Watch",
+          "confidence": "Low",
+          "thesis": "Private SpaceX not investable here — episode uses as execution benchmark; orbital launch revenue vs. Virgin tourism TAM contrast."
+        }
+      ],
+      "chronologySubject": "Virgin Galactic"
+    },
+    {
+      "id": "acq-superhuman",
+      "podcastId": "acquired",
+      "episodeNumber": 109,
+      "title": "Superhuman Part II - Designing Software to Feel like a Game",
+      "guest": "Rahul Vohra",
+      "displayTitle": "Rahul Vohra",
+      "displaySubtitle": "Superhuman Part II - Designing Software to Feel like a Game · Season 7",
+      "guestRole": "Season 7",
+      "date": "2020-11-12",
+      "durationMinutes": 56,
+      "readMinutes": 4,
+      "rating": 3,
+      "conclusion": "This Acquired LP episode visits Superhuman HQ with CEO Rahul Vohra (Rapportive sold to LinkedIn 2012) on PMF science, not game design. Superhuman spent ~2½ years pre-launch (Feb 2015–summer 2017): a year sketching, a year designing, 14-person team before ship — heresy versus MVP dogma but rational when competing with Gmail and Outlook in an established market. Pricing locked at $30/month from Crossing the Chasm early-adopter framing; waitlist grew to 180,000 with weekly admission throttles. Rahul's Sean Ellis-inspired survey: users who'd be \"very disappointed\" without the product define PMF; four-step loop segments lovers, builds for them, surveys ~40% disappointment threshold, then grows. Second-time-founder discipline let the team ignore premature-launch pressure — relevant as Airbnb, DoorDash, and Slack IPO season framed the conversation.",
+      "youtubeUrl": "",
+      "summaryFile": "acq-superhuman.md",
+      "availableLocales": [
+        "en"
+      ],
+      "defaultLocale": "en",
+      "keywords": [
+        "Product-Market Fit",
+        "Premium SaaS",
+        "Sean Ellis Survey"
+      ],
+      "investmentIdeas": [
+        {
+          "ticker": "GOOGL",
+          "direction": "Watch",
+          "confidence": "Low",
+          "thesis": "Gmail incumbent Superhuman displaces among power users; Google's UX bar and workspace bundling determine whether premium email niche sustains."
+        }
+      ],
+      "chronologySubject": "Rahul Vohra / Superhuman"
+    },
+    {
       "id": "fnd-132-edwin-land-steve-jobs-s-hero",
       "podcastId": "founders",
       "episodeNumber": 132,
@@ -17621,50 +18258,6 @@
         }
       ],
       "chronologySubject": "Edwin Land · Polaroid · SX-70"
-    },
-    {
-      "id": "zj-ep109",
-      "podcastId": "zhang-xiaojun",
-      "episodeNumber": 109,
-      "title": "Robot Data Famine? Xie Chen on Simulation, Synthetic Data, Meta's Scale AI Deal, and Alexandr Wang",
-      "guest": "Xie Chen",
-      "displayTitle": "Xie Chen",
-      "displaySubtitle": "Lightwheel Intelligence Founder & CEO",
-      "guestRole": "Lightwheel Intelligence Founder & CEO",
-      "date": "2025-06-20",
-      "durationMinutes": 101,
-      "readMinutes": 3,
-      "rating": 3,
-      "conclusion": "Galbot co-founder Xie Chen argues embodied AI sits at GPT-1 stage — real robot data is ~1% of training mix; synthetic data and simulation dominate. Meta's ~$30B Scale AI bet validates labeling infrastructure, but Galbot sees real-world capture as the scarce 1%. He calls Nvidia a simulation company at core — Omniverse and Isaac compound before fleet scale. Investors should Watch Meta (META) on data-platform ROI and Nvidia (NVDA) on sim-to-real tooling monetization, not assume hardware alone wins embodied AI.",
-      "youtubeUrl": "https://www.youtube.com/watch?v=pWY0HVUH8GA",
-      "summaryFile": "zj-ep109.md",
-      "summaryFileZh": "zj-ep109.md",
-      "availableLocales": [
-        "en",
-        "zh"
-      ],
-      "defaultLocale": "en",
-      "keywords": [
-        "META",
-        "NVDA",
-        "Synthetic Data",
-        "Embodied AI"
-      ],
-      "investmentIdeas": [
-        {
-          "ticker": "META",
-          "direction": "Watch",
-          "confidence": "Medium",
-          "thesis": "Meta (META): ~$30B Scale AI bet validates data-factory economics for embodied era — Watch labeled throughput and robotics pipeline integration"
-        },
-        {
-          "ticker": "NVDA",
-          "direction": "Watch",
-          "confidence": "Medium",
-          "thesis": "Nvidia (NVDA): Xie frames NV as simulation company — Omniverse/Isaac sim-to-real tooling may compound before embodied unit volumes; Watch developer lock-in"
-        }
-      ],
-      "chronologySubject": "Xie Chen · Galbot Embodied Data"
     },
     {
       "id": "tzs-ep109",
@@ -18900,82 +19493,6 @@
         }
       ],
       "chronologySubject": "Andy Grove · Swimming Across · Intel"
-    },
-    {
-      "id": "acq-virgin-galactic",
-      "podcastId": "acquired",
-      "episodeNumber": 110,
-      "title": "Virgin Galactic",
-      "guest": "Virgin Galactic",
-      "displayTitle": "Virgin Galactic",
-      "displaySubtitle": "Season 7 · Episode 6",
-      "guestRole": "Season 7 · Episode 6",
-      "date": "2020-11-22",
-      "durationMinutes": 108,
-      "readMinutes": 5,
-      "rating": 3,
-      "conclusion": "Virgin Galactic's story spans Peter Diamandis's 1996 $10M XPRIZE (won 2004 by Burt Rutan's SpaceShipOne after Paul Allen's ~$20M secret funding) to Richard Branson's 2004 \"screw it, let's do it\" acquisition the night before the prize flight. Tickets started at $200,000; ~600 paid full price plus deposits on \"One Small Step.\" Sixteen years and $1B+ R&D later, suborbital tourism still awaits routine passenger flights — Branson SPAC'd the company in 2019 with Chamath (VG Acquisition Corp). Bull case: 1.8M humans with $10M+ net worth × 10% uptake × $250K ≈ $50B lifetime revenue potential; bear case: SpaceX reached orbit routinely while Virgin delayed through 2020 COVID and 15th postponement culture. Feather reentry and White Knight mothership design remain ingenious; capitalization and market-existence risk do not — ASCEND 2020 live episode compares SpaceX orbital cadence to 16 years of Virgin schedule slips and November 2020 COVID test delay.",
-      "youtubeUrl": "",
-      "summaryFile": "acq-virgin-galactic.md",
-      "availableLocales": [
-        "en"
-      ],
-      "defaultLocale": "en",
-      "keywords": [
-        "Space Tourism",
-        "XPRIZE",
-        "SPAC Financing"
-      ],
-      "investmentIdeas": [
-        {
-          "ticker": "SPCE",
-          "direction": "Watch",
-          "confidence": "Low",
-          "thesis": "High-beta call on suborbital tourism execution; November 2020 test delay and 16-year slip history keep bear case alive despite preorder backlog."
-        },
-        {
-          "ticker": "SPACE",
-          "direction": "Watch",
-          "confidence": "Low",
-          "thesis": "Private SpaceX not investable here — episode uses as execution benchmark; orbital launch revenue vs. Virgin tourism TAM contrast."
-        }
-      ],
-      "chronologySubject": "Virgin Galactic"
-    },
-    {
-      "id": "acq-superhuman",
-      "podcastId": "acquired",
-      "episodeNumber": 109,
-      "title": "Superhuman Part II - Designing Software to Feel like a Game",
-      "guest": "Rahul Vohra",
-      "displayTitle": "Rahul Vohra",
-      "displaySubtitle": "Superhuman Part II - Designing Software to Feel like a Game · Season 7",
-      "guestRole": "Season 7",
-      "date": "2020-11-12",
-      "durationMinutes": 56,
-      "readMinutes": 4,
-      "rating": 3,
-      "conclusion": "This Acquired LP episode visits Superhuman HQ with CEO Rahul Vohra (Rapportive sold to LinkedIn 2012) on PMF science, not game design. Superhuman spent ~2½ years pre-launch (Feb 2015–summer 2017): a year sketching, a year designing, 14-person team before ship — heresy versus MVP dogma but rational when competing with Gmail and Outlook in an established market. Pricing locked at $30/month from Crossing the Chasm early-adopter framing; waitlist grew to 180,000 with weekly admission throttles. Rahul's Sean Ellis-inspired survey: users who'd be \"very disappointed\" without the product define PMF; four-step loop segments lovers, builds for them, surveys ~40% disappointment threshold, then grows. Second-time-founder discipline let the team ignore premature-launch pressure — relevant as Airbnb, DoorDash, and Slack IPO season framed the conversation.",
-      "youtubeUrl": "",
-      "summaryFile": "acq-superhuman.md",
-      "availableLocales": [
-        "en"
-      ],
-      "defaultLocale": "en",
-      "keywords": [
-        "Product-Market Fit",
-        "Premium SaaS",
-        "Sean Ellis Survey"
-      ],
-      "investmentIdeas": [
-        {
-          "ticker": "GOOGL",
-          "direction": "Watch",
-          "confidence": "Low",
-          "thesis": "Gmail incumbent Superhuman displaces among power users; Google's UX bar and workspace bundling determine whether premium email niche sustains."
-        }
-      ],
-      "chronologySubject": "Rahul Vohra / Superhuman"
     },
     {
       "id": "acq-special-superhuman-part-ii-designing-software-to-feel-like-a-game-with-rahul-vohra",

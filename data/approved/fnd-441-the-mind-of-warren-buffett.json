@@ -1,0 +1,122 @@
+{
+  "episode_id": "fnd-441-the-mind-of-warren-buffett",
+  "podcast": "Founders",
+  "host": "David Senra",
+  "metadata": {
+    "episode_number": 441,
+    "title": "The Mind of Warren Buffett",
+    "guest": "Warren Buffett, in his own words via David Senra",
+    "guest_role": "Compilation from letters and prior episodes",
+    "date": "2026-12-10",
+    "duration_minutes": 46,
+    "youtube_url": "https://www.youtube.com/watch?v=DgozY2GqWGo",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=DgozY2GqWGo",
+      "apple_podcasts": "https://podcasts.apple.com/podcast/founders/id1141877104"
+    }
+  },
+  "episode_rating": {
+    "overall": 3
+  },
+  "keywords": [
+    "BRK.B",
+    "Private:GEICO",
+    "Private:See's Candies"
+  ],
+  "conclusion": "David Senra stopped a different episode when he heard Warren Buffett had died, and cut this one from about 13 earlier shows plus the letters. A moat is a verb. Geico wins on a cost structure rivals cannot match. See's wins on meaning. Neither maintains itself. There is no master plan. When it rains gold, use a bucket. In the 25 days after Lehman, that stance put $15.6 billion to work.",
+  "background": "Founders 441, Dec 10, about 46 minutes. Senra is between this cut and a longer future episode that will walk every shareholder letter. Auto English captions. The Napoleon book he has covered twice is the model: the subject in his own words. No sponsor is the thesis. The death is the reason he gives for making the episode now.",
+  "important_facts": [
+    "A moat is daily work. Every day, in countless ways, each business grows weaker or stronger over 10 or 20 years. Delighting customers, cutting unnecessary cost, and improving the product adds strength. Indifference and bloat make it wither. The daily effect is too small to see. The cumulative effect is the franchise you want in a decade or two. When short-term profit and that work conflict, the moat wins. Managers produce extraordinary results by ordinary acts done very well: protect the franchise, control cost, extend products from existing strengths, and do not get diverted. If the people running it cannot say what they did this year to widen the moat, today profit may be a lagging indicator. Geico tries to be cheaper through a cost structure rivals cannot copy. See's can charge more because the candy means something a substitute does not. In both cases the moat does not maintain itself.",
+    "Opportunity cost replaces a strategic plan. The advantage he names is the absence of a plan, so there is no ordained direction and no staff studying promoter ideas. Something sensible shows up and they act. Munger puts the same rule on Li Lu: once, in 95 years, he gave family money to an outsider, and he will not fund anything that is not better than doing more of that. Allocating capital is not the same as activity. The failure mode is a fine business whose product is glamorous, a consultant who sells diversification, and a decade later 150 percent of the original earnings with the core neglected. They started at 100 percent from the original business. Good ideas are rare. When it is raining gold, reach for a bucket, not a thimble. Speculation is most dangerous when it looks easiest. A fat wallet sedates judgment. The less prudence others show, the more he wants in his own affairs.",
+    "Liquidity is the offense. Borrowed money has made people rich and poor. When leverage works it magnifies gains. It is addictive, and few step back. Any series of impressive positive numbers, multiplied by a single zero, is zero. Credit is like oxygen: unnoticed until it is gone. Having loads of liquidity lets them sleep, and in chaos they can play offense while others scramble to survive. That is what allowed $15.6 billion of investment in 25 days after the Lehman bankruptcy in 2008. Two standing orders: never stop widening the moat, and never forget that your brain will deceive you. Managers misfire when they start with the answer they want and work backward. A great business needs an enduring moat around high returns on capital. The test is whether, with ample capital and skilled people, you would want to compete with it. In a commodity, low cost is the whole game, and you cannot be much smarter than your dumbest competitor. The record is mostly which boat you boarded."
+  ],
+  "mental_model": {
+    "name": "Moat as a verb × bucket not thimble × no zero",
+    "components": "Ask what widened the moat this year. If nobody can answer, the current profit may be yesterday. Geico and See's are two different verbs, cost and meaning, and both decay if ignored. Compare every use of cash with the best thing you already know how to do more of. A consultant-led buying spree took one firm from 100 percent of earnings in the core to 150 percent with the core ignored. Rare odds deserve size. Leverage can delete the whole series. $15.6 billion in 25 days of 2008 is what unused cash is for. Do not start with the answer and hunt for a reason.",
+    "application": "BRK.B is the company that could write the $15.6 billion check because it was not levered into the panic. Private:GEICO is the cost moat. Private:See's Candies is the meaning moat. Neither is a separate listing. The action is the daily widening, not a new ticker from this episode."
+  },
+  "key_insights": [
+    {
+      "view": "Today profit can be a lagging indicator.",
+      "question": "What is a moat if you treat it as a verb?",
+      "answer": "Delight, cost, and product, every day, in steps you cannot see. Geico wins on a cost structure. See's wins on meaning. If managers cannot name this year work, the earnings may already be old."
+    },
+    {
+      "view": "Activity is not accomplishment.",
+      "question": "Why refuse a strategic plan?",
+      "answer": "No ordained direction, no promoter staff. Compare each idea with the best use of the same cash. One firm followed a diversification study from 100 percent of earnings in the core business to 150 percent while neglecting that business."
+    },
+    {
+      "view": "A single zero ends the series.",
+      "question": "What did unused cash do in 2008?",
+      "answer": "$15.6 billion went out in 25 days after Lehman, while levered peers scrambled. Credit is unnoticed until it is gone. Leverage magnifies gains and then will not let go."
+    }
+  ],
+  "top_investment_implications": [
+    {
+      "ticker": "BRK.B",
+      "company": "Berkshire Hathaway",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "The unlevered balance sheet that invested $15.6 billion in 25 days of 2008 — low",
+      "rationale": "Senra is compiling letters, not issuing a price. The mechanism is liquidity plus a moat treated as daily work."
+    },
+    {
+      "ticker": "Private:GEICO",
+      "company": "GEICO",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "A cost moat rivals cannot match, and one that does not maintain itself — low",
+      "rationale": "Inside Berkshire. The lesson is the cost structure, not a stub trade."
+    },
+    {
+      "ticker": "Private:See's Candies",
+      "company": "See's Candies",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "A meaning moat that supports a higher price, also not self-maintaining — low",
+      "rationale": "The pair with GEICO. Two moats, two mechanisms, same maintenance rule."
+    }
+  ],
+  "golden_quotes": [
+    "widening the moat must take precedence",
+    "When it's raining gold, reach for a bucket, not a thimble",
+    "invest $15.6 billion in 25 days of panic"
+  ],
+  "chronology": {
+    "subject": "Buffett letters · moat · 2008 liquidity",
+    "events": [
+      {
+        "date": "1958",
+        "event": "See's-style brand moat becomes a standing Berkshire example in later letters"
+      },
+      {
+        "date": "1990s",
+        "event": "Letters describe moat-widening as daily and nearly invisible"
+      },
+      {
+        "date": "2008-09",
+        "event": "$15.6 billion invested in 25 days after Lehman"
+      },
+      {
+        "date": "2010s",
+        "event": "Senra records about 13 episodes that this cut draws from"
+      },
+      {
+        "date": "2026-12",
+        "event": "Senra hears Buffett has died and stops the episode in progress"
+      },
+      {
+        "date": "2026-12-10",
+        "event": "Founders 441 publishes"
+      }
+    ]
+  },
+  "review_notes": "| v4.10 window fnd-441-the-mind-of-warren-buffett",
+  "extraction_meta": {
+    "model": "manual-gpt-agent-v4.10",
+    "transcript_source": "youtube-auto",
+    "status": "approved",
+    "template_version": "4.10"
+  }
+}

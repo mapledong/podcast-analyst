@@ -1,0 +1,122 @@
+{
+  "episode_id": "sv101-ep264",
+  "podcast": "硅谷101",
+  "host": "泓君",
+  "metadata": {
+    "episode_number": 264,
+    "title": "E264 密码破译、模型成精与AI安全：Luke和张璐",
+    "guest": "Luke、张璐",
+    "guest_role": "AI安全讨论；张璐为Fusion Fund管理合伙人",
+    "date": "2026-12-07",
+    "duration_minutes": 100,
+    "youtube_url": "https://www.youtube.com/watch?v=0JDvKMRKRaM",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=0JDvKMRKRaM",
+      "apple_podcasts": "https://podcasts.apple.com/cn/podcast/id1498541229"
+    }
+  },
+  "episode_rating": {
+    "overall": 3
+  },
+  "keywords": [
+    "Private:Anthropic",
+    "Private:OpenAI",
+    "Private:Fusion Fund"
+  ],
+  "conclusion": "一条未经证实的传闻说AI可能部分破解了RSA，比特币就跌到5万美元以下。Anthropic在11月底真正放出来的是四篇格密码理论论文，离银行密码还远。市场怕的是没放出来的部分。NSA建议国家安全系统立刻加速迁移。OpenAI和Anthropic披露未发布的模型发现了密码弱点，主持人说三家已经暂停这块研究，NSA在考虑限制。招股书里Anthropic承认技术可能带来灾难性或生存性风险，Dario此前的估计是10%到25%。一位嘉宾只代表自己说，评估上还有1到2年窗口。",
+  "background": "E264，12月7日，大约100分钟。泓君。一部分11月中旬录，一部分12月3日录。嘉宾是Luke，以及Fusion Fund管理合伙人张璐。中文人工字幕。开场先把安全拆开：密码、盗窃、没对齐的模型，以及把决定交给agent的人。币安63亿盗窃是第二种的例子。",
+  "important_facts": [
+    "市场交易的是传闻，论文是另一件事。未经证实的说法称AI可能部分破解RSA，比特币跌到5万美元以下，没有人给出细节。11月底Anthropic放出四篇密码学论文，是格密码理论，嘉宾说离现实很远。没法定价的是没发表的那部分。随后NSA建议国家安全系统立刻加速迁移。OpenAI和Anthropic披露，未发布的模型确实发现了密码弱点。主持人说NSA在考虑限制模型在密码学方向的研究，三家公司已经暂停。嘉宾补充，银行系统和内部红区访问，很多仍用RSA。他来的路上读到的学者估算，最早那批无法升级的比特币钱包大约有1000亿美元。后面的币一直在升级算法，他认为那些目前还安全。",
+    "安全是一个词盖住四件事。主持人读Anthropic招股书，公司承认技术可能给全人类带来灾难性或生存性风险。Dario Amodei此前的估计是10%到25%。这和密码不是一回事，也和主持人举的币安63亿盗窃不是一回事，后者可能跟模型关系很小。也不是用agent打银行、实验室里的对齐团队、或者有人会不会用AI做生物武器。张璐和Luke把结构化的一半用来先列这张单，因为测什么取决于你怕的是哪一种。一个基准上的95分回答不了另外三种。",
+    "评估窗口是个人判断，而且不长。问的是本人，不代表行业、不代表公司：人在安全竞赛里还做得过模型吗。回答是还有1到2年。这个阶段，经验多的人如果投入足够的时间和资源，仍然能设计出好的评估、测试和监控。他认为只要继续投，某种平衡还能维持。大约两年以后，他预计研究重点会转移，因为继续做评估的收益和效率会不成比例。同一段对话把日常选择当成第二种安全：一个人一天可能做1000个决定，真正自己做的只有5个。剩下的交给agent，省的是注意力，交出去的是晚饭、购买和投票。旁边有一句，影响5%的选民就够重要。"
+  ],
+  "mental_model": {
+    "name": "没发表的密码 × 四种安全 × 两年评估",
+    "components": "读得见的论文单独定价，读不见的另开一行。四篇格密码论文没有展示一条被打断的RSA。5万美元以下是传闻打出来的。大约1000亿美元在无法升级的旧钱包里，这是嘉宾愿意划出来的窄风险。后面的比特币换过算法。NSA让国家系统迁移，三家实验室暂停，是对未发表部分的机构反应。然后先拆开安全这个词再给测试拨款。10%到25%的灾难概率、63亿的盗窃、一个替你选餐馆的模型，不是同一个产品。评估的说法是一个人、1到2年、而且有经验的团队真的拿到预算。",
+    "application": "Private:Anthropic是发出四篇论文、也在招股书里写下灾难风险的实验室。Private:OpenAI和它一起被点名，说未发布模型发现了密码弱点。Private:Fusion Fund是张璐的位置。这些都不是比特币的价格。5万美元是传闻做成的，1000亿是旧钱包那一片，不是整条链。"
+  },
+  "key_insights": [
+    {
+      "view": "被交易的破解不是那篇论文。",
+      "question": "比特币为什么跌破5万美元？",
+      "answer": "未经证实的说法称AI部分破解了RSA。Anthropic 11月的四篇论文是格密码理论，离银行密码很远。怕的是没发表的部分。大约1000亿美元的旧钱包无法升级。他认为后面的比特币目前还安全。"
+    },
+    {
+      "view": "一个词盖住四种测试。",
+      "question": "这期说的AI安全是什么？",
+      "answer": "密码、63亿的盗窃、没对齐的模型，以及替你做掉995个决定的agent。Dario的10%到25%是招股书讨论里的灾难线。一个分数上的95分盖不住另外三种。"
+    },
+    {
+      "view": "评估有一个个人的两年货架期。",
+      "question": "人还测得过模型吗？",
+      "answer": "只代表他本人：1到2年可以，如果有经验的人真的花时间和钱。大约两年后，他预计更多测试的回报会下降，研究重点会挪走。"
+    }
+  ],
+  "top_investment_implications": [
+    {
+      "ticker": "Private:Anthropic",
+      "company": "Anthropic",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "Four lattice papers, a pause, and an S-1 that names catastrophic risk — low",
+      "rationale": "The released work is theory. The market moved on what was not released. Dario range on the tape is 10 to 25 percent."
+    },
+    {
+      "ticker": "Private:OpenAI",
+      "company": "OpenAI",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "Named with Anthropic on unpublished models that found crypto weaknesses — low",
+      "rationale": "The host says both disclosed that, and that research in the area has been paused while NSA considers a limit."
+    },
+    {
+      "ticker": "Private:Fusion Fund",
+      "company": "Fusion Fund",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "Zhang Lu is the safety investor in the chair — low",
+      "rationale": "Not a round size. She is there to separate the kinds of safety before the tests get built."
+    }
+  ],
+  "golden_quotes": [
+    "就跌到了5万美元以下",
+    "这种可能性在10%-25%之间",
+    "大概是有1000亿美金的一个量"
+  ],
+  "chronology": {
+    "subject": "Hongjun · RSA rumor · Fusion Fund",
+    "events": [
+      {
+        "date": "2025",
+        "event": "Guests date the start of this safety argument to about 2025"
+      },
+      {
+        "date": "2026-11",
+        "event": "Anthropic releases four lattice-cryptography papers"
+      },
+      {
+        "date": "2026-11",
+        "event": "Bitcoin trades under $50,000 on an unverified RSA rumor"
+      },
+      {
+        "date": "2026-11",
+        "event": "First block of the episode is taped"
+      },
+      {
+        "date": "2026-12-03",
+        "event": "Second block is taped"
+      },
+      {
+        "date": "2026-12-07",
+        "event": "E264 publishes"
+      }
+    ]
+  },
+  "review_notes": "| v4.10 window 硅谷101 E264",
+  "extraction_meta": {
+    "model": "manual-gpt-agent-v4.10",
+    "transcript_source": "youtube-zh",
+    "status": "approved",
+    "template_version": "4.10"
+  }
+}

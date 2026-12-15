@@ -1,0 +1,118 @@
+{
+  "episode_id": "sv101-ep263",
+  "podcast": "硅谷101",
+  "host": "Yiwen",
+  "metadata": {
+    "episode_number": 263,
+    "title": "E263 数据库如何被Agent重做：对话OceanBase CTO杨传辉",
+    "guest": "杨传辉",
+    "guest_role": "OceanBase CTO",
+    "date": "2026-12-01",
+    "duration_minutes": 56,
+    "youtube_url": "https://www.youtube.com/watch?v=-sd5uRJ3Gv4",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=-sd5uRJ3Gv4",
+      "apple_podcasts": "https://podcasts.apple.com/cn/podcast/id1498541229"
+    }
+  },
+  "episode_rating": {
+    "overall": 3
+  },
+  "keywords": [
+    "Private:OceanBase",
+    "ORCL",
+    "SNOW"
+  ],
+  "conclusion": "杨传辉大约2010年加入蚂蚁，一直做OceanBase。全球数据库年收入已经超过千亿美元。他的地图仍是OLTP对OLAP：Oracle是交易型里商业上最成功的，市值在几千亿美元；Snowflake和Databricks是美国的分析对手。AI带来的变化是应用建在数据加模型上，不再只建在数据库上。OceanBase自2020年商业化以来的第一轮外部融资接近完成，有望超过40亿元、二十多家机构，投后有望超过240亿元。8月Databricks的估值是1900亿美元。",
+  "background": "E263，12月1日，大约56分钟，11月下旬录。Yiwen对话OceanBase CTO杨传辉。中文人工字幕。12月1日恒生电子公告参与这轮。主持人还提到Databricks的Lakebase，以及Snowflake收购Crunchy Data，当作美国那边交易库和分析库撞在一起的版本。",
+  "important_facts": [
+    "旧地图是两种产品。OLTP记一笔交易：电商下单或支付宝付款，要高并发、一致、不能丢。OLAP是第二天早上给高管的报表。杨说Oracle是商业上最成功的交易型数据库，市值几千亿美元这个量级。分析则表现为数仓，以及近几年的数据湖。他点名的美国直接对手是Databricks和Snowflake，MongoDB也在企业数据这一圈里。全球数据库年收入已经超过千亿美元。主持人问的是，Agent会不会让企业在这一层花更多钱，钱流向谁。",
+    "模型到来以后，架构翻过来。传统IT以数据库为中心，应用建在上面。杨说AI应用更多建在数据加模型上。原来的处理能力还要，还得把模型能力融进去。一个会比货、查库存、下单的Agent，还得看懂多模态、记下上下文。这些过去散在不同系统里。OceanBase从蚂蚁支付的分布式数据库长出来，现在也在做数据加AI的底层。他大约2010年加入，一直在这套代码上。",
+    "这轮融资是同一笔赌注的中国版本。11月下旬录。12月1日恒生电子公告参与蚂蚁OceanBase的A1轮。2020年启动商业化以来的首次对外融资接近尾声，总额有望超过40亿元，中国数据库单轮新高，二十多家机构。全部完成后投后有望超过240亿元。主持人把它放在8月Databricks 1900亿美元估值旁边。她的判断是，模型和算力之后，数据正在变成新的投资焦点。"
+  ],
+  "mental_model": {
+    "name": "OLTP对OLAP × 数据加模型 × 第一轮外部钱",
+    "components": "先把两件事分开，直到买方逼它们合在一起。交易不能丢一笔支付。分析是一张报表。Agent两样都要，还要记忆和多模态，所以旧的分工正在被粘起来。Oracle仍是几千亿美元市值的交易巨头。Snowflake和Databricks是美国的分析一对。一家在支付宝里长出来的分布式数据库，正在拿2020年商业化以来的第一笔外部钱，超过40亿元，投后超过240亿元。同一个季节，Databricks标在1900亿美元。",
+    "application": "Private:OceanBase是这轮融资。ORCL是他真正给过量级的交易对照。SNOW是带子上的美国分析名字，和8月1900亿美元的Private:Databricks放在一起。主持人问的是多出来的Agent支出进谁的口袋，不是说中国这一轮等于美国那个估值。"
+  },
+  "key_insights": [
+    {
+      "view": "两种数据库，中间加上模型。",
+      "question": "AI栈里什么变了？",
+      "answer": "OLTP记支付。OLAP出报表。杨说应用过去建在数据库上，现在建在数据加模型上。处理能力本身还得在。"
+    },
+    {
+      "view": "Oracle仍是他用来衡量的交易公司。",
+      "question": "旧市场谁赢了？",
+      "answer": "他说Oracle是商业上最成功的数据库，市值几千亿美元。Snowflake和Databricks是美国的分析之争。整个市场年收入已经超过千亿美元。"
+    },
+    {
+      "view": "第一笔外部钱是中国的数据轮。",
+      "question": "OceanBase在融什么？",
+      "answer": "2020年商业化后的首次对外融资。超过40亿元，二十多家机构，投后有望超过240亿元。恒生电子12月1日加入。Databricks在8月是1900亿美元。"
+    }
+  ],
+  "top_investment_implications": [
+    {
+      "ticker": "Private:OceanBase",
+      "company": "OceanBase",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "First outside round above 4 billion yuan, post-money above 24 billion — low",
+      "rationale": "Ant database since about 2010, selling since 2020. The round was nearly done when they taped in late November."
+    },
+    {
+      "ticker": "ORCL",
+      "company": "Oracle",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "The transaction database he still treats as the commercial winner — low",
+      "rationale": "Market value of several hundred billion dollars, in his words. The comparison, not a new target."
+    },
+    {
+      "ticker": "SNOW",
+      "company": "Snowflake",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "The US analytics name in the same collision as Databricks — low",
+      "rationale": "Host notes the Crunchy Data deal and Lakebase as the US version of transaction and analytics meeting."
+    }
+  ],
+  "golden_quotes": [
+    "已经超过千亿美元",
+    "总额有望超过40亿元",
+    "估值已经达到1900亿美元"
+  ],
+  "chronology": {
+    "subject": "OceanBase · OLTP and OLAP · first outside round",
+    "events": [
+      {
+        "date": "2010",
+        "event": "Yang joins Ant and starts the OceanBase work"
+      },
+      {
+        "date": "2020",
+        "event": "Commercial sales begin; no outside round until this one"
+      },
+      {
+        "date": "2026-08",
+        "event": "Databricks raises at a $190 billion valuation"
+      },
+      {
+        "date": "2026-11",
+        "event": "Taping, round nearly closed"
+      },
+      {
+        "date": "2026-12-01",
+        "event": "Hundsun announces it is joining; E263 publishes"
+      }
+    ]
+  },
+  "review_notes": "| v4.10 window 硅谷101 E263",
+  "extraction_meta": {
+    "model": "manual-gpt-agent-v4.10",
+    "transcript_source": "youtube-zh",
+    "status": "approved",
+    "template_version": "4.10"
+  }
+}

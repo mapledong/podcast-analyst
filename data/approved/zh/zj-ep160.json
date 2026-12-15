@@ -1,0 +1,131 @@
+{
+  "episode_id": "zj-ep160",
+  "podcast": "张小珺商业访谈录",
+  "host": "张小珺",
+  "metadata": {
+    "episode_number": 160,
+    "title": "E160 齐俊元：Today AI、个人AI与第二家公司",
+    "guest": "齐俊元",
+    "guest_role": "Today AI创始人；此前Teambition、阿里、字节",
+    "date": "2026-12-11",
+    "duration_minutes": 272,
+    "youtube_url": "https://www.youtube.com/watch?v=97336cNvnwQ",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=97336cNvnwQ",
+      "apple_podcasts": "https://podcasts.apple.com/cn/podcast/id1634356920",
+      "xiaoyuzhou": "https://www.xiaoyuzhoufm.com/episode/6b1ac8891cf81347ed8c0e05"
+    }
+  },
+  "episode_rating": {
+    "overall": 3
+  },
+  "keywords": [
+    "Private:Today AI",
+    "Private:ByteDance",
+    "BABA"
+  ],
+  "conclusion": "齐俊元在做第二家公司Today AI。前面是Teambition、阿里和字节。Teambition那笔天使他记得是250万元，而他说当时常见的是100万。他离开字节时刻意安静，因为字节在意舆论，春节前后用IDG的2000万美元把Today开起来。IDG在他学生时代就投过他。大约三四月的第二轮由五源领投1500万美元，红杉和IDG各1000万。正在关的模型轮目标大约1亿美元，可能更多。产品是绑在人已经在用的操作系统上的个人AI。联合创始人把它看成推荐引擎的下一版，用语义而不是几万到几十万个标签。Manus的肖弘跟他说，产品壳要接住下一代模型溢出来的能力。",
+  "background": "E160，12月11日，大约272分钟。张小珺对话齐俊元，这是他离开字节、低调大约半年后的第一次长访谈。中文字幕，文件里夹着时间轴。十五年前他是那个年轻CEO。Teambition做出来并卖掉。然后在阿里和字节一共大约六年，其中阿里锁定了大约四年。他也赛车。海和没过好的弯，是他把注意力放回事情本身的比喻。带子上的Red是Manus创始人肖弘。",
+  "important_facts": [
+    "钱是按阶段拿的。Teambition第一笔天使，他记得是250万元。他说100万人民币当时很常见，所以他这笔偏大，投资人也还不是后来那种职业基金。IDG从他学生时代就在。离开字节后他找老投资人，只拿了IDG的2000万美元，春节左右启动，用来证明产品架构能跑、而且有用。他没有广撒网。字节非常在意PR，接触太多投资人消息就会满天飞。他也不为安全感融资，只为已经想清楚的用途融资。第二轮大约在三四月，不是新找的。第一轮里聊过的老投资人仍然想进，他没有拒绝的理由。五源领投1500万美元，红杉和IDG各1000万。更新的模型轮正在关。目标大约1亿美元，他说可能融得更多，因为要把产品做好需要模型上的突破，而模型花钱。有的老投资人觉得这件事太大，创业公司做不了。他选的是相信问题本身的人，不只是相信他。",
+    "产品把操作系统当成传感器。他要把agent模型的能力和人已经在用的系统接在一起：手机、电脑，以及戴在身上的手表、戒指这种更小的系统。合在一起，会形成对这个人很深的了解。系统应该据此看见什么重要、什么急、什么是麻烦，然后帮忙。实验里这个结果一出现，他们就把它叫做Personal AI。同一套系统服务两个人的方式完全不同。创业者得到工作助理。担心健康的人得到健康顾问。新手父母得到育儿顾问。做投资的人得到投资助理。推荐引擎的类比不是他先用的，是联合创始人从第一天就这么看。旧引擎用上万或几十万个标签，提供确定的内容。这一版在语义尺度上描述一个人，参数量很大，更接近个体而不是一个相似桶，而且能生成帮助，不只是检索。大厂、模型公司、硬件公司都会做。他说标签不重要。重要的是想做的人有没有为这件事筹到该有的方式、做了足够的探索、并且真的在干。他跟团队说，不要从我们是创业公司所以要找创业公司的切法开始。肖弘跟他说，产品壳要接住模型之后溢出来的能力，溢出来的那段是窗口。齐认为个人AI接得住，因为这个品类本来就是很多人一起在探索。",
+    "信任和利益都会用完。他说用信任绑人有用，用利益绑人也有用，两者都有边界。人不会为其中任何一件倾其所有。信任到不了无条件。利益有一条不愿跨的底线。共同的目标可以让人投入更多、更久。这就是他要找相信问题的投资人的原因。同样的口味出现在他对工作的说法里。他不想停在70分或80分。赛车过弯不是一脚跺死刹车。百分之五十的刹车，踩在时候上，反而更快。他在阿里锁定了大约四年，而习惯常常是三到四年。2012到2019的七年不是一条直线，2018和2019是他标成硬转弯的年份。他2025年开始想这家新公司，年中和字节谈过，离开时刻意保持安静。节目开头的海不会跟你商量。注意力在水上，不在别人会给这次骑行打的分上。"
+  ],
+  "mental_model": {
+    "name": "分段的钱 × 操作系统画像 × 共同目标",
+    "components": "下一份证明要多少钱，就融多少，不为舒服堆一堆。一位老投资人的2000万美元，够用来证明架构能跑。接着是1500万加两笔1000万，因为那些人已经相信。大约1亿美元是模型轮，可能更大，因为缺的是模型上的突破。产品读的是手机、电脑和人戴在身上的东西，然后对创业者、病人、父母和投资人给出不同的帮助。几万到几十万个标签是旧画像。语义尺度是这次的说法。任何一种公司都可以试。过滤器是他们有没有把资源配齐。信任会停，利益会停。共同的目标是他认为能持续的那种绑定。产品壳，按肖弘的说法，是用来接住下一代模型溢出来的东西。",
+    "application": "Private:Today AI是这家公司：2000万，然后三家合计3500万，然后一轮目标大约1亿美元的模型融资。Private:ByteDance是他安静离开的雇主。BABA是更早大约四年的锁定，不是一个新仓位。要判断的是，一个从人已经戴着的设备上读出来的个人AI，能不能在实验室或大厂用更多算力做同一件事之前，接住下一次模型溢出。"
+  },
+  "key_insights": [
+    {
+      "view": "轮次对准一件事，不是对准安全感。",
+      "question": "Today AI的钱是怎么来的？",
+      "answer": "春节前后IDG的2000万美元，只此一家，因为广找投资人会把字节的离职消息传开。大约三四月，五源领投1500万，红杉和IDG各1000万。模型轮目标大约1亿美元，可能更大。他说只为说得清用途的钱。有的老投资人觉得这件事对创业公司太大。他拿的是相信问题的那些人。"
+    },
+    {
+      "view": "画像来自人已经戴着的设备。",
+      "question": "产品是什么？",
+      "answer": "Agent模型和手机、电脑、手表、戒指接在一起。对这个人的画像应该指出什么重要、什么是麻烦。同一套系统可以变成工作助理、健康顾问、育儿顾问或投资助理。联合创始人叫它新的推荐：不是几万或几十万个标签，而是语义描述，以及生成出来的帮助，不只是检索。"
+    },
+    {
+      "view": "公司的标签不是那件工作。",
+      "question": "为什么创业公司可以做个人AI？",
+      "answer": "路径一清楚，实验室、硬件公司和大厂都会做。他让团队不要从我们是创业公司这句话出发。从这件事需要什么、我们有没有出发。肖弘说产品壳得接住下一代模型溢出来的能力。溢出来的是窗口。信任和利益都会停。他说共同的目标才是不停的那种绑定。"
+    }
+  ],
+  "top_investment_implications": [
+    {
+      "ticker": "Private:Today AI",
+      "company": "Today AI",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "$20 million, then $35 million, then a model round near $100 million — low",
+      "rationale": "IDG first, then Source Code, Sequoia, and IDG again. The product is a personal AI read off devices people already use. No revenue figure is on the tape."
+    },
+    {
+      "ticker": "Private:ByteDance",
+      "company": "ByteDance",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "The employer he left quietly because a loud round would have been a press problem — low",
+      "rationale": "Six years across Alibaba and ByteDance sit behind the second company. Not a new buy case."
+    },
+    {
+      "ticker": "BABA",
+      "company": "Alibaba",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "About four years of a three-to-four-year lock, earlier than Today — low",
+      "rationale": "Career context. The 2018 and 2019 turn is his, not a 2026 Alibaba thesis."
+    }
+  ],
+  "golden_quotes": [
+    "第一笔钱是2000万美金",
+    "他们投资了1500万美金",
+    "筹集的目标是大概1亿美金左右"
+  ],
+  "chronology": {
+    "subject": "Qi Junyuan · Teambition · Today AI",
+    "events": [
+      {
+        "date": "2011",
+        "event": "Teambition angel round he remembers at 2.5 million yuan"
+      },
+      {
+        "date": "2012",
+        "event": "Graduates; the company is already underway"
+      },
+      {
+        "date": "2012",
+        "event": "Start of a seven-year stretch through 2019"
+      },
+      {
+        "date": "2018",
+        "event": "He marks 2018 and 2019 as the hard turn"
+      },
+      {
+        "date": "2025",
+        "event": "Starts thinking about the new company; talks to ByteDance mid-year"
+      },
+      {
+        "date": "2026-02",
+        "event": "Starts Today around the Spring Festival on $20 million from IDG"
+      },
+      {
+        "date": "2026-04",
+        "event": "Second round: Source Code $15 million, Sequoia and IDG $10 million each"
+      },
+      {
+        "date": "2026-12-11",
+        "event": "E160 publishes, first long interview since the quiet exit"
+      }
+    ]
+  },
+  "review_notes": "| v4.10 window 张小珺 E160",
+  "extraction_meta": {
+    "model": "manual-gpt-agent-v4.10",
+    "transcript_source": "youtube-zh",
+    "status": "approved",
+    "template_version": "4.10"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "episode_id": "zj-ep159",
+  "podcast": "张小珺商业访谈录",
+  "host": "张小珺",
+  "metadata": {
+    "episode_number": 159,
+    "title": "E159 邓煜：你会是最后的纯人类菲尔兹奖得主吗",
+    "guest": "邓煜",
+    "guest_role": "2026年菲尔兹奖得主",
+    "date": "2026-11-30",
+    "duration_minutes": 197,
+    "youtube_url": "https://www.youtube.com/watch?v=WYq7e40YvRQ",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=WYq7e40YvRQ",
+      "apple_podcasts": "https://podcasts.apple.com/cn/podcast/id1634356920",
+      "xiaoyuzhou": "https://www.xiaoyuzhoufm.com/episode/6b0b07524f8498e1dc57b4d1"
+    }
+  },
+  "episode_rating": {
+    "overall": 3
+  },
+  "keywords": [
+    "Private:OpenAI",
+    "Fields Medal",
+    "Lean"
+  ],
+  "conclusion": "邓煜2026年7月23日拿到菲尔兹奖，这期在芝加哥录。1月有人说这一届可能是最后的纯人类获奖者，他不信。录的时候他说恐怕确实会是这样。转折在5月，一份很短、用了深刻数论的证明否定了单位距离猜想。五个月后，模型在做他以为几十年都打不开的问题。他仍把AI当工具，也说会尽全力阻止人把全部思考交出去的那一天。9月11日，包括他在内的25位菲尔兹奖得主作为首批签署人，发表了关于AI公司与数学共同体严重错位的声明。10月6日OpenAI放出700多篇内部模型生成的手稿，涉及300多个问题。",
+  "background": "E159，11月30日，大约197分钟，芝加哥。张小珺对话邓煜。中文人工字幕。他1月接到获奖消息，7月23日在费城和王虹等人领奖。在芝加哥两年。带子里还提到他在MIT读本科，以及普林斯顿。手里的小说是科幻，微信名Sayaka来自漫画。这些是颜色。主线是奖、5月的冲击，和9月的信。",
+  "important_facts": [
+    "日历就是论点。2026年1月接到通知，7月23日领奖。年初说这一届可能是最后的纯人类菲尔兹奖，对他是猜测，他不买。他说数学家大概从5月才开始认真看待模型，当时一份很短、用了深刻数论想法的证明否定了单位距离猜想。他认识的很多人从那时开始关注。包括他自己，几乎没有人想到五个月后，同样的系统会去做人类觉得几十年都没法做的问题。两三年前他不相信这个速度。即便在5月，他觉得会来，但没想到这么快。到七八月，有些领域看起来还安全。他当时觉得领域之间也许差一年或半年。他低估了速度，现在说早半年也不会是另一件事实。Peter Hintz在任意大角动量假设下证明克尔黑洞稳定性，如果确认，放在过去是菲尔兹级别。他不知道四年后什么样。也许还有纯人的奖。他预计会有人机一起的奖，再过四年可能就是人机。",
+    "他会用工具，不会把工作交出去。对他来说AI始终是工具。原来要手做的繁杂技术活，模型够强就可以交出去，人去追更深的问题。他拒绝的未来是人停止思考、把每个问题都交出去。他不知道那一天什么样，但会尽全力阻止。他有紧迫感。数学是编程之后跳起来的地方，原因被他说成训练事实。后训练需要明确的奖励：证明对或错，形式化成Lean或其他证明语言之后可以用机械标准核。数学也有大量难题和文献可以当训练数据。两个条件都在。他说可以把问题列成大约1000个具体问题，再问哪些才是人仍然需要在乎的，而一个好问题至少应该再引出10个。",
+    "这封信针对的是发布方式，不是禁用工具。2026年9月11日，包括邓煜在内的25位菲尔兹奖得主作为最初签署人，发表声明《人工智能在数学中的严重错位》。他描述的导火索是一家AI公司声称证明了带外力项的Navier-Stokes奇点形成。其他获奖者联系他。反对的是发布方式，他们认为不够妥当，同样的反对也覆盖10月一次丢出几百篇论文的做法。声明有一部分针对某一家公司的具体行为。他明确说，信不是要求把AI赶出数学。他和认识的人希望用这个工具，也希望发布习惯改掉。10月6日OpenAI发布700多篇内部模型生成的手稿，300多个问题、300多组结果，数学界争论很大。他刚看到一种观点，还没细读，认为重大结果不该压着不发。他这一边认为，如果你把它叫做重大科学，发布的形式仍然重要。他不会说形式化能100%排除所有问题。"
+  ],
+  "mental_model": {
+    "name": "5月的冲击 × 工具不是替代 × 一封关于发布的信",
+    "components": "把信念变化标上日期。1月是他拒绝的猜测。5月是一份短而深的证明打掉了单位距离猜想，他尊重的数学家开始看。五个月后，同样的系统出现在他归档成几十年之外的问题上。一份在安静年份会是菲尔兹级别的克尔稳定性证明，现在可能被盖住。这是地位冲击，不是说那份人类证明变差了。把技术活交给模型，因为数学有机械的对错和一大批文献。不要把问题本身交出去。9月11日的信，25位获奖者，针对的是一份Navier-Stokes声明和10月6日700多篇手稿的发布方式。不是禁令。形式化证明在他嘴里也不能擦掉每一个疑问。四年后他可以想象一个混合的奖。再下一届也许不再混合。",
+    "application": "Private:OpenAI是10月6日700多篇手稿上被点名的实验室。9月的信针对的是一家公司围绕Navier-Stokes声明和这次发布的做法。这期没有价格、没有轮次、没有第二家上市公司。投资上能带走的是速度：一位菲尔兹奖得主从1月的不信，到11月担心他们是最后的纯人类一届，并打算把工具用在更难的问题上，而不是退出这个学科。"
+  },
+  "key_insights": [
+    {
+      "view": "1月是猜测。5月才是证据。",
+      "question": "他什么时候开始相信最后一届纯人类？",
+      "answer": "不是1月，那时他接到获奖消息，也听到这句话。大约5月，一份数论证明打掉了单位距离猜想，他认识的人开始看。五个月后，模型在做他以为可能几十年都关闭的问题。两三年前他不信，5月也没想到这个速度。他说早半年并不会是另一件事实。"
+    },
+    {
+      "view": "工具可以用。交出思考不行。",
+      "question": "他要阻止的是什么？",
+      "answer": "人放弃自己的思考、把每个问题交给模型的那一天。他不知道那一天什么样。他说会尽全力阻止。同一张嘴把AI叫做工具，用来接技术活，让人去追更深的问题。数学在编程之后跳起来，是因为证明可以核、文献又多。1000个问题有用，只是因为还得有人决定每一个再引出哪10个。"
+    },
+    {
+      "view": "信打的是发布，不是数学本身。",
+      "question": "9月11日25位获奖者签了什么？",
+      "answer": "一份关于AI公司与数学家严重错位的声明。场合是带外力项的Navier-Stokes奇点声明，以及10月6日OpenAI一次放出700多篇、300多个问题的手稿。他说他们并不反对在数学里用AI。他们反对某些具体的发表方式。对他来说，形式化也不能去掉剩下的每一个疑问。"
+    }
+  ],
+  "top_investment_implications": [
+    {
+      "ticker": "Private:OpenAI",
+      "company": "OpenAI",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "Named on the October 6 drop of more than 700 math manuscripts — low",
+      "rationale": "Deng objection is the form of the release, not a ban on the tool. No valuation is discussed."
+    }
+  ],
+  "golden_quotes": [
+    "恐怕确实会是这样了",
+    "我会尽我的全力阻止那一天的发生",
+    "700多篇由内部模型生成的数学研究手稿"
+  ],
+  "chronology": {
+    "subject": "Deng Yu · Fields 2026 · September letter",
+    "events": [
+      {
+        "date": "2018",
+        "event": "An earlier mathematical life he dates on the tape, before the medal"
+      },
+      {
+        "date": "2024",
+        "event": "About two years in Chicago by the time of the interview"
+      },
+      {
+        "date": "2026-01",
+        "event": "Learns he will receive the Fields Medal; rejects the last-human guess"
+      },
+      {
+        "date": "2026-05",
+        "event": "A short number-theory proof against a unit-distance conjecture changes his watch"
+      },
+      {
+        "date": "2026-07-23",
+        "event": "Receives the medal in Philadelphia"
+      },
+      {
+        "date": "2026-09-11",
+        "event": "Signs with 24 other medalists on the misalignment statement"
+      },
+      {
+        "date": "2026-10-06",
+        "event": "OpenAI publishes more than 700 generated manuscripts"
+      },
+      {
+        "date": "2026-11-30",
+        "event": "E159 publishes"
+      }
+    ]
+  },
+  "review_notes": "| v4.10 window 张小珺 E159",
+  "extraction_meta": {
+    "model": "manual-gpt-agent-v4.10",
+    "transcript_source": "youtube-zh",
+    "status": "approved",
+    "template_version": "4.10"
+  }
+}
