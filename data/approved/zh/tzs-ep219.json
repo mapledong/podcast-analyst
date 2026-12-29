@@ -1,0 +1,118 @@
+{
+  "episode_id": "tzs-ep219",
+  "podcast": "投资实战派",
+  "host": "永庆",
+  "metadata": {
+    "episode_number": 219,
+    "title": "E219 锂电池回收与邦普循环｜永庆对话林雪萍",
+    "guest": "林雪萍",
+    "guest_role": "产业研究者，《价值发现》作者",
+    "date": "2026-12-27",
+    "duration_minutes": 134,
+    "youtube_url": "",
+    "links": {
+      "apple_podcasts": "https://podcasts.apple.com/cn/podcast/id1718660227",
+      "xiaoyuzhou": "https://www.xiaoyuzhoufm.com/episode/6b31173843f8cfef37871668"
+    }
+  },
+  "episode_rating": {
+    "overall": 3
+  },
+  "keywords": [
+    "300750.SZ",
+    "Private:Brunp",
+    "Private:Brunp Recycling"
+  ],
+  "conclusion": "林雪萍把邦普讲成一家从回收长成材料公司的企业。它从佛山骑车收电池开始。宁德时代2015年收购它，那时动力电池还不是显赫的生意，现在持股略高于50%。他引用的公开数字是邦普收入大约500亿，在中国500强里大约300名。全球回收的电池里四块有一块是他给的份额。镍钴锰回收率99.6%，从98%上来，锂是96.5%。黑粉大约占回收成本的48%，所以多回收的那几个点就是经济账。大约八年后，一千多万辆电动车的电池会回到市场上。",
+  "background": "E219，12月27日发布，12月19日录，大约134分钟。永庆对话林雪萍。Whisper把林听成李雪平，把邦普听成帮普或Bump。新书讲邦普和中国新能源的崛起。林做田野，看技术路线怎么变成战略。不是荐股。",
+  "important_facts": [
+    "起点是收货路线，不是矿山。林说这家佛山公司从骑车走街串巷收电池开始，后来成为中国动力电池回收的隐形冠军。永庆引用公开资料：收入大约500亿，中国500强大约300名，业务已经包括正极材料和矿，不只是回收。宁德时代持股略高于50%。宁德时代内部的回收，大部分是邦普做的。2015年动力电池还不是显赫行业时，宁德时代买下了这家回收公司。林说宁德旗下没有第二家公司有这么宽的形态。录音前几天，宁德又给江西一家正极材料公司增资，他读成同一种控制上游材料的冲动。",
+    "份额和回收率是经营上的说法。林说全球每回收四块电池，有一块是邦普收的。路线跟着电池变：铅酸，然后三元，然后电池里的金属。2017年邦普已经在做三元正极，5系，2018年是8系高镍。回收是化学工程能力，更接近稀土分离，不是收废品。镍钴锰回收率99.6%，从98%上来。锂是96.5%。镍钴锰多出来的1.6个百分点要紧，因为这些金属是三元黑粉里最值钱的部分。黑粉大约占回收成本的48%。一半成本是原料。",
+    "量还在后面。永庆说大约八年后，一千多万辆电动车的电池会来到市场，所以回收不再是边角生意。林把这个行业说成人们曾经归档为落后的行业，回收率是纠正。这会不会降低对矿的依赖，他留到后半段。书的框架是一个边缘行业坐上电池扩张，再延伸到正极和矿。主持人开场里，林用的更大工业图景中，中国大约占全球增加值的三分之一。公司故事是回收份额、宁德的持股，以及以99.6%和96.5%回来的金属。"
+  ],
+  "mental_model": {
+    "name": "四块里的一块 × 99.6% × 宁德持股略过半",
+    "components": "从骑车收电池开始，然后是2015年的收购，那时宁德在动力电池出名之前买下一家回收公司。持股略高于50%。收入大约500亿是公开的规模。全球回收电池四块里一块是份额说法。镍钴锰99.6%、锂96.5%是工艺说法。黑粉约占成本48%，所以多出来的1.6个点的金属能赚钱。大约八年后一千多万辆车的电池，是还在前面的量。2017和2018年的正极是延伸，不是另一家公司。",
+    "application": "300750.SZ是母公司，持有邦普略高于50%，也是2015年的买方。邦普本身在这期带子上没有单独上市。经营上要读的是回收率乘黑粉成本，再加上还没到来的汽车电池浪潮。不要把回收商当成废品站。"
+  },
+  "key_insights": [
+    {
+      "view": "宁德在行业出名之前买下了回收商。",
+      "question": "邦普什么时候成为宁德的公司？",
+      "answer": "2015年。宁德现在持股略高于50%。公开数字是收入大约500亿，中国500强大约300名。"
+    },
+    {
+      "view": "四块电池里的一块是份额。",
+      "question": "回收位置有多大？",
+      "answer": "林说全球每回收四块电池，有一块是邦普。镍钴锰以99.6%回来。锂是96.5%。"
+    },
+    {
+      "view": "黑粉是一半成本。",
+      "question": "为什么1.6个点的金属要紧？",
+      "answer": "黑粉大约占回收成本48%。镍钴锰是三元黑粉里值钱的部分。回收率从98%到99.6%，留下的是这部分价值。"
+    }
+  ],
+  "top_investment_implications": [
+    {
+      "ticker": "300750.SZ",
+      "company": "CATL",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "Just over 50 percent of Brunp, bought in 2015, the listed parent — low",
+      "rationale": "The hour is about the recycler. CATL is the listed owner. Not a new price target."
+    },
+    {
+      "ticker": "Private:Brunp",
+      "company": "Brunp",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "About 50 billion yuan of revenue, one in four recycled batteries, 99.6 percent metal recovery — low",
+      "rationale": "Not separately listed. The operating claims are share, recovery rate, and the battery wave still coming."
+    }
+  ],
+  "golden_quotes": [
+    "宁德时代就收购了Bump循环",
+    "全球四块电池有一块就是它收的",
+    "李仪能做到96.5%的回收率"
+  ],
+  "chronology": {
+    "subject": "Lin Xueping · Brunp · CATL recycling",
+    "events": [
+      {
+        "date": "1990s",
+        "event": "Collection starts in Foshan, batteries bought off bicycles"
+      },
+      {
+        "date": "2015",
+        "event": "CATL acquires Brunp"
+      },
+      {
+        "date": "2017",
+        "event": "Brunp is making ternary cathode, the 5-series"
+      },
+      {
+        "date": "2018",
+        "event": "High-nickel 8-series cathode step"
+      },
+      {
+        "date": "2026-12",
+        "event": "CATL adds capital to a Jiangxi cathode company, days before the tape"
+      },
+      {
+        "date": "2026-12-19",
+        "event": "Taping"
+      },
+      {
+        "date": "2026-12-27",
+        "event": "E219 publishes"
+      }
+    ]
+  },
+  "review_notes": "| v4.10 window 投资实战派 E219",
+  "extraction_meta": {
+    "model": "manual-gpt-agent-v4.10",
+    "transcript_source": "whisper-small",
+    "status": "approved",
+    "template_version": "4.10"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "episode_id": "sv101-ep265",
+  "podcast": "Silicon Valley 101",
+  "host": "Hongjun",
+  "metadata": {
+    "episode_number": 265,
+    "title": "A 10x AI Week — Skydive, Astra 6.3, and Vertical Models",
+    "guest": "Huang Dongxu and Henry",
+    "guest_role": "PingCAP CTO; founding partner, MOE Capital",
+    "date": "2026-12-20",
+    "duration_minutes": 91,
+    "youtube_url": "https://www.youtube.com/watch?v=mh9vt-T2h9I",
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=mh9vt-T2h9I",
+      "apple_podcasts": "https://podcasts.apple.com/podcast/id1498541229"
+    }
+  },
+  "episode_rating": {
+    "overall": 3
+  },
+  "keywords": [
+    "Private:OpenAI",
+    "GOOGL",
+    "Private:DeepSeek"
+  ],
+  "conclusion": "The hour starts from an essay on a 10x AI acceleration in 2027. Capability grows exponentially, and deployment grows in a line. About 99 percent of people are a year or two behind, and about 10,000 lab researchers are already ahead. Skydive, a Mac agent, is 17 to 26 times faster than the earlier computer-use path. Huang Dongxu guesses it is not a giant flagship. One guest picks DeepSeek V4 for 2026 because it can run at home. Gemini 4 Neo is priced under half of GPT 6.3 Astra.",
+  "background": "E265, Dec 20, about 91 minutes. Hongjun with Huang Dongxu, PingCAP CTO, and Henry, founding partner of MOE Capital. Whisper hears Hongjun as Hongjun's near-homophone, Feng Ji as Feng Ji's near-homophone, and Astra as Aster. The Qianwen sponsor read is not the thesis. The essay author is named in the open and the whisper spelling is unreliable, so the summary uses the claim, not a guessed byline.",
+  "important_facts": [
+    "The frame is a speed gap, not a product launch. The essay says AI capability is growing exponentially while human understanding and deployment stay linear. Two gaps follow: a gap in what people know, and a gap in what they have deployed. It divides people into three groups. About 99 percent are still living one or two years ago. About 1 percent are in the present. About 10,000 people inside frontier labs are already living in the future. People in the same year are not in the same time. The rest of the hour tests that claim against the week: a computer-use agent, a new model, and the question of whether a general language model is eating the vertical models.",
+    "Skydive is the speed example. It is an agent that takes a voice instruction and operates a Mac, fast enough that one guest says it should be called a product, not a model. It runs a mid-tier model, and the response is 17 to 26 times faster than OpenAI's earlier computer-use path. It barely talks. It acts. Friends are already using it to play games, including Civilization. Huang is trying to copy it. His guess is that it cannot be a huge flagship model, because a huge model could not be this fast. Computer use does not need to decode natural language. A click, a move, and a drag are closer to a flexible classifier than to a sentence. He compares it with a decision model from about two months earlier that only answered yes, no, and a probability. A specialized decision model for mouse and keyboard would explain part of the speed. Astra 6.3 is the other shock. Feng Ji, the producer of Black Myth Wukong, wrote that watching the model work was itself a blow, even after he thought his reaction to AI had settled.",
+    "The vertical-model question is whether a strong language model covers the rest. Multimodal understanding stays important. Multimodal generation, the diffusion path for video, is the path one guest is less sure about. A language model that can operate a robot starts to look like a world model. One guest has said for about three years that the language-model path is the necessary road, and that a game done well is already a film. Video generation has economic value and, in that view, is not the main line. About a month earlier, the hour says, a lab cut its multimodal generation team. For 2026, one guest picks the math results, including problems that had stood for a long time, and says mathematicians and theoretical computer scientists took a harder hit than lawyers. The other picks the DeepSeek V4 open release, from about April, because an open model got close to a frontier closed model and the open ecosystem sped up. V4, he says, can run on home hardware, slowly, while other flagships need something like 10 H100s. OpenAI raised at a $1.25 trillion valuation, $11 billion in the round."
+  ],
+  "mental_model": {
+    "name": "A 10x gap × 17 to 26 times faster × a model that runs at home",
+    "components": "Capability is exponential and deployment is linear, so 99 percent, 1 percent, and about 10,000 lab researchers are not in the same year. Skydive is the concrete speed: a Mac agent, a mid-tier model, 17 to 26 times faster than the earlier computer-use path, acting rather than talking. The guess is a smaller model and a decision head for clicks. Astra 6.3 is the demo that unsettled a game producer. A strong language model may cover robot control and, some argue, video. DeepSeek V4 is the 2026 pick because it runs on home hardware. Gemini 4 Neo, priced under half of GPT 6.3 Astra, is the reminder that the week is not one lab.",
+    "application": "Private:OpenAI is the lab behind Skydive and Astra on this tape. GOOGL is the Gemini close. Private:DeepSeek is the open model that can run at home. NVDA is the 10 H100 comparison, not a new call. The operating read is speed of computer use, and whether a general model is replacing a vertical one."
+  },
+  "key_insights": [
+    {
+      "view": "The gap is deployment, not only capability.",
+      "question": "What does the 10x essay claim?",
+      "answer": "Capability grows exponentially. Understanding and deployment grow in a line. About 99 percent of people are a year or two behind, 1 percent are current, and about 10,000 lab researchers are already ahead."
+    },
+    {
+      "view": "Skydive is fast because it acts.",
+      "question": "How much faster is the Mac agent?",
+      "answer": "17 to 26 times faster than the earlier computer-use path, on a mid-tier model. It barely talks. A click is closer to a classifier than to a sentence, which is why a huge flagship may not be required."
+    },
+    {
+      "view": "2026 split into math and an open model.",
+      "question": "What do the guests pick as the year's event?",
+      "answer": "One picks the math results and the pressure on mathematicians. The other picks DeepSeek V4, open and able to run on home hardware, while other flagships need about 10 H100s."
+    }
+  ],
+  "top_investment_implications": [
+    {
+      "ticker": "Private:OpenAI",
+      "company": "OpenAI",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "Skydive 17 to 26 times faster, Astra 6.3, and a $1.25 trillion valuation — low",
+      "rationale": "The hour is about the products. The valuation is the host's market question, not a price target."
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "Gemini 4 Neo priced under half of GPT 6.3 Astra, still strong on coding and 3D — low",
+      "rationale": "Added after the tape. The point is that the week is not one lab."
+    },
+    {
+      "ticker": "Private:DeepSeek",
+      "company": "DeepSeek",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "V4 open release, close to a frontier closed model, able to run on home hardware — low",
+      "rationale": "One guest's pick for the 2026 event. Other flagships, he says, need about 10 H100s."
+    }
+  ],
+  "golden_quotes": [
+    "2027年AI的10倍加速",
+    "他现在是快了17到26倍",
+    "它的价格不到GPT 6.3 Astro的一半"
+  ],
+  "chronology": {
+    "subject": "Hongjun · Skydive · Astra · DeepSeek V4",
+    "events": [
+      {
+        "date": "2026-04",
+        "event": "DeepSeek V4 open release, in the guest's account"
+      },
+      {
+        "date": "2026-11",
+        "event": "OpenAI raise at a $1.25 trillion valuation, $11 billion"
+      },
+      {
+        "date": "2026-12",
+        "event": "Skydive and Astra 6.3 ship in the same week"
+      },
+      {
+        "date": "2026-12-20",
+        "event": "E265 publishes"
+      },
+      {
+        "date": "after the tape",
+        "event": "Host notes Gemini 4 Neo priced under half of GPT 6.3 Astra"
+      }
+    ]
+  },
+  "review_notes": "| v4.10 window SV101 E265",
+  "extraction_meta": {
+    "model": "manual-gpt-agent-v4.10",
+    "transcript_source": "whisper-small",
+    "status": "approved",
+    "template_version": "4.10"
+  }
+}

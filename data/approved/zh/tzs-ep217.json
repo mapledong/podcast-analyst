@@ -1,0 +1,106 @@
+{
+  "episode_id": "tzs-ep217",
+  "podcast": "投资实战派",
+  "host": "永庆",
+  "metadata": {
+    "episode_number": 217,
+    "title": "E217 银行的生意和银行股投资｜永庆对话刘晓春",
+    "guest": "刘晓春",
+    "guest_role": "原浙商银行行长",
+    "date": "2026-12-20",
+    "duration_minutes": 89,
+    "youtube_url": "",
+    "links": {
+      "apple_podcasts": "https://podcasts.apple.com/cn/podcast/id1718660227",
+      "xiaoyuzhou": "https://www.xiaoyuzhoufm.com/episode/6b27bc8df59d3cbe227109b2"
+    }
+  },
+  "episode_rating": {
+    "overall": 3
+  },
+  "keywords": [
+    "2016.HK",
+    "Private:Agricultural Bank of China",
+    "Private:Zheshang Bank"
+  ],
+  "conclusion": "刘晓春在农业银行做了三十多年，其中香港大约九年，后来任浙商银行行长，2018年退下。利息收入仍大约占银行的60%，中国和美国都是，哪怕美国非息收入更高。信贷大约只占中国银行资产的一半，有的还不到，另一半尤其是债券投资有自己的不良。一笔10亿到20亿、十年期的贷款，维护起来可以很便宜，但存款随时要付，形状仍可能不对。2000年以前多数人没多少钱可存。美国居民财富转向基金和股票，是他愿意拿来比较、但不肯照搬的路径。",
+  "background": "E217，12月20日发布，12月6日录，大约89分钟，线下录。永庆对话刘晓春。Whisper把浙商听成浙山，把永庆听成友庆。新书谈金融改革的中国路径。不是荐股。",
+  "important_facts": [
+    "履历就是资格。上海读书，下乡，1978年考上上海财经大学学金融，然后进农业银行：支行、省分行、总行，香港分行两段大约九年。最后几年任浙商银行行长，2018年退下，之后做政策研究，包括上海高级金融学院。书是由头。这一小时谈银行生意和周期、居民财富，以及中美比较。",
+    "不要只看贷款账。资本充足率是垫子，垫子太厚也意味着杠杆太低。利差仍是主要收入，大约60%，中国和美国都是，哪怕美国人强调非息。成本收入比是第三个数。资产质量过去主要看贷款不良率。信贷大约占中国银行资产的50%，有的行还不到，所以另一半也要看。这一半里的坏资产主要在债券投资。只盯贷款的行长，看的是半张表。一笔10亿到20亿、十年期的贷款，两三个客户经理就能管，对比十万二十万的小微贷款显得便宜。维护便宜不等于资金安全，因为贷款放十年，存款随时可能要付。",
+    "居民财富是另一条周期。他说2000年以前，多数中国家庭实际上没多少钱，存款也就那么一点。二十多年后财富存量已经不是同一个东西，存款利率又在下降。主持人问储蓄会不会离开银行，去权益、固收或两者，像美国在80年代和90年代转向基金和股票。刘说结构已经变了。他不把美国的路径当成中国必须走的时间表。银行仍坐在公众存款上，所以长期贷款和活期存款要放在一起读。"
+  ],
+  "mental_model": {
+    "name": "利差 × 资产的另一半 × 会离开的存款",
+    "components": "先看利差，大约占收入60%，再看资本、成本和资产质量。不要停在贷款不良率。信贷大约是资产的一半。债券持仓是另一半坏资产藏身的地方。一笔十年期、10亿到20亿的贷款，盯着便宜，仍要靠可能被取走的存款来支撑。2000年以前居民财富很少，现在不是。存款利率下降，是主持人问钱会不会进股市的原因。美国转向基金是比较，不是时间表。",
+    "application": "2016.HK是他做到2018年的那家银行，是案例，不是新的买入。经营上要读的是利差、非贷款的那一半资产，以及长期贷款是不是由黏的存款支撑。不要只凭贷款账给一家中国银行定价。"
+  },
+  "key_insights": [
+    {
+      "view": "利差仍是这门生意。",
+      "question": "银行还靠什么赚钱？",
+      "answer": "利息收入，大约60%，中国和美国都是。美国非息可以更高，利差仍是核心。"
+    },
+    {
+      "view": "贷款大约是资产的一半。",
+      "question": "不良贷款率漏掉了什么？",
+      "answer": "信贷大约占资产50%，有的还不到。另一半尤其是债券，有自己的不良问题。只盯贷款的行长，看的是半家银行。"
+    },
+    {
+      "view": "便宜的贷款仍可能形状不对。",
+      "question": "为什么十年期的十亿贷款不自动是好事？",
+      "answer": "两三个经理就能盯。支撑它的存款可能被取走。维护成本不是资金风险。"
+    }
+  ],
+  "top_investment_implications": [
+    {
+      "ticker": "2016.HK",
+      "company": "China Zheshang Bank",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "The bank he ran until 2018, used as the case for reading a balance sheet — low",
+      "rationale": "Not a price target. The hour is how to read spread, the non-loan assets, and deposit funding."
+    }
+  ],
+  "golden_quotes": [
+    "我叫刘小春",
+    "信贷资产基本上是占了50%左右",
+    "利息收入还是占有它的60%左右"
+  ],
+  "chronology": {
+    "subject": "Liu Xiaochun · Zheshang · bank balance sheet",
+    "events": [
+      {
+        "date": "1978",
+        "event": "Enters Shanghai University of Finance and Economics"
+      },
+      {
+        "date": "1980s",
+        "event": "Joins Agricultural Bank of China"
+      },
+      {
+        "date": "2000s",
+        "event": "About nine years across two Hong Kong spells"
+      },
+      {
+        "date": "2018",
+        "event": "Steps down as president of Zheshang Bank"
+      },
+      {
+        "date": "2026-12-06",
+        "event": "Taping"
+      },
+      {
+        "date": "2026-12-20",
+        "event": "E217 publishes"
+      }
+    ]
+  },
+  "review_notes": "| v4.10 window 投资实战派 E217",
+  "extraction_meta": {
+    "model": "manual-gpt-agent-v4.10",
+    "transcript_source": "whisper-small",
+    "status": "approved",
+    "template_version": "4.10"
+  }
+}

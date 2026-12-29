@@ -48,6 +48,12 @@ aliases:
   luxshare: 002475.SZ
   立讯精密: 002475.SZ
   "luxshare precision": 002475.SZ
+  catl: 300750.SZ
+  宁德时代: 300750.SZ
+  nubank: NU
+  "nu holdings": NU
+  浙商银行: 2016.HK
+  "china zheshang bank": 2016.HK
   东鹏饮料: 605499.SH
   老铺黄金: 6181.HK
   农夫山泉: 9633.HK
@@ -211,3 +217,9 @@ china_listings:
   002475.SZ:
     zh: 立讯精密
     en: Luxshare Precision
+  300750.SZ:
+    zh: 宁德时代
+    en: CATL
+  2016.HK:
+    zh: 浙商银行
+    en: China Zheshang Bank

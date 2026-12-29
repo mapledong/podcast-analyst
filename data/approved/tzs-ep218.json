@@ -1,0 +1,118 @@
+{
+  "episode_id": "tzs-ep218",
+  "podcast": "Practical Investments",
+  "host": "David",
+  "metadata": {
+    "episode_number": 218,
+    "title": "North-Star Prices — David on the Buy Side",
+    "guest": "David",
+    "guest_role": "Host, answering Sensei",
+    "date": "2026-12-22",
+    "duration_minutes": 61,
+    "youtube_url": "",
+    "links": {
+      "apple_podcasts": "https://podcasts.apple.com/cn/podcast/id1718660227",
+      "xiaoyuzhou": "https://www.xiaoyuzhoufm.com/episode/6b2a8b17ee39310e2e09c625"
+    }
+  },
+  "episode_rating": {
+    "overall": 3
+  },
+  "keywords": [
+    "600519.SZ",
+    "9992.HK",
+    "3690.HK"
+  ],
+  "conclusion": "David defines a north-star indicator as a price many buyers and sellers set, plus the volume behind it. Moutai official price is 1,499 yuan and barely moves. The secondary price once reached 3,000, a gap distributors kept and room to raise. In November 2023 the ex-factory price went from 969 to 1,169, about 20 percent, and the stock closed weak because the secondary quote was already falling. Meituan delivery is profit per order: at 100 million orders a day, 0.5 yuan is about 18 billion a year.",
+  "background": "E218, Dec 22, about 61 minutes. David with Sensei asking. Whisper hears north star as Beijing indicator. This is the follow-up to the Free Progress crossover. David calls the frame a personal attempt, not a finished system. Not a product pitch.",
+  "important_facts": [
+    "The definition is a traded price, not a slogan. David says the indicator is not a physics concept, so the definition is not exact. To count, the price has to be set by many buyers and many sellers, with volume behind it. It fits large companies better than small ones. The official Moutai price is a poor signal because it stays fixed, and allocation rules strip more information out of it. The secondary price of 53-degree Feitian is the operating signal: product power, and how much of the profit the company is not capturing.",
+    "The gap is the raise the company has not taken. Official price 1,499. Secondary price once 3,000. Distributors and scalpers took the difference. If Moutai lifts the official price or the wholesale price, it can keep more of that profit, and the multiple can expand. In that window the current profit is understated. November 2023 is the counterexample. The ex-factory price rose from 969 to 1,169, about 20 percent, a direct lift to revenue and earnings per share. The stock opened high and closed low, and the longer tape was already a downtrend, because the secondary wholesale price was falling. A price hike that does not show up in the secondary quote is not the same signal as a gap that is still wide.",
+    "Other companies need a different star. Pop Mart, when Labubu was hot, showed demand that could hold volume and price into the next stage, and even had room to raise price. A secondary price a bit above the first-hand price means the product is tight and the operating print is strong in that window. Meituan is not a bottle. Delivery is the largest piece, next to in-store and hotel. The star is profit per delivery order. At about 100 million orders a day, 0.5 yuan of profit is about 50 million a day and about 18 billion a year. One yuan a order is about 36.5 billion a year. The unit profit is the number that moves the company, not a brand premium on a bottle."
+  ],
+  "mental_model": {
+    "name": "Traded price × the gap × profit per order",
+    "components": "A north star is a price many people trade, with volume. Moutai official 1,499 does not move, so read the secondary Feitian price. A 3,000 secondary price is uncaptured profit and room to raise. The November 2023 hike from 969 to 1,169 lifted earnings and the stock still closed weak, because the secondary quote was falling. Pop Mart is the same bottle logic. Meituan is profit per order: 0.5 yuan times 100 million orders a day is about 18 billion a year. One yuan is about 36.5 billion.",
+    "application": "600519.SZ is the secondary quote, and the 2023 hike is the case where the quote disagreed with the announcement. 9992.HK is the Labubu secondary price. 3690.HK is profit per delivery order. None of the three is a new target. The action is to read the traded price before the reported profit."
+  },
+  "key_insights": [
+    {
+      "view": "The official price hides the signal.",
+      "question": "Why not use Moutai list price?",
+      "answer": "It stays at 1,499 and allocation rules strip information. The secondary Feitian price is what buyers and sellers actually clear. It once reached 3,000."
+    },
+    {
+      "view": "A hike can be bad news.",
+      "question": "What happened in November 2023?",
+      "answer": "Ex-factory price rose from 969 to 1,169, about 20 percent. Earnings went up. The stock opened high and closed low, and the secondary wholesale price was already falling."
+    },
+    {
+      "view": "Meituan is a unit profit, not a bottle.",
+      "question": "What is the delivery star?",
+      "answer": "Profit per order. At 100 million orders a day, 0.5 yuan is about 18 billion a year and 1 yuan is about 36.5 billion."
+    }
+  ],
+  "top_investment_implications": [
+    {
+      "ticker": "600519.SZ",
+      "company": "Kweichow Moutai",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "Secondary Feitian price versus an official 1,499, including the 2023 hike — low",
+      "rationale": "A wide gap is uncaptured profit. A hike while the secondary price falls is not the same signal."
+    },
+    {
+      "ticker": "9992.HK",
+      "company": "Pop Mart",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "Labubu secondary price above the first-hand price means the product is tight — low",
+      "rationale": "Same bottle logic as Moutai, in the window when the toy was scarce."
+    },
+    {
+      "ticker": "3690.HK",
+      "company": "Meituan",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "Profit per delivery order, about 18 billion a year at 0.5 yuan and 100 million orders a day — low",
+      "rationale": "The star is unit profit, not a brand premium."
+    }
+  ],
+  "golden_quotes": [
+    "官方领导价1499",
+    "二手交易价格之前都有到3000块钱",
+    "出厂价从696提到了1169"
+  ],
+  "chronology": {
+    "subject": "David · north-star price · Moutai Meituan Pop Mart",
+    "events": [
+      {
+        "date": "2023-11",
+        "event": "Moutai ex-factory price rises from 969 to 1,169"
+      },
+      {
+        "date": "2026-11-29",
+        "event": "David introduces the north star on Free Progress"
+      },
+      {
+        "date": "2026-12-22",
+        "event": "E218 publishes, the longer buy-side version"
+      },
+      {
+        "date": "2026-12-22",
+        "event": "Sensei asks him to define the indicator"
+      },
+      {
+        "date": "2026-12-22",
+        "event": "Moutai, Pop Mart, and Meituan are the worked examples"
+      }
+    ]
+  },
+  "review_notes": "| v4.10 window TZS E218",
+  "extraction_meta": {
+    "model": "manual-gpt-agent-v4.10",
+    "transcript_source": "whisper-small",
+    "status": "approved",
+    "template_version": "4.10"
+  }
+}

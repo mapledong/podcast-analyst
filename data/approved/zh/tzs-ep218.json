@@ -1,0 +1,118 @@
+{
+  "episode_id": "tzs-ep218",
+  "podcast": "投资实战派",
+  "host": "David",
+  "metadata": {
+    "episode_number": 218,
+    "title": "E218 买方视角：北极星指标｜David",
+    "guest": "David",
+    "guest_role": "主理人，Sensei提问",
+    "date": "2026-12-22",
+    "duration_minutes": 61,
+    "youtube_url": "",
+    "links": {
+      "apple_podcasts": "https://podcasts.apple.com/cn/podcast/id1718660227",
+      "xiaoyuzhou": "https://www.xiaoyuzhoufm.com/episode/6b2a8b17ee39310e2e09c625"
+    }
+  },
+  "episode_rating": {
+    "overall": 3
+  },
+  "keywords": [
+    "600519.SZ",
+    "9992.HK",
+    "3690.HK"
+  ],
+  "conclusion": "David把北极星定义成很多买家和卖家共同定出来的价格，再加上背后的成交量。茅台飞天是干净的例子。官方价1499，几乎不动，所以藏住了信息。二手价曾经到过3000。这个缺口是经销商和黄牛拿走的利润，也是茅台提价的空间。2023年11月出厂价从969提到1169，大约20%，股价高开低走，因为二手批价已经在往下走。泡泡玛特的拉布布是同一道测试：二手价高于一手价，说明货紧。美团外卖是另一颗星，看每单利润。一天一亿单，每单五毛大约一年180亿，每单一块大约一年365亿。",
+  "background": "E218，12月22日，大约61分钟。David，Sensei提问。Whisper把北极星听成北京指标。这是自由进度条串台之后的加长版。David称这是个人尝试，不是完成的体系。不是荐股。",
+  "important_facts": [
+    "定义是成交出来的价格，不是口号。David说这个指标不是物理概念，所以定义没那么精确。要算数，价格得由很多买家和很多卖家定出来，背后有成交量。它对大公司比对小公司更合适。茅台官方价是差的信号，因为它长期不动，配货规则又拿走更多信息。53度飞天的二手价才是经营信号：产品势能，以及公司没有拿到的那部分利润。",
+    "缺口是公司还没拿走的提价。官方价1499。二手价曾经到3000。经销商和黄牛拿走了差额。如果茅台提高官方价或一批价，就能留下更多利润，估值也可以扩张。在那个窗口，当下的利润被低估了。2023年11月是反例。出厂价从969提到1169，大约20%，直接抬高收入和每股收益。股价高开低走，更长的走势已经在下跌，因为二手批价在往下走。二手价没有跟上的提价，和缺口仍然很宽，不是同一个信号。",
+    "别的公司要换一颗星。泡泡玛特在拉布布火的时候，显示出需求能把销量和单价带到下一阶段，甚至有涨价空间。二手价略高于一手价，说明货紧，那个窗口的经营是强的。美团不是一瓶酒。外卖是最大的一块，旁边是到店和酒旅。星是每单外卖的利润。大约一天一亿单，每单五毛是一天大约五千万、一年大约180亿。每单一块大约一年365亿。推动公司的是单位利润，不是瓶子上的品牌溢价。"
+  ],
+  "mental_model": {
+    "name": "成交价 × 缺口 × 每单利润",
+    "components": "北极星是很多人成交的价格，带着量。茅台官方价1499不动，所以去读飞天二手价。二手3000是没拿到的利润和提价空间。2023年11月从969提到1169，利润上去了，股价仍收弱，因为二手批价在跌。泡泡玛特是同一套瓶子逻辑。美团是每单利润：五毛乘一天一亿单，大约一年180亿。",
+    "application": "600519.SZ是二手价，2023年那次提价是报价和公告不一致的案例。9992.HK是拉布布的二手价。3690.HK是每单外卖利润。三个都不是新的目标价。要做的是在报表利润之前先读成交价。"
+  },
+  "key_insights": [
+    {
+      "view": "官方价把信号藏住了。",
+      "question": "为什么不用茅台标价？",
+      "answer": "它停在1499，配货规则又拿走信息。飞天二手价才是买卖双方真正成交的价格。它曾经到过3000。"
+    },
+    {
+      "view": "提价可以是坏消息。",
+      "question": "2023年11月发生了什么？",
+      "answer": "出厂价从969提到1169，大约20%。利润上去了。股价高开低走，二手批价已经在跌。"
+    },
+    {
+      "view": "美团是单位利润，不是一瓶酒。",
+      "question": "外卖的星是什么？",
+      "answer": "每单利润。一天一亿单，五毛大约一年180亿，一块大约一年365亿。"
+    }
+  ],
+  "top_investment_implications": [
+    {
+      "ticker": "600519.SZ",
+      "company": "Kweichow Moutai",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "Secondary Feitian price versus an official 1,499, including the 2023 hike — low",
+      "rationale": "A wide gap is uncaptured profit. A hike while the secondary price falls is not the same signal."
+    },
+    {
+      "ticker": "9992.HK",
+      "company": "Pop Mart",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "Labubu secondary price above the first-hand price means the product is tight — low",
+      "rationale": "Same bottle logic as Moutai, in the window when the toy was scarce."
+    },
+    {
+      "ticker": "3690.HK",
+      "company": "Meituan",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "Profit per delivery order, about 18 billion a year at 0.5 yuan and 100 million orders a day — low",
+      "rationale": "The star is unit profit, not a brand premium."
+    }
+  ],
+  "golden_quotes": [
+    "官方领导价1499",
+    "二手交易价格之前都有到3000块钱",
+    "出厂价从696提到了1169"
+  ],
+  "chronology": {
+    "subject": "David · north-star price · Moutai Meituan Pop Mart",
+    "events": [
+      {
+        "date": "2023-11",
+        "event": "Moutai ex-factory price rises from 969 to 1,169"
+      },
+      {
+        "date": "2026-11-29",
+        "event": "David introduces the north star on Free Progress"
+      },
+      {
+        "date": "2026-12-22",
+        "event": "E218 publishes, the longer buy-side version"
+      },
+      {
+        "date": "2026-12-22",
+        "event": "Sensei asks him to define the indicator"
+      },
+      {
+        "date": "2026-12-22",
+        "event": "Moutai, Pop Mart, and Meituan are the worked examples"
+      }
+    ]
+  },
+  "review_notes": "| v4.10 window 投资实战派 E218",
+  "extraction_meta": {
+    "model": "manual-gpt-agent-v4.10",
+    "transcript_source": "whisper-small",
+    "status": "approved",
+    "template_version": "4.10"
+  }
+}

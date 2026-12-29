@@ -1,6 +1,24 @@
 podcast: Invest Like the Best
 host: Patrick O'Shaughnessy
 episodes:
+- id: ep507
+  episode_number: 507
+  title: Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot
+  guest: Max Levchin
+  guest_role: Founder and CEO, Affirm
+  date: '2026-12-29'
+  duration_minutes: 73
+  youtube_url: https://www.youtube.com/watch?v=zTKaVulhRok
+  podcast: Invest Like the Best
+- id: ep506
+  episode_number: 506
+  title: Jeremy Stern on Art, Culture, and Politics in the Shadow of AI
+  guest: Jeremy Stern
+  guest_role: Editor, Colossus
+  date: '2026-12-22'
+  duration_minutes: 80
+  youtube_url: https://www.youtube.com/watch?v=RtpUypVOF_I
+  podcast: Invest Like the Best
 - id: ep505
   episode_number: 505
   title: Todd Combs — Buffett, Anthropic, and JPMorgan Strategic Capital
@@ -546,6 +564,15 @@ episodes:
   duration_minutes: 72
   youtube_url: https://www.youtube.com/watch?v=SyfdU8_tn5Y
   podcast: Invest Like the Best
+- id: fnd-life-of-jesus
+  episode_number: 443
+  title: The Life of Jesus
+  guest: Paul Johnson, via David Senra
+  guest_role: 'Author, Jesus: A Biography from a Believer'
+  date: '2026-12-24'
+  duration_minutes: 34
+  youtube_url: https://www.youtube.com/watch?v=37ipQzeNOL4
+  podcast: Founders
 - id: ep442
   episode_number: 442
   title: Inside the Trillion-Dollar AI Buildout
@@ -555,6 +582,15 @@ episodes:
   duration_minutes: 79
   youtube_url: https://www.youtube.com/watch?v=neTUnGUdfq4
   podcast: Invest Like the Best
+- id: fnd-442-how-mike-tyson-was-brainwashed-into-greatness
+  episode_number: 442
+  title: How Mike Tyson Was Brainwashed Into Greatness
+  guest: Mike Tyson, via David Senra
+  guest_role: Author, Iron Ambition
+  date: '2026-12-18'
+  duration_minutes: 43
+  youtube_url: https://www.youtube.com/watch?v=ipqc-ooMFng
+  podcast: Founders
 - id: ep441
   episode_number: 441
   title: Building An Entertainment Empire
@@ -1470,6 +1506,16 @@ episodes:
   youtube_url: https://www.youtube.com/watch?v=2oIrZM6e8Ro
   podcast: Silicon Valley 101
   xiaoyuzhou_url: https://www.xiaoyuzhoufm.com/podcast/5e5c52c9418a84a04625e6cc
+- id: sv101-ep265
+  episode_number: 265
+  title: A 10x AI Week — Skydive, Astra 6.3, and Vertical Models
+  guest: Huang Dongxu and Henry
+  guest_role: PingCAP CTO; founding partner, MOE Capital
+  date: '2026-12-20'
+  duration_minutes: 91
+  youtube_url: https://www.youtube.com/watch?v=mh9vt-T2h9I
+  podcast: Silicon Valley 101
+  xiaoyuzhou_url: ''
 - id: sv101-ep264
   episode_number: 264
   title: AI Safety, Crypto Panic, and a One-to-Two-Year Eval Window
@@ -1613,6 +1659,15 @@ episodes:
   youtube_url: https://www.youtube.com/watch?v=aS69y40BoyM
   podcast: Silicon Valley 101
   xiaoyuzhou_url: https://www.xiaoyuzhoufm.com/podcast/5e5c52c9418a84a04625e6cc
+- id: bb-nubank-coming-to-america
+  episode_number: 250
+  title: 'Nubank: Coming to America'
+  guest: David Velez
+  guest_role: Founder and CEO, Nubank
+  date: '2026-12-24'
+  duration_minutes: 69
+  youtube_url: ''
+  podcast: Business Breakdowns
 - id: sv101-e249
   episode_number: 249
   title: 'Token Maxing to Token Efficient: OpenClaw, Hermes, and Why Uber Burned a
@@ -1843,6 +1898,16 @@ episodes:
   duration_minutes: 78
   youtube_url: https://www.youtube.com/watch?v=Rpd0bWv3BP4
   podcast: Business Breakdowns
+- id: tzs-ep219
+  episode_number: 219
+  title: Brunp and Twenty Years of Battery Recycling — Lin Xueping
+  guest: Lin Xueping
+  guest_role: Industry researcher; author, on Brunp
+  date: '2026-12-27'
+  duration_minutes: 134
+  youtube_url: ''
+  podcast: Practical Investments
+  xiaoyuzhou_url: https://www.xiaoyuzhoufm.com/episode/6b31173843f8cfef37871668
 - id: bb-moncler-the-apr-s-playbook
   episode_number: 218
   title: 'Moncler: The Après Playbook'
@@ -1852,6 +1917,26 @@ episodes:
   duration_minutes: 59
   youtube_url: https://www.youtube.com/watch?v=7falKgxDbOc
   podcast: Business Breakdowns
+- id: tzs-ep218
+  episode_number: 218
+  title: North-Star Prices — David on the Buy Side
+  guest: David
+  guest_role: Host, answering Sensei
+  date: '2026-12-22'
+  duration_minutes: 61
+  youtube_url: ''
+  podcast: Practical Investments
+  xiaoyuzhou_url: https://www.xiaoyuzhoufm.com/episode/6b2a8b17ee39310e2e09c625
+- id: tzs-ep217
+  episode_number: 217
+  title: The Bank Business — Liu Xiaochun, former Zheshang Bank president
+  guest: Liu Xiaochun
+  guest_role: Former president, China Zheshang Bank
+  date: '2026-12-20'
+  duration_minutes: 89
+  youtube_url: ''
+  podcast: Practical Investments
+  xiaoyuzhou_url: https://www.xiaoyuzhoufm.com/episode/6b27bc8df59d3cbe227109b2
 - id: bb-interactive-brokers-margin-masters
   episode_number: 216
   title: 'Interactive Brokers: Margin Masters'
@@ -3181,6 +3266,17 @@ episodes:
   duration_minutes: 139
   youtube_url: ''
   podcast: Acquired
+- id: zj-ep161
+  episode_number: 161
+  title: Cong Le — AI for Science, Gene Editing, Solitude, and Education
+  guest: Cong Le
+  guest_role: Professor, Stanford School of Medicine; founder of an AI-for-science
+    startup
+  date: '2026-12-21'
+  duration_minutes: 368
+  youtube_url: https://www.youtube.com/watch?v=IJG4-QWRwEI
+  podcast: Zhang Xiaojun Podcast
+  xiaoyuzhou_url: ''
 - id: acq-benchmark-capital
   episode_number: 160
   title: Benchmark Part I

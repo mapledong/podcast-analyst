@@ -1,0 +1,106 @@
+{
+  "episode_id": "tzs-ep217",
+  "podcast": "Practical Investments",
+  "host": "Yongqing",
+  "metadata": {
+    "episode_number": 217,
+    "title": "The Bank Business — Liu Xiaochun, former Zheshang Bank president",
+    "guest": "Liu Xiaochun",
+    "guest_role": "Former president, China Zheshang Bank",
+    "date": "2026-12-20",
+    "duration_minutes": 89,
+    "youtube_url": "",
+    "links": {
+      "apple_podcasts": "https://podcasts.apple.com/cn/podcast/id1718660227",
+      "xiaoyuzhou": "https://www.xiaoyuzhoufm.com/episode/6b27bc8df59d3cbe227109b2"
+    }
+  },
+  "episode_rating": {
+    "overall": 3
+  },
+  "keywords": [
+    "2016.HK",
+    "Private:Agricultural Bank of China",
+    "Private:Zheshang Bank"
+  ],
+  "conclusion": "Liu Xiaochun spent more than 30 years at Agricultural Bank of China, then was president of Zheshang Bank until 2018. Interest income is still about 60 percent of a bank, in China and in the United States. Credit is only about half of Chinese bank assets, so bond holdings have their own bad-asset rate. A 1 to 2 billion yuan ten-year loan can look cheap to service and still be the wrong shape, because deposits can be demanded. Household wealth has moved since 2000. The US shift into funds is a comparison, not a timetable.",
+  "background": "E217, published Dec 20, taped Dec 6, about 89 minutes, recorded in person. Yongqing with Liu Xiaochun. Whisper hears Zheshang as Zheshan and Yongqing as Youqing. The new book is on the Chinese path of financial reform. Not a stock pitch.",
+  "important_facts": [
+    "The career is the credential. Shanghai school, sent down to the countryside, Shanghai University of Finance and Economics in 1978, then Agricultural Bank of China: a county branch, the Zhejiang branch, the head office, and about nine years across two spells in Hong Kong. The last post was president of Zheshang Bank. He stepped down in 2018 and has since worked on policy research, including at the Shanghai Advanced Institute of Finance. The book is the occasion. The hour covers the bank business and its cycle, household wealth, and a China-US comparison.",
+    "Read more than the loan book. Capital adequacy is the cushion, and a cushion that is too thick is also low leverage. The spread is still the main income, about 60 percent, in China and in the United States, even when Americans talk up fee income. Cost to income is the third number. Asset quality used to mean the non-performing loan ratio. Credit is about 50 percent of Chinese bank assets, and at some banks less, so the other half matters. The weak assets in that half sit mostly in bond investment. A president who only watches loans is watching half the sheet. A 1 to 2 billion yuan loan for ten years can be run by two or three relationship managers and look cheap next to a pile of 100,000 to 200,000 yuan small-business loans. Cheap to service is not the same as safe to fund, because deposits can be demanded while the loan sits for a decade.",
+    "Household wealth is the other cycle. Before 2000, he says, most Chinese households had little money, so the deposit base was small. Twenty years later the stock of wealth is a different object, and deposit rates have been falling. The host asks whether savings are leaving banks for equities, bonds, or a mix, the way the United States moved into funds and stocks in the 1980s and 1990s. Liu says the structure has changed. He does not treat the American path as a timetable China must follow. The bank still sits on the public deposit, and that is why a long loan and a demand deposit have to be read together."
+  ],
+  "mental_model": {
+    "name": "Spread × the other half of the assets × deposits that can leave",
+    "components": "Start with the spread, about 60 percent of income, then capital, cost, and asset quality. Do not stop at the loan NPL. Credit is about half the assets. Bond holdings are where the other bad assets hide. A ten-year loan of 1 to 2 billion yuan is cheap to watch and still has to be funded by deposits that can be withdrawn. Household wealth was small before 2000 and is not small now. Falling deposit rates are why the host asks about a move into stocks. The US move into funds is a comparison, not a schedule.",
+    "application": "2016.HK is the bank he ran until 2018, the case rather than a new buy. The operating read is the spread, the non-loan half of the assets, and whether long loans are funded by sticky deposits. Do not underwrite a Chinese bank on the loan book alone."
+  },
+  "key_insights": [
+    {
+      "view": "The spread is still the business.",
+      "question": "What still pays a bank?",
+      "answer": "Interest income, about 60 percent, in China and in the United States. Fee income can be larger in the US and the spread is still the core."
+    },
+    {
+      "view": "Loans are about half the assets.",
+      "question": "What does the NPL ratio miss?",
+      "answer": "Credit is about 50 percent of assets, sometimes less. The other half, especially bonds, has its own bad-asset problem. A president who only watches loans is watching half the bank."
+    },
+    {
+      "view": "A cheap loan can still be the wrong shape.",
+      "question": "Why is a ten-year billion-yuan loan not automatically good?",
+      "answer": "Two or three managers can watch it. Deposits that fund it can be demanded. Service cost is not funding risk."
+    }
+  ],
+  "top_investment_implications": [
+    {
+      "ticker": "2016.HK",
+      "company": "China Zheshang Bank",
+      "direction": "Long",
+      "confidence": "Low",
+      "thesis": "The bank he ran until 2018, used as the case for reading a balance sheet — low",
+      "rationale": "Not a price target. The hour is how to read spread, the non-loan assets, and deposit funding."
+    }
+  ],
+  "golden_quotes": [
+    "我叫刘小春",
+    "信贷资产基本上是占了50%左右",
+    "利息收入还是占有它的60%左右"
+  ],
+  "chronology": {
+    "subject": "Liu Xiaochun · Zheshang · bank balance sheet",
+    "events": [
+      {
+        "date": "1978",
+        "event": "Enters Shanghai University of Finance and Economics"
+      },
+      {
+        "date": "1980s",
+        "event": "Joins Agricultural Bank of China"
+      },
+      {
+        "date": "2000s",
+        "event": "About nine years across two Hong Kong spells"
+      },
+      {
+        "date": "2018",
+        "event": "Steps down as president of Zheshang Bank"
+      },
+      {
+        "date": "2026-12-06",
+        "event": "Taping"
+      },
+      {
+        "date": "2026-12-20",
+        "event": "E217 publishes"
+      }
+    ]
+  },
+  "review_notes": "| v4.10 window TZS E217",
+  "extraction_meta": {
+    "model": "manual-gpt-agent-v4.10",
+    "transcript_source": "whisper-small",
+    "status": "approved",
+    "template_version": "4.10"
+  }
+}
